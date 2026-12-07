@@ -18,6 +18,7 @@ Everything on the site is generated from these files. Add a product by adding an
 | imageAlt | no | |
 | links | no | [{ "retailer": "Makera", "url": "https://…", "affiliate": true }] — first link is the main button |
 | featured | no | true = in "This week's finds" on the homepage |
+| heroPick | no | true on one product = "Find of the week" card in the homepage hero |
 | placeholder | no | true = shows a "details coming soon" note and adds noindex |
 | restricted | no | true = shows the local-laws note (blades, air guns) |
 | added | no | YYYY-MM-DD |

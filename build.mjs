@@ -2,6 +2,7 @@
 // Usage: node build.mjs  ->  writes ./dist
 import fs from 'node:fs';
 import path from 'node:path';
+import { icon } from './icons.mjs';
 
 const root = path.dirname(new URL(import.meta.url).pathname);
 const out = path.join(root, 'dist');
@@ -96,11 +97,19 @@ ${body}
 `;
 }
 
+function art(p, large = false) {
+  const c = catBySlug[p.category];
+  return `<div class="art art-${c.slug}${large ? ' art-lg' : ''}" aria-hidden="true">
+    ${icon(c.slug, large ? 120 : 72, 'art-icon')}
+    <span class="art-brand">${esc(p.brand && p.brand !== 'Various' ? p.brand : c.name)}</span>
+  </div>`;
+}
+
 function card(p) {
   const c = catBySlug[p.category];
   const img = p.image
     ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="680" height="440">`
-    : `<div class="ph" aria-hidden="true">Photo coming soon</div>`;
+    : art(p);
   const main = (p.links || [])[0];
   return `<article class="card" data-cat="${c.slug}">
   <a class="card-img" href="${prodUrl(p)}" tabindex="-1" aria-hidden="true">${img}</a>
@@ -109,7 +118,7 @@ function card(p) {
     <h3><a href="${prodUrl(p)}">${esc(p.name)}</a></h3>
     <p class="why">${esc(p.why)}</p>
     <div class="card-foot">
-      <span class="price">${esc(priceText(p) || '') || '&nbsp;'}</span>
+      ${priceText(p) ? `<span class="price">${esc(priceText(p))}</span>` : '<span class="price muted">See price</span>'}
       ${main
         ? `<a class="btn-outline" href="${esc(main.url)}" rel="${buyRel(main)}" target="_blank">Check price →</a>`
         : `<a class="btn-outline" href="${prodUrl(p)}">See why →</a>`}
@@ -157,20 +166,39 @@ const urls = [];
   const finds = featured.length ? featured : products.slice(0, 9);
   const usedCats = categories.filter((c) => finds.some((p) => p.category === c.slug));
   const body = `
-<section class="wrap hero">
-  <p class="kicker">${esc(site.tagline)}</p>
-  <h1>He doesn't have this. Yet.</h1>
-  <p class="lede">${esc(site.description)}</p>
-  <div class="actions">
-    <a class="btn" href="#categories">Browse categories</a>
-    <a class="btn-ghost" href="#finder">Find a gift by budget</a>
+<section class="hero-band">
+  <div class="wrap hero">
+    <div class="hero-copy">
+      <p class="kicker">${esc(site.tagline)}</p>
+      <h1>He doesn't have this. <em>Yet.</em></h1>
+      <p class="lede">${esc(site.description)}</p>
+      <div class="actions">
+        <a class="btn" href="#categories">Browse categories</a>
+        <a class="btn-ghost" href="#finder">Find a gift by budget</a>
+      </div>
+      <ul class="proof">
+        <li><strong>${products.length}</strong> hand-picked finds</li>
+        <li><strong>${categories.length}</strong> obsessions</li>
+        <li><strong>5</strong> new finds every Friday</li>
+      </ul>
+    </div>
+    ${(() => { const h = products.find((p) => p.heroPick) || finds[0]; const hc = catBySlug[h.category]; return `<a class="hero-pick" href="${prodUrl(h)}">
+      <span class="tag">Find of the week</span>
+      ${art(h, true)}
+      <span class="hero-pick-body">
+        <span class="eyebrow">${esc(hc.name)}</span>
+        <span class="hero-pick-name">${esc(h.name)}</span>
+        <span class="hero-pick-why">${esc(h.why)}</span>
+        ${priceText(h) ? `<span class="price-tag">${esc(priceText(h))}</span>` : ''}
+      </span>
+    </a>`; })()}
   </div>
 </section>
 
 <section id="categories" class="wrap section">
   <h2>Pick his obsession</h2>
   <div class="grid-cats">
-    ${categories.map((c) => `<a class="cat" href="${catUrl(c)}"><span class="cat-name">${esc(c.name)}</span><span class="cat-blurb">${esc(c.blurb)}</span></a>`).join('\n    ')}
+    ${categories.map((c) => { const n = products.filter((p) => p.category === c.slug).length; return `<a class="cat" href="${catUrl(c)}"><span class="cat-top">${icon(c.slug, 28, 'cat-icon')}<span class="cat-count">${n} ${n === 1 ? 'find' : 'finds'}</span></span><span class="cat-name">${esc(c.name)}</span><span class="cat-blurb">${esc(c.blurb)}</span></a>`; }).join('\n    ')}
   </div>
 </section>
 
@@ -206,8 +234,9 @@ for (const c of categories) {
   const body = `
 <section class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>${esc(c.name)}</span></nav>
-  <h1>${esc(c.name)} gifts</h1>
+  <div class="page-title">${icon(c.slug, 44, 'page-icon')}<h1>${esc(c.name)} gifts</h1></div>
   <p class="lede">${esc(c.blurb)}</p>
+  <p class="count">${list.length} ${list.length === 1 ? 'find' : 'finds'}</p>
   ${c.note ? `<p class="note">${esc(c.note)}</p>` : ''}
 </section>
 <section class="wrap section-tight">${grid(list)}</section>
@@ -233,7 +262,7 @@ for (const p of products) {
   const adult = p.category === 'bar-and-smoke' && p.slug !== 'new-west-knifeworks-g-fusion-chef';
   const img = p.image
     ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" width="1200" height="900">`
-    : `<div class="ph ph-lg" aria-hidden="true">Photo coming soon</div>`;
+    : art(p, true);
   const body = `
 <article class="wrap product">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="${catUrl(c)}">${esc(c.name)}</a> / <span>${esc(p.name)}</span></nav>
