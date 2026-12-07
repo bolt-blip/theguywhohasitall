@@ -1,10 +1,44 @@
 [
-  { "slug": "nerd", "name": "Nerd", "blurb": "Hacker gadgets, retro gaming, synths and the stuff he geeks out over." },
-  { "slug": "weapons", "name": "Weapons", "blurb": "Collector knives, swords, archery and air guns. Legal, sharp and serious.", "note": "We only list items that are legal to buy and own in most US states. Check your local laws before buying, and note that some sellers won't ship blades or air guns to every state." },
-  { "slug": "workshop", "name": "Workshop", "blurb": "Desktop CNCs, lasers and 3D printers for the guy who builds things." },
-  { "slug": "bar-and-smoke", "name": "Bar & Smoke", "blurb": "Home bar gear, smoking guns, decanters and small-batch spirits." },
-  { "slug": "desk-and-edc", "name": "Desk & EDC", "blurb": "Titanium, brass and machined everyday carry that starts conversations." },
-  { "slug": "garage-and-ride", "name": "Garage & Ride", "blurb": "Tool chests, e-rides and garage upgrades worth showing off." },
-  { "slug": "outdoor", "name": "Outdoor", "blurb": "Camp, fire and survival gear built for actual adventures." },
-  { "slug": "oddities", "name": "Oddities", "blurb": "One-of-a-kind, handmade and \"what even is that\" pieces." }
+  {
+    "slug": "nerd",
+    "name": "Nerd",
+    "blurb": "Clever gadgets, retro gaming, synths and the stuff he geeks out over."
+  },
+  {
+    "slug": "weapons",
+    "name": "Weapons",
+    "blurb": "Collector knives, historical swords, archery and air rifles. Craftsmanship and sport, all legal to own.",
+    "note": "We only list items that are legal to buy and own in most US states. Check your local laws before buying, and note that some sellers won't ship blades or air guns to every state."
+  },
+  {
+    "slug": "workshop",
+    "name": "Workshop",
+    "blurb": "Desktop CNCs, lasers and 3D printers for the guy who builds things."
+  },
+  {
+    "slug": "bar-and-smoke",
+    "name": "Bar & Smoke",
+    "blurb": "Home bar gear, smoking guns, decanters and small-batch spirits.",
+    "note": "Spirits and tobacco accessories are for adults 21 and over."
+  },
+  {
+    "slug": "desk-and-edc",
+    "name": "Desk & EDC",
+    "blurb": "Titanium, brass and machined everyday carry that starts conversations."
+  },
+  {
+    "slug": "garage-and-ride",
+    "name": "Garage & Ride",
+    "blurb": "Tool chests, e-rides and garage upgrades worth showing off."
+  },
+  {
+    "slug": "outdoor",
+    "name": "Outdoor",
+    "blurb": "Camp, fire and survival gear built for actual adventures."
+  },
+  {
+    "slug": "oddities",
+    "name": "Oddities",
+    "blurb": "One-of-a-kind, handmade and \"what even is that\" pieces."
+  }
 ]

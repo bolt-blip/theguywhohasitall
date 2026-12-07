@@ -8,7 +8,9 @@ Everything on the site is generated from these files. Add a product by adding an
 | slug | yes | URL: /p/<slug>/ — lowercase, hyphens |
 | name, brand | yes | |
 | category | yes | a `slug` from categories.json |
-| price | no | number in USD, or null for "Check price" |
+| price | no | number in USD used for budget pages, or null |
+| priceLabel | no | display text, e.g. "From $1,399" or "~$100–$200" (defaults to price) |
+| priceApprox | no | true = price not confirmed on the brand site |
 | why | yes | one-line hook shown on cards |
 | description | yes | longer write-up; blank line = new paragraph |
 | specs | no | list of short strings |

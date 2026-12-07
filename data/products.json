@@ -1,26 +1,682 @@
 [
-  { "slug": "makera-z1-desktop-cnc", "name": "Makera Z1 Desktop CNC", "brand": "Makera", "category": "workshop", "price": null, "featured": true, "placeholder": true,
-    "why": "A real CNC mill that fits on a desk. He can cut brass, aluminum and wood at home.",
-    "description": "Placeholder description. The full write-up, photos, price and buy link are coming soon.",
-    "links": [] },
-  { "slug": "flipper-zero", "name": "Flipper Zero", "brand": "Flipper Devices", "category": "nerd", "price": null, "featured": true, "placeholder": true,
-    "why": "A pocket multi-tool for hardware hackers. It reads, copies and plays with the radios around him.",
-    "description": "Placeholder description. The full write-up, photos, price and buy link are coming soon.",
-    "links": [] },
-  { "slug": "analogue-pocket", "name": "Analogue Pocket", "brand": "Analogue", "category": "nerd", "price": null, "featured": true, "placeholder": true,
-    "why": "A handheld that plays his original Game Boy cartridges on a gorgeous modern screen.",
-    "description": "Placeholder description. The full write-up, photos, price and buy link are coming soon.",
-    "links": [] },
-  { "slug": "chris-reeve-sebenza-31", "name": "Chris Reeve Sebenza 31", "brand": "Chris Reeve Knives", "category": "weapons", "price": null, "featured": true, "placeholder": true,
-    "why": "The cult-favorite titanium folder that knife guys spend years talking themselves into.",
-    "description": "Placeholder description. The full write-up, photos, price and buy link are coming soon.",
-    "links": [] },
-  { "slug": "bambu-lab-h2d", "name": "Bambu Lab H2D 3D Printer", "brand": "Bambu Lab", "category": "workshop", "price": null, "featured": true, "placeholder": true,
-    "why": "A dual-nozzle printer that turns ideas into parts overnight with almost no fiddling.",
-    "description": "Placeholder description. The full write-up, photos, price and buy link are coming soon.",
-    "links": [] },
-  { "slug": "teenage-engineering-op-1-field", "name": "Teenage Engineering OP-1 Field", "brand": "Teenage Engineering", "category": "nerd", "price": null, "featured": true, "placeholder": true,
+  {
+    "slug": "flipper-zero",
+    "name": "Flipper Zero",
+    "brand": "Flipper Devices",
+    "category": "nerd",
+    "price": 169,
+    "why": "A pocket-sized gadget that talks to the radios, remotes and access cards around him, with a cheeky little dolphin on the screen.",
+    "description": "Flipper Zero is a palm-sized multi-tool for tinkerers. It can read and learn infrared remotes, NFC and RFID tags, sub-GHz radio signals and more, all driven by a small screen and a virtual pet that grows as he uses it.\n\nIt has a huge open-source community, so there is always a new app or add-on module to try.",
+    "links": [
+      {
+        "retailer": "Flipper",
+        "url": "https://flipper.net/products/flipper-zero",
+        "affiliate": false
+      }
+    ],
+    "featured": true,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "busy-bar",
+    "name": "BUSY Bar",
+    "brand": "BUSY (by the Flipper team)",
+    "category": "desk-and-edc",
+    "price": 249,
+    "why": "A glowing desk status light that tells everyone when he is in the zone, from the people who made Flipper Zero.",
+    "description": "BUSY Bar is a pixel-display productivity timer and status sign for his desk. It shows when he is focused, on a call or free, and can be set up to work with his computer and apps.\n\nIt is a niche, design-forward gadget most people have never seen.",
+    "links": [
+      {
+        "retailer": "BUSY",
+        "url": "https://busy.bar",
+        "affiliate": false
+      }
+    ],
+    "featured": true,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "playdate",
+    "name": "Playdate",
+    "brand": "Panic",
+    "category": "nerd",
+    "price": 229,
+    "why": "A tiny yellow handheld game console with a crank on the side. Yes, a crank.",
+    "description": "Playdate is a pocket game system from Panic with a black-and-white screen and a fold-out crank used as a controller. It comes with a season of surprise games and a growing catalog of weird and wonderful indie titles.\n\nIt is the kind of gadget that gets passed around the room.",
+    "links": [
+      {
+        "retailer": "Playdate",
+        "url": "https://play.date",
+        "affiliate": false
+      }
+    ],
+    "featured": true,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "analogue-3d",
+    "name": "Analogue 3D",
+    "brand": "Analogue",
+    "category": "nerd",
+    "price": 269.99,
+    "why": "Plays his original Nintendo 64 cartridges in 4K. Childhood, upgraded.",
+    "description": "Analogue 3D is a modern console built to play original N64 cartridges on today's TVs in 4K, with no emulation.\n\nIt often sells out, so check stock early if you are buying for a date.",
+    "links": [
+      {
+        "retailer": "Analogue",
+        "url": "https://analogue.co",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "teenage-engineering-op-1-field",
+    "name": "Teenage Engineering OP-1 Field",
+    "brand": "Teenage Engineering",
+    "category": "nerd",
+    "price": 1999,
+    "priceApprox": true,
     "why": "A synth, sampler and recorder in one beautiful little slab. Pure design-nerd catnip.",
-    "description": "Placeholder description. The full write-up, photos, price and buy link are coming soon.",
-    "links": [] }
+    "description": "The OP-1 Field is a portable synthesizer, sampler and multitrack recorder in a famously minimal aluminum body. Musicians love it, and design nerds keep one on the desk just to look at.",
+    "links": [
+      {
+        "retailer": "Teenage Engineering",
+        "url": "https://teenage.engineering/products/op-1",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "hak5-security-tools",
+    "name": "Hak5 security tools",
+    "brand": "Hak5",
+    "category": "nerd",
+    "price": 100,
+    "priceLabel": "~$100–$200",
+    "priceApprox": true,
+    "why": "The pro gear security testers use, like the USB Rubber Ducky, for the guy who works in IT or cybersecurity.",
+    "description": "Hak5 makes tools used by professional penetration testers and IT security teams to test their own networks, like the USB Rubber Ducky and WiFi Pineapple. They also publish great tutorials.\n\nBest for someone who works in, or is studying, IT and security.",
+    "links": [
+      {
+        "retailer": "Hak5",
+        "url": "https://shop.hak5.org",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "makera-z1-desktop-cnc",
+    "name": "Makera Z1 Desktop CNC",
+    "brand": "Makera",
+    "category": "workshop",
+    "price": 1399,
+    "priceLabel": "From $1,399",
+    "why": "A real CNC mill that fits on a desk. He can carve wood, plastics and soft metals at home.",
+    "description": "The Makera Z1 is Makera's entry-level desktop CNC machine. It brings computer-controlled carving and milling to a home workshop or office without needing a garage full of equipment.",
+    "links": [
+      {
+        "retailer": "Makera",
+        "url": "https://global.makera.com/collections/machines",
+        "affiliate": false
+      }
+    ],
+    "featured": true,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "makera-carvera-air",
+    "name": "Makera Carvera Air",
+    "brand": "Makera",
+    "category": "workshop",
+    "price": 2699,
+    "priceLabel": "From $2,699",
+    "why": "A desktop CNC with automatic tool changes, so he can go from idea to finished part with less babysitting.",
+    "description": "The Carvera Air is a compact desktop CNC from Makera with features usually found on much bigger machines, like quick tool changes and probing.",
+    "links": [
+      {
+        "retailer": "Makera",
+        "url": "https://global.makera.com/collections/machines",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "makera-carvera",
+    "name": "Makera Carvera",
+    "brand": "Makera",
+    "category": "workshop",
+    "price": 5799,
+    "priceLabel": "From $5,799",
+    "why": "The full-size Carvera: an enclosed desktop CNC with an automatic tool changer. The ultimate \"he really doesn't have this\".",
+    "description": "Makera's flagship Carvera is a fully enclosed desktop CNC with an automatic tool changer, auto-probing and a laser module option. It is a serious machine for the guy who makes things in metal and wood.",
+    "links": [
+      {
+        "retailer": "Makera",
+        "url": "https://global.makera.com/collections/machines",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "bambu-lab-h2d",
+    "name": "Bambu Lab H2D 3D Printer",
+    "brand": "Bambu Lab",
+    "category": "workshop",
+    "price": 1899,
+    "priceLabel": "~$1,899+",
+    "priceApprox": true,
+    "why": "A dual-nozzle printer with an optional laser module that turns ideas into parts overnight.",
+    "description": "The Bambu Lab H2D is a large-format, dual-nozzle 3D printer that can print in two materials at once and add a laser or cutting module. Bambu printers are known for working well out of the box.",
+    "links": [
+      {
+        "retailer": "MatterHackers",
+        "url": "https://www.matterhackers.com/store/l/bambu-lab-h2d-3d-printer",
+        "affiliate": false
+      }
+    ],
+    "featured": true,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "xtool-f2-ultra",
+    "name": "xTool F2 Ultra",
+    "brand": "xTool",
+    "category": "workshop",
+    "price": 4299,
+    "priceLabel": "From $4,299",
+    "why": "A dual-laser engraver that marks metal, wood and leather. Personalize anything he owns.",
+    "description": "The xTool F2 Ultra combines a fiber (MOPA) laser and a diode laser in one portable engraver, so it can mark metal in color as well as engrave wood, leather and acrylic.",
+    "links": [
+      {
+        "retailer": "xTool",
+        "url": "https://xtool.com/pages/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "montana-knife-co-speedgoat-2",
+    "name": "Montana Knife Co. Speedgoat 2.0",
+    "brand": "Montana Knife Company",
+    "category": "weapons",
+    "price": 225,
+    "why": "An ultralight hunting knife from a maker whose drops sell out in minutes.",
+    "description": "The Speedgoat is Montana Knife Company's featherweight fixed blade for hunters and backpackers. MKC knives are made in Montana and are famously hard to get, which makes one a great gift.",
+    "links": [
+      {
+        "retailer": "Montana Knife Co.",
+        "url": "https://www.montanaknifecompany.com/collections/the-speedgoat-blade/products/the-speedgoat-fixed-blade-black",
+        "affiliate": false
+      }
+    ],
+    "featured": true,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "hinderer-xm-18",
+    "name": "Hinderer XM-18 3.5\"",
+    "brand": "Rick Hinderer Knives",
+    "category": "weapons",
+    "price": 485,
+    "why": "A collector-grade folder that knife guys talk about in hushed tones.",
+    "description": "The XM-18 is Rick Hinderer's best-known folding knife, made in Ohio and famous for its fit, finish and toughness. It is often sold out, so a new one is a real find.",
+    "links": [
+      {
+        "retailer": "Rick Hinderer Knives",
+        "url": "https://www.rickhindererknives.com/xm-18-3-5-slicer-hollow-ground-20cv-stonewash-dlc-working-finish-blade-g10-working-finish-hardware-sw-dlc-standoffs",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "buck-110-custom",
+    "name": "Buck 110 Custom Shop build",
+    "brand": "Buck Knives",
+    "category": "weapons",
+    "price": 90,
+    "priceLabel": "From ~$90",
+    "priceApprox": true,
+    "why": "Design his own version of the most iconic American pocketknife, engraving and all.",
+    "description": "The Buck 110 Folding Hunter has been around since 1964. Buck's Custom Shop lets you pick the blade steel, handle and bolsters, and add an engraving, so it becomes a one-of-one gift. Upgrades add to the price.",
+    "links": [
+      {
+        "retailer": "Buck Knives",
+        "url": "https://www.buckknives.com/custom-knife/customizable-110-folding-hunter-knife/?sku=CKS110",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "crkt-folding-knives",
+    "name": "CRKT folding knives",
+    "brand": "CRKT",
+    "category": "weapons",
+    "price": 40,
+    "priceLabel": "~$40–$150",
+    "priceApprox": true,
+    "why": "Clever, well-designed pocketknives that punch way above their price.",
+    "description": "CRKT works with well-known custom knife makers to produce affordable folding knives with interesting designs and mechanisms. A good pick when you want something cool under $150.",
+    "links": [
+      {
+        "retailer": "CRKT",
+        "url": "https://www.crkt.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "new-west-knifeworks-g-fusion-chef",
+    "name": "New West KnifeWorks 8\" G-Fusion Chef",
+    "brand": "New West KnifeWorks",
+    "category": "bar-and-smoke",
+    "price": 369,
+    "why": "A handmade-in-America chef's knife with a handle so pretty it looks like art.",
+    "description": "New West KnifeWorks makes kitchen knives in Idaho. The G-Fusion chef's knife pairs a high-performance blade with a colorful layered handle. Perfect for the guy who cooks and entertains.",
+    "links": [
+      {
+        "retailer": "New West KnifeWorks",
+        "url": "https://newwestknifeworks.com/products/8-chef-knife",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "albion-the-dane-sword",
+    "name": "Albion \"The Dane\" sword",
+    "brand": "Albion",
+    "category": "weapons",
+    "price": 2277,
+    "priceLabel": "$2,277–$2,389",
+    "why": "A historically accurate Viking-age sword, made to order. Wall-hanger? Not this one.",
+    "description": "Albion makes museum-grade reproductions of historical swords in the US. The Dane is a two-handed Viking-era sword based on original pieces. It is a special order with a long wait (often 18–24 months), so it is a gift for planners.",
+    "links": [
+      {
+        "retailer": "Kult of Athena",
+        "url": "https://www.kultofathena.com/product/albion-the-dane-sword/",
+        "affiliate": false
+      }
+    ],
+    "featured": true,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "pcp-air-rifle",
+    "name": "A precision PCP air rifle",
+    "brand": "Various",
+    "category": "weapons",
+    "price": null,
+    "why": "Quiet, accurate backyard target shooting. Modern air rifles are serious sporting gear.",
+    "description": "Pre-charged pneumatic (PCP) air rifles are popular for target shooting and pest control. Pyramyd AIR and Air Gun Depot are the big specialist shops, with buying guides and expert advice. Check your state and local rules first.",
+    "links": [
+      {
+        "retailer": "Pyramyd AIR",
+        "url": "https://www.pyramydair.com",
+        "affiliate": false
+      },
+      {
+        "retailer": "Air Gun Depot",
+        "url": "https://www.airgundepot.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "centerpoint-crossbow",
+    "name": "CenterPoint crossbow",
+    "brand": "CenterPoint Archery",
+    "category": "weapons",
+    "price": null,
+    "why": "A powerful, accurate crossbow for target practice and hunting season.",
+    "description": "CenterPoint makes crossbows for target shooters and hunters at a range of prices. Check your state's hunting and archery rules before buying.",
+    "links": [
+      {
+        "retailer": "CenterPoint Archery",
+        "url": "https://www.centerpointarchery.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "flaviar-membership",
+    "name": "Flaviar whiskey membership",
+    "brand": "Flaviar",
+    "category": "bar-and-smoke",
+    "price": null,
+    "why": "A membership that sends rare and small-batch spirits he has never tried. For adults 21+.",
+    "description": "Flaviar is a spirits club with tasting boxes, rare bottles and member-only releases. It is a gift that keeps arriving all year. Recipients must be 21 or older.",
+    "links": [
+      {
+        "retailer": "Flaviar",
+        "url": "https://flaviar.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "aged-and-ore-neat-traveler",
+    "name": "Aged & Ore Neat Traveler",
+    "brand": "Aged & Ore",
+    "category": "bar-and-smoke",
+    "price": 50,
+    "priceLabel": "~$50",
+    "priceApprox": true,
+    "why": "A rugged travel whiskey glass that packs flat, so he never drinks from a hotel cup again.",
+    "description": "The Neat Traveler is a travel-friendly tasting glass set designed to protect the glass in a bag. A small, thoughtful gift for the whiskey guy who travels.",
+    "links": [
+      {
+        "retailer": "Aged & Ore",
+        "url": "https://agedandore.com/products/neat-traveler",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "humboldt-humidor",
+    "name": "Humboldt humidor",
+    "brand": "Humboldt Humidors",
+    "category": "bar-and-smoke",
+    "price": 150,
+    "priceLabel": "~$150–$500",
+    "priceApprox": true,
+    "why": "A proper humidor to keep his cigars in perfect shape, and look great doing it.",
+    "description": "Humboldt makes handsome desktop and cabinet humidors. A good humidor keeps cigars at the right humidity for years. For adults 21+.",
+    "links": [
+      {
+        "retailer": "Humboldt Humidors",
+        "url": "https://humboldthumidors.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "grovemade-desk-shelf",
+    "name": "Grovemade Desk Shelf",
+    "brand": "Grovemade",
+    "category": "desk-and-edc",
+    "price": 200,
+    "priceLabel": "~$200+",
+    "priceApprox": true,
+    "why": "A solid wood desk shelf that makes his setup look like it belongs in a design magazine.",
+    "description": "Grovemade makes beautiful desk accessories in Portland, Oregon. The Desk Shelf lifts his monitor and creates tidy storage underneath, in walnut or maple.",
+    "links": [
+      {
+        "retailer": "Grovemade",
+        "url": "https://grovemade.com/product/wood-desk-shelf",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "tactile-turn-bolt-action-pen",
+    "name": "Tactile Turn Bolt Action Pen (titanium)",
+    "brand": "Tactile Turn",
+    "category": "desk-and-edc",
+    "price": 99,
+    "priceLabel": "~$99",
+    "priceApprox": true,
+    "why": "A machined titanium bolt-action pen. Satisfying to click, built to last forever.",
+    "description": "Tactile Turn machines pens in Texas. The Bolt Action pen uses a rifle-style bolt to extend the tip and takes common refills. It is the EDC upgrade he will use every day.",
+    "links": [
+      {
+        "retailer": "Blade HQ",
+        "url": "https://www.bladehq.com/item--Tactile-Turn-Bolt-Action-Pen-Titanium-Standard--222164",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "onewheel-gt-s-series",
+    "name": "Onewheel GT S-Series",
+    "brand": "Future Motion",
+    "category": "garage-and-ride",
+    "price": 2900,
+    "why": "An electric one-wheeled board that feels like snowboarding on pavement and trails.",
+    "description": "Onewheel boards balance on a single wheel and are steered by leaning. The GT S-Series is built for speed and rough terrain. The Rally XL version is $3,500.",
+    "links": [
+      {
+        "retailer": "Onewheel",
+        "url": "https://onewheel.com/products/onewheel-gt-s-series",
+        "affiliate": false
+      }
+    ],
+    "featured": true,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "super73-r-adventure",
+    "name": "SUPER73-R Adventure",
+    "brand": "SUPER73",
+    "category": "garage-and-ride",
+    "price": 3000,
+    "priceLabel": "~$3,000+",
+    "priceApprox": true,
+    "why": "A moto-style e-bike that looks like a vintage motorcycle and rides like a blast.",
+    "description": "SUPER73 e-bikes have a retro motorcycle look with modern electric power and suspension. The R Adventure is set up for longer rides and rougher roads.",
+    "links": [
+      {
+        "retailer": "SUPER73",
+        "url": "https://super73.com/products/super73-r-adventure-series-core",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "fanatec-sim-racing-wheel",
+    "name": "Fanatec sim-racing wheel base",
+    "brand": "Fanatec",
+    "category": "garage-and-ride",
+    "price": 500,
+    "priceLabel": "~$500+",
+    "priceApprox": true,
+    "why": "A direct-drive racing wheel that turns his gaming setup into a real cockpit.",
+    "description": "Fanatec makes high-end sim racing wheels, pedals and cockpits for PC and consoles. A direct-drive wheel base gives realistic force feedback that cheap wheels can't match.",
+    "links": [
+      {
+        "retailer": "Fanatec",
+        "url": "https://fanatec.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "ooni-karu-2-pro",
+    "name": "Ooni Karu 2 Pro pizza oven",
+    "brand": "Ooni",
+    "category": "outdoor",
+    "price": 849.95,
+    "why": "Restaurant-quality pizza in 60 seconds, in his own backyard.",
+    "description": "The Ooni Karu 2 Pro is a multi-fuel outdoor pizza oven that burns wood, charcoal or gas (with an adapter). It has a glass door and a built-in thermometer to keep an eye on things.",
+    "links": [
+      {
+        "retailer": "Williams Sonoma",
+        "url": "https://www.williams-sonoma.com/products/ooni-karu-2-pro-pizza-oven",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "snow-peak-takibi-fire-grill",
+    "name": "Snow Peak Takibi Fire & Grill",
+    "brand": "Snow Peak",
+    "category": "outdoor",
+    "price": 349.95,
+    "why": "A beautifully engineered Japanese fire pit that folds flat and doubles as a grill.",
+    "description": "Snow Peak's Takibi Fire & Grill is a stainless steel campfire stand that keeps the fire off the ground and folds flat for travel. Add the grill grate and it cooks dinner too.",
+    "links": [
+      {
+        "retailer": "REI",
+        "url": "https://www.rei.com/product/114852/snow-peak-takibi-fire-grill",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "biolite-firepit-plus",
+    "name": "BioLite FirePit+",
+    "brand": "BioLite",
+    "category": "outdoor",
+    "price": 300,
+    "priceLabel": "~$300",
+    "priceApprox": true,
+    "why": "A smart fire pit with fans that cut the smoke, controlled from his phone.",
+    "description": "The BioLite FirePit+ uses a battery-powered fan to feed the flames, so the fire burns hotter with less smoke. It also works as a grill.",
+    "links": [
+      {
+        "retailer": "BioLite",
+        "url": "https://www.bioliteenergy.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "solo-stove-bonfire",
+    "name": "Solo Stove Bonfire",
+    "brand": "Solo Stove",
+    "category": "outdoor",
+    "price": 300,
+    "priceLabel": "~$300",
+    "priceApprox": true,
+    "why": "The famously low-smoke fire pit that made backyard fires cool again.",
+    "description": "Solo Stove's Bonfire uses a double-wall design to burn wood more completely, which means much less smoke. It is portable enough for camping too.",
+    "links": [
+      {
+        "retailer": "Solo Stove",
+        "url": "https://www.solostove.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "mysterious-package-company",
+    "name": "The Mysterious Package Company experience",
+    "brand": "The Mysterious Package Company",
+    "category": "oddities",
+    "price": 100,
+    "priceLabel": "~$100–$350",
+    "priceApprox": true,
+    "why": "A story that arrives in his mailbox as real letters and strange artifacts. He won't know it's a gift at first.",
+    "description": "The Mysterious Package Company creates immersive stories told through real mailed letters, objects and artifacts that arrive over days or weeks. It is the ultimate surprise for the guy who has everything.",
+    "links": [
+      {
+        "retailer": "The Mysterious Package Company",
+        "url": "https://www.mysteriouspackage.com",
+        "affiliate": false
+      }
+    ],
+    "featured": true,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "handmade-nixie-tube-clock",
+    "name": "Handmade Nixie tube clock",
+    "brand": "Uncommon Goods",
+    "category": "oddities",
+    "price": null,
+    "why": "A clock that glows with vintage Nixie tubes, handmade in Massachusetts.",
+    "description": "Nixie tubes are glowing number displays from the 1950s and 60s. This clock is handmade in Massachusetts and brings that warm orange glow to his desk.",
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/nixie-tube-clock",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "authentic-1950s-nixie-tube-clock",
+    "name": "Authentic 1950s Nixie tube clock",
+    "brand": "Hammacher Schlemmer",
+    "category": "oddities",
+    "price": null,
+    "why": "A clock built with real 1950s-era Nixie tubes. Retro-futuristic and totally unique.",
+    "description": "This Nixie clock uses authentic vintage tubes to display the time in glowing orange numerals. A conversation piece for any desk or shelf.",
+    "links": [
+      {
+        "retailer": "Hammacher Schlemmer",
+        "url": "https://www.hammacher.com/product/authentic-1950s-nixie-tube-clock",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "meteorite-specimen",
+    "name": "A real meteorite",
+    "brand": "Aerolite Meteorites",
+    "category": "oddities",
+    "price": 50,
+    "priceLabel": "~$50–$5,000",
+    "priceApprox": true,
+    "why": "Something that fell from space. Hard to top that.",
+    "description": "Aerolite Meteorites sells authenticated meteorite specimens, from small fragments to museum-grade pieces. Pair it with a display case for the shelf.",
+    "links": [
+      {
+        "retailer": "Aerolite Meteorites",
+        "url": "https://aerolite.org",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "fossil-specimen",
+    "name": "A genuine fossil",
+    "brand": "Fossil Farms",
+    "category": "oddities",
+    "price": null,
+    "why": "A real dinosaur tooth, trilobite or ammonite for his shelf.",
+    "description": "Fossil Farms sells real fossils, from small shark teeth and trilobites to large display pieces, with descriptions of where each was found.",
+    "links": [
+      {
+        "retailer": "Fossil Farms",
+        "url": "https://www.fossilfarms.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "benchmade-folder",
+    "name": "Benchmade folding knife",
+    "brand": "Benchmade",
+    "category": "desk-and-edc",
+    "price": 150,
+    "priceLabel": "~$150–$450",
+    "priceApprox": true,
+    "why": "An American-made folder that becomes the thing he grabs every single morning.",
+    "description": "Benchmade makes premium folding knives in Oregon, including the famous Bugout and Mini Bugout. Many models can be customized with colors and engraving.",
+    "links": [
+      {
+        "retailer": "Benchmade",
+        "url": "https://www.benchmade.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-07",
+    "restricted": true
+  }
 ]

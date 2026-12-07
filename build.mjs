@@ -26,6 +26,7 @@ for (const p of products) {
 
 // ---------- helpers ----------
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const priceText = (p) => p.priceLabel || money(p.price);
 const money = (n) => (n == null ? null : '$' + Number(n).toLocaleString('en-US', { maximumFractionDigits: n % 1 ? 2 : 0 }));
 const catUrl = (c) => `/c/${c.slug}/`;
 const prodUrl = (p) => `/p/${p.slug}/`;
@@ -108,7 +109,7 @@ function card(p) {
     <h3><a href="${prodUrl(p)}">${esc(p.name)}</a></h3>
     <p class="why">${esc(p.why)}</p>
     <div class="card-foot">
-      <span class="price">${money(p.price) || '&nbsp;'}</span>
+      <span class="price">${esc(priceText(p) || '') || '&nbsp;'}</span>
       ${main
         ? `<a class="btn-outline" href="${esc(main.url)}" rel="${buyRel(main)}" target="_blank">Check price →</a>`
         : `<a class="btn-outline" href="${prodUrl(p)}">See why →</a>`}
@@ -229,6 +230,7 @@ for (const p of products) {
   const links = p.links || [];
   const related = products.filter((x) => x.category === p.category && x !== p).slice(0, 3);
   const restricted = p.restricted || p.category === 'weapons';
+  const adult = p.category === 'bar-and-smoke' && p.slug !== 'new-west-knifeworks-g-fusion-chef';
   const img = p.image
     ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" width="1200" height="900">`
     : `<div class="ph ph-lg" aria-hidden="true">Photo coming soon</div>`;
@@ -242,13 +244,14 @@ for (const p of products) {
       <h1>${esc(p.name)}</h1>
       ${p.brand ? `<p class="brand">by ${esc(p.brand)}</p>` : ''}
       <p class="why big">${esc(p.why)}</p>
-      ${p.price != null ? `<p class="price-lg">${money(p.price)} <span class="muted small">approx. price, check the seller for today's price</span></p>` : ''}
+      ${priceText(p) ? `<p class="price-lg">${esc(priceText(p))} <span class="muted small">${p.priceApprox ? 'approximate price' : 'list price'} as of ${esc(p.added ? new Date(p.added + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : 'our last check')}. Check the seller for today's price.</span></p>` : ''}
       <div class="buy">
         ${links.length
           ? links.map((l, i) => `<a class="${i ? 'btn-ghost' : 'btn'}" href="${esc(l.url)}" rel="${buyRel(l)}" target="_blank">${i ? 'Also at' : 'Check price at'} ${esc(l.retailer)} →</a>`).join('\n        ')
           : `<p class="note">Buy link coming soon.</p>`}
       </div>
       ${links.some((l) => l.affiliate !== false) ? `<p class="muted small">We may earn a commission if you buy through these links. <a href="/disclosure/">How this works</a></p>` : ''}
+      ${adult ? `<p class="note">For adults 21 and over.</p>` : ''}
       ${restricted ? `<p class="note">Check your state and local laws before buying. Some sellers won't ship this item to every state.</p>` : ''}
     </div>
   </div>
