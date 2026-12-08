@@ -10,12 +10,27 @@ const products = JSON.parse(fs.readFileSync(path.join(root, 'data/products.json'
 const dir = path.join(root, 'public/img/products');
 fs.mkdirSync(dir, { recursive: true });
 let ok = 0, fail = 0;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+// Wikimedia asks for an identifying User-Agent and rate-limits bursts (HTTP 429),
+// so pace those requests and retry with backoff.
+async function get(url) {
+  const wm = /wikimedia\.org/.test(url);
+  const headers = { 'User-Agent': wm ? 'TheGuyWhoHasItAllImageBuild/1.0 (https://theguywhohasitall.com)' : 'Mozilla/5.0 (compatible; TheGuyWhoHasItAll site build)' };
+  for (let i = 0; ; i++) {
+    if (wm) await sleep(2000);
+    const res = await fetch(url, { headers });
+    if ((res.status !== 429 && res.status !== 503) || i >= 4) return res;
+    const wait = Number(res.headers.get('retry-after')) || 10 * (i + 1);
+    console.log(`  ${res.status}, retrying in ${wait}s`);
+    await sleep(Math.min(wait, 60) * 1000);
+  }
+}
 for (const p of products) {
   if (!p.imageSrc) continue;
   const out = path.join(dir, `${p.slug}.webp`);
   if (fs.existsSync(out)) { ok++; continue; }
   try {
-    const res = await fetch(p.imageSrc, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; TheGuyWhoHasItAll site build)' } });
+    const res = await get(p.imageSrc);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     let buf = Buffer.from(await res.arrayBuffer());
     // Press kits shipped as .zip: imageZipEntry is a regex picking the file inside.
