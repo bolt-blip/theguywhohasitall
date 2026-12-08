@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { icon } from './icons.mjs';
+import crypto from 'node:crypto';
 
 const root = path.dirname(new URL(import.meta.url).pathname);
 const out = path.join(root, 'dist');
@@ -44,6 +45,10 @@ const latest = (...ds) => ds.filter(Boolean).sort().pop();
 for (const p of products) {
   if (!p.image && fs.existsSync(path.join(root, 'public/img/products', `${p.slug}.webp`))) p.image = `/img/products/${p.slug}.webp`;
 }
+
+// Cache-busting versions for CSS/JS
+const ver = (f) => crypto.createHash('sha1').update(fs.readFileSync(path.join(root, 'public', f))).digest('hex').slice(0, 8);
+const cssV = ver('assets/site.css'), jsV = ver('assets/site.js');
 
 // ---------- helpers ----------
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -107,7 +112,7 @@ ${site.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=$
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=${cssV}">
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 </head>
 <body>
@@ -138,7 +143,7 @@ ${body}
     </div>
   </div>
 </footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=${jsV}" defer></script>
 </body>
 </html>
 `;
