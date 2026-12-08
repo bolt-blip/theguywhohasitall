@@ -74,6 +74,8 @@ const makeTitle = (title) => {
   return withBrand.length <= 65 ? withBrand : title;
 };
 const absUrl = (u) => (!u ? null : u.startsWith('http') ? u : site.url + u);
+// "Save to Pinterest" link: plain URL, no Pinterest script or tracking on the page.
+const pinLink = (pageUrl, media, text) => media ? `<a class="btn-outline pin-save" href="https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(site.url + pageUrl)}&media=${encodeURIComponent(absUrl(media))}&description=${encodeURIComponent(text)}" target="_blank" rel="noopener nofollow">Save to Pinterest</a>` : '';
 
 // Raw verification snippets (affiliate networks etc.) placed on the homepage only; delete the file once verified.
 const homeVerify = fs.existsSync(path.join(root, 'data/verify/homepage.html')) ? fs.readFileSync(path.join(root, 'data/verify/homepage.html'), 'utf8') : '';
@@ -436,6 +438,7 @@ for (const p of products) {
     ${faqs.length ? `<h2>Questions</h2><div class="faq">${faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>` : ''}
     ${guidesFor(p).length ? `<h2>Featured in</h2><ul class="featured-in">${guidesFor(p).map((g) => `<li><a href="/guides/${g.slug}/">${esc(g.title)}</a></li>`).join('')}</ul>` : ''}
     <p class="more-links">More ideas: <a href="${catUrl(c)}">all ${esc(c.name)} gifts</a>${budget ? ` · <a href="/budget/${budget.slug}/">${esc(budget.label.toLowerCase().startsWith('go big') ? 'gifts over $2,000' : 'gifts ' + budget.label.replace(/^Under/, 'under'))}</a>` : ''} · <a href="/gifts/">every gift</a></p>
+    ${pinLink(prodUrl(p), p.image, `${p.name}: gift idea for the man who has everything`)}
   </div>
 </article>
 ${related.length ? `<section class="band"><div class="wrap section"><h2>More ${esc(c.name)} finds</h2>${grid(related)}</div></section>` : ''}
@@ -521,6 +524,7 @@ const pickRow = (p, note, n) => {
 </article>`;
 };
 
+
 for (const g of guides) {
   const url = `/guides/${g.slug}/`;
   const picks = guidePicks(g);
@@ -538,6 +542,7 @@ for (const g of guides) {
     <p class="kicker">${esc(g.kicker || 'Gift guide')}</p>
     <h1>${esc(g.title)}</h1>
     <p class="byline">By the editors of ${esc(site.name)} · Updated <time datetime="${g.updated || g.published}">${fmtDate(g.updated || g.published)}</time> · ${picks.length} picks</p>
+    ${pinLink(url, picks.find((x) => x.image)?.image, g.title)}
     <div class="prose guide-intro">${paras(g.intro)}</div>
     <p class="muted small guide-disclosure">We pick everything ourselves. If you buy through our links we may earn a commission, at no cost to you. <a href="/disclosure/">How this works</a></p>
     ${hasRestricted ? '<p class="note">Some picks below are blades or sporting weapons. Check your state and local laws before buying; some sellers won\'t ship to every state.</p>' : ''}
