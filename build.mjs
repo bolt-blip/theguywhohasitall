@@ -114,6 +114,8 @@ ${site.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=$
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',${JSON.stringify(site.ga4Id)});</script>` : ''}
 <meta name="theme-color" content="#101010">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -124,7 +126,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap row">
-    <a class="logo" href="/">The Guy Who Has It All<span>.</span></a>
+    <a class="logo" href="/"><svg viewBox="0 0 100 100" width="30" height="30" aria-hidden="true" focusable="false"><rect x="6" y="6" width="88" height="88" rx="14" fill="#EDEAE3"/><circle cx="50" cy="50" r="30" fill="#101010" stroke="#E2B84A" stroke-width="8"/><rect x="46.5" y="28" width="7" height="44" rx="3" transform="rotate(0 50 50)" fill="#E2B84A"/><rect x="46.5" y="28" width="7" height="44" rx="3" transform="rotate(60 50 50)" fill="#E2B84A"/><rect x="46.5" y="28" width="7" height="44" rx="3" transform="rotate(120 50 50)" fill="#E2B84A"/></svg><b>The Guy Who Has It All<span>.</span></b></a>
     <nav aria-label="Main">
       <a href="/gifts/">All gifts</a>
       <a href="/guides/">Gift guides</a>

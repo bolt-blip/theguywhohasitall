@@ -19,7 +19,7 @@ p{margin:0}
 
 .site-header{border-bottom:1px solid var(--line)}
 .site-header .row{padding-top:18px;padding-bottom:18px}
-.logo{font-family:var(--head);font-weight:700;font-size:20px;color:var(--text);letter-spacing:-.01em}.logo span{color:var(--brass)}
+.logo{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:20px;color:var(--text);letter-spacing:-.01em}.logo svg{flex:none}.logo b{font-weight:inherit}.logo span{color:var(--brass)}
 .site-header nav{display:flex;flex-wrap:wrap;gap:22px;font-size:15px}
 .site-header nav a{color:#C9C5BC}.site-header nav a:hover{color:var(--brass)}
 
