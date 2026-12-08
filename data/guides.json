@@ -304,6 +304,10 @@
           {
             "slug": "honda-motocompacto",
             "note": "A Honda scooter that folds into a box. Easy to wrap, impossible to guess."
+          },
+          {
+            "slug": "lego-barad-dur-10333",
+            "note": "Sauron's tower in 5,471 pieces, with a glowing Eye. The build will fill his holidays."
           }
         ]
       },
@@ -687,6 +691,10 @@
           {
             "slug": "decent-de1-espresso",
             "note": "A tablet-brained espresso machine that coffee obsessives dream about."
+          },
+          {
+            "slug": "lego-barad-dur-10333",
+            "note": "A 33-inch LEGO Barad-dûr with a light-up Eye of Sauron. The ultimate display piece for a Tolkien fan."
           }
         ]
       }
@@ -1308,6 +1316,10 @@
           {
             "slug": "teenage-engineering-ep-133",
             "note": "For the gamer who also makes music: a pocket sampler and drum machine."
+          },
+          {
+            "slug": "lego-barad-dur-10333",
+            "note": "A giant LEGO Barad-dûr to tower over his setup."
           }
         ]
       }
