@@ -571,6 +571,58 @@ simple('privacy', 'Privacy', `
 ${site.ga4Id ? `<p>We use Google Analytics to count visitors and see which pages and links are popular. It sets cookies and collects things like the pages you view, your approximate location, device and browser. We don't use it to identify you, and we don't sell this data. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out add-on</a> or by blocking cookies. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses this data</a>.</p>` : ''}
 <p>Questions: <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`, 'Privacy policy for The Guy Who Has It All.');
 
+// Registry demo (prototype only: saves in this browser, no backend, not in sitemap or nav)
+{
+  const items = products.filter((p) => !p.placeholder).map((p) => ({ s: p.slug, n: p.name, c: catBySlug[p.category].name, i: p.image || null }));
+  write('registry-demo/index.html', layout({
+    title: 'His list (demo)', canonical: '/registry-demo/', noindex: true,
+    description: 'Demo of the Have it / Want it gift list.',
+    body: `<section class="wrap page-head reg">
+  <p class="kicker">Demo · nothing leaves your browser</p>
+  <h1>His list</h1>
+  <p class="lede">He marks what he already has and what he wants. You look him up before you buy.</p>
+  <div class="chips reg-tabs" role="tablist">
+    <button class="chip on" data-tab="mine" role="tab" aria-selected="true">Make my list</button>
+    <button class="chip" data-tab="find" role="tab" aria-selected="false">Look someone up</button>
+  </div>
+  <div class="reg-panel" data-panel="mine">
+    <form class="reg-step" data-step="phone">
+      <h2>1. Verify your number</h2>
+      <p class="muted">We text you a 6-digit code. That's the only text we'll ever send.</p>
+      <div class="reg-row"><input name="first" placeholder="First name" required maxlength="30" autocomplete="given-name"><input name="phone" type="tel" placeholder="(555) 555-0123" required autocomplete="tel"><button class="btn">Text me a code</button></div>
+    </form>
+    <form class="reg-step" data-step="code" hidden>
+      <h2>2. Enter the code</h2>
+      <p class="muted">Demo: no text is sent. Use <strong>123456</strong>.</p>
+      <div class="reg-row"><input name="code" inputmode="numeric" maxlength="6" placeholder="123456" required><button class="btn">Verify</button></div>
+      <p class="reg-err" hidden></p>
+    </form>
+    <div class="reg-step" data-step="list" hidden>
+      <div class="reg-bar">
+        <p><strong class="reg-who"></strong> · <span class="reg-count"></span></p>
+        <label class="reg-switch"><input type="checkbox" data-optin> Let people find my list by my number</label>
+        <button class="btn-outline" data-share>Copy share link</button>
+        <button class="btn-ghost" data-delete>Delete my list</button>
+      </div>
+      <p class="muted small reg-share-msg" hidden></p>
+      <div class="chips reg-filter"><button class="chip on" data-f="all">All</button><button class="chip" data-f="want">Want it</button><button class="chip" data-f="have">Has it</button></div>
+      <ul class="reg-items"></ul>
+    </div>
+  </div>
+  <div class="reg-panel" data-panel="find" hidden>
+    <form class="reg-step" data-step="lookup">
+      <h2>Who are you shopping for?</h2>
+      <p class="muted">Enter his full number. You'll only see a list if he chose to share it.</p>
+      <div class="reg-row"><input name="phone" type="tel" placeholder="(555) 555-0123" required><button class="btn">Look him up</button></div>
+    </form>
+    <div class="reg-result"></div>
+  </div>
+</section>
+<script>window.REG_ITEMS=${JSON.stringify(items).replace(/</g, '\\u003c')}</script>
+<script src="/assets/registry-demo.js?v=${ver('assets/registry-demo.js')}" defer></script>`,
+  }));
+}
+
 // 404
 write('404.html', layout({
   title: 'Not found', canonical: '/404.html', noindex: true,
