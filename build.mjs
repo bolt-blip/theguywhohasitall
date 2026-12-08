@@ -126,7 +126,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap row">
-    <a class="logo" href="/"><svg viewBox="0 0 100 100" width="30" height="30" aria-hidden="true" focusable="false"><rect x="6" y="6" width="88" height="88" rx="14" fill="#EDEAE3"/><circle cx="50" cy="50" r="30" fill="#101010" stroke="#E2B84A" stroke-width="8"/><rect x="46.5" y="28" width="7" height="44" rx="3" transform="rotate(0 50 50)" fill="#E2B84A"/><rect x="46.5" y="28" width="7" height="44" rx="3" transform="rotate(60 50 50)" fill="#E2B84A"/><rect x="46.5" y="28" width="7" height="44" rx="3" transform="rotate(120 50 50)" fill="#E2B84A"/></svg><b>The Guy Who Has It All<span>.</span></b></a>
+    <a class="logo" href="/"><svg viewBox="0 0 100 100" width="36" height="36" aria-hidden="true" focusable="false"><rect x="2" y="22" width="12" height="17" rx="3" fill="#E2B84A"/><rect x="2" y="61" width="12" height="17" rx="3" fill="#E2B84A"/><rect x="9" y="6" width="85" height="88" rx="13" fill="#1C1C1C" stroke="#E2B84A" stroke-width="4"/><circle cx="51.5" cy="50" r="29" fill="#0A0A0A" stroke="#E2B84A" stroke-width="8"/><rect x="48" y="29" width="7" height="42" rx="3" transform="rotate(0 51.5 50)" fill="#E2B84A"/><rect x="48" y="29" width="7" height="42" rx="3" transform="rotate(60 51.5 50)" fill="#E2B84A"/><rect x="48" y="29" width="7" height="42" rx="3" transform="rotate(120 51.5 50)" fill="#E2B84A"/></svg><b>The Guy Who Has It All<span>.</span></b></a>
     <nav aria-label="Main">
       <a href="/gifts/">All gifts</a>
       <a href="/guides/">Gift guides</a>
