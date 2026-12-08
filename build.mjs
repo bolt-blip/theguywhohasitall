@@ -145,7 +145,7 @@ ${body}
     ${guides.length ? `<nav aria-label="Gift guides" class="foot-cats foot-guides">${guides.map((g) => `<a href="/guides/${g.slug}/">${esc(g.title)}</a>`).join('')}</nav>` : ''}
     <div class="row foot-bottom">
       <p class="disclosure">We pick everything on this site ourselves. If you buy through our links, we may earn a commission. It never changes your price. <a href="/disclosure/">Affiliate disclosure</a></p>
-      <p>&copy; ${year} TheGuyWhoHasItAll.com · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a></p>
+      <p>&copy; ${year} TheGuyWhoHasItAll.com · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a>${site.instagram ? ` · <a href="https://www.instagram.com/${esc(site.instagram)}/" rel="me noopener" target="_blank">Instagram @${esc(site.instagram)}</a>` : ''}</p>
     </div>
   </div>
 </footer>
@@ -271,6 +271,7 @@ const org = {
   url: site.url + '/',
   logo: { '@type': 'ImageObject', url: site.url + '/og/logo.png', width: 512, height: 512 },
   ...(site.email ? { email: site.email } : {}),
+  ...(site.instagram ? { sameAs: [`https://www.instagram.com/${site.instagram}/`] } : {}),
 };
 
 const crumbs = (items) => ({
