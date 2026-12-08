@@ -314,7 +314,7 @@ const urls = [];
     </div>
     ${(() => { const h = products.find((p) => p.heroPick) || finds[0]; const hc = catBySlug[h.category]; return `<a class="hero-pick" href="${prodUrl(h)}">
       <span class="tag">Find of the week</span>
-      ${art(h, true)}
+      ${h.image ? `<img class="hero-pick-img" src="${esc(h.image)}" alt="${esc(altFor(h))}" width="680" height="425" fetchpriority="high">` : art(h, true)}
       <span class="hero-pick-body">
         <span class="eyebrow">${esc(hc.name)}</span>
         <span class="hero-pick-name">${esc(h.name)}</span>
