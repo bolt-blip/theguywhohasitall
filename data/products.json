@@ -953,8 +953,8 @@
     "links": [
       {
         "retailer": "Prusa",
-        "url": "https://www.prusa3d.com/product/prusa-core-one/",
-        "affiliate": false
+        "url": "https://www.prusa3d.com/product/prusa-core-one/#a_aid=theguywhohasitall",
+        "affiliate": true
       }
     ],
     "added": "2026-12-08",
