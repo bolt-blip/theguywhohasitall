@@ -2117,7 +2117,11 @@
     ],
     "whoFor": "The engineer, the science nerd, or anyone who likes having something on the desk that makes visitors ask \"why is that so heavy?\"",
     "buyingTip": "The 1-inch size is the classic. The 1.5-inch weighs a full kilogram but costs much more. Get it engraved with the element symbol for the full effect.",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "imageSrc": "https://www.tungsten.com/cdn/shop/files/small_cube__24639.jpg",
+    "imageCredit": "Image: Midwest Tungsten Service",
+    "imageCreditUrl": "https://www.tungsten.com/products/tungsten-cube",
+    "imageFit": "contain"
   },
   {
     "slug": "himitsu-bako-puzzle-box",
@@ -2169,7 +2173,11 @@
     ],
     "whoFor": "The retro TV nostalgic, the desk-gadget collector, or the guy who still quotes old sitcoms.",
     "buyingTip": "Preload it with his favorite show or family videos before you wrap it, using TinyCircuits' free converter. There's also an even smaller TinyTV Mini at the same price.",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "imageSrc": "https://www.dropbox.com/scl/fo/ee2lbvx0oevx16tqtz94u/ADjb4-gpo-uzm4jnq1oouZ8/Colored-TV-front-packaging.png?rlkey=nt0slic8oz1qphcpt0x4n1r3t&dl=1",
+    "imageCredit": "Image: TinyCircuits",
+    "imageCreditUrl": "https://tinycircuits.com/products/tinytv-2",
+    "imageFit": "contain"
   },
   {
     "slug": "walnut-gramophone-speaker",
