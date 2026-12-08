@@ -90,6 +90,14 @@
           {
             "slug": "benchmade-folder",
             "note": "An American-made pocketknife he'll grab every single morning, with custom colors and engraving available."
+          },
+          {
+            "slug": "pentax-17-film-camera",
+            "note": "A brand-new film camera with 72 shots per roll, for the guy with every digital gadget."
+          },
+          {
+            "slug": "restored-vintage-typewriter",
+            "note": "A serviced 1950s typewriter. No Wi-Fi, no notifications, great sound."
           }
         ]
       },
@@ -149,6 +157,10 @@
           {
             "slug": "biolite-firepit-plus",
             "note": "A smart fire pit with fans that cut the smoke, so his clothes don't smell like a campfire all week."
+          },
+          {
+            "slug": "sweattent-sauna",
+            "note": "A real wood-fired sauna that packs into a bag."
           }
         ]
       },
@@ -258,6 +270,10 @@
           {
             "slug": "meteorite-specimen",
             "note": "A small authenticated meteorite fragment is a stocking stuffer nobody forgets."
+          },
+          {
+            "slug": "roman-coin-colosseum",
+            "note": "A real Roman coin, about $27, with a certificate of authenticity."
           }
         ]
       },
@@ -280,6 +296,10 @@
           {
             "slug": "albion-the-dane-sword",
             "note": "Made to order with a long wait, so wrap the order confirmation in a long box. He'll love the anticipation."
+          },
+          {
+            "slug": "honda-motocompacto",
+            "note": "A Honda scooter that folds into a box. Easy to wrap, impossible to guess."
           }
         ]
       },
@@ -390,6 +410,10 @@
           {
             "slug": "meteorite-specimen",
             "note": "A small authenticated meteorite. A stocking stuffer he'll never forget."
+          },
+          {
+            "slug": "roman-coin-colosseum",
+            "note": "A genuine Roman coin from a big dealer that keeps stock on hand."
           }
         ]
       },
@@ -569,6 +593,10 @@
           {
             "slug": "xtool-f2-ultra",
             "note": "Fiber and diode lasers in one. Color-marks metal and engraves almost anything."
+          },
+          {
+            "slug": "wazer-desktop-waterjet",
+            "note": "A benchtop waterjet that cuts steel, glass and stone."
           }
         ]
       },
@@ -627,6 +655,10 @@
           {
             "slug": "st-dupont-ligne-2",
             "note": "The Paris lighter with the signature ringing cling."
+          },
+          {
+            "slug": "decent-de1-espresso",
+            "note": "A tablet-brained espresso machine that coffee obsessives dream about."
           }
         ]
       }
@@ -664,6 +696,10 @@
           {
             "slug": "clockworkpi-uconsole",
             "note": "A pocket Linux computer kit with a real keyboard. The cyberdeck he always wanted."
+          },
+          {
+            "slug": "vaonis-vespera-ii",
+            "note": "A smart telescope that photographs galaxies to his phone, with no star charts needed."
           }
         ]
       },
@@ -710,6 +746,10 @@
           {
             "slug": "onetesla-ts",
             "note": "A Tesla coil kit that plays music through real sparks."
+          },
+          {
+            "slug": "pentax-17-film-camera",
+            "note": "The first new film camera from a big brand in decades. Analog, on purpose."
           }
         ]
       }
@@ -825,6 +865,10 @@
           {
             "slug": "prusa-core-one",
             "note": "The open-source enthusiast printer, as a kit or assembled."
+          },
+          {
+            "slug": "wazer-desktop-waterjet",
+            "note": "Beyond lasers: a desktop waterjet that cuts metal, stone and glass from a CAD file."
           }
         ]
       },
@@ -923,6 +967,14 @@
           {
             "slug": "wooden-lawn-bowling-set",
             "note": "Backyard bowling in a carry case, for the beach, the lawn or the tailgate."
+          },
+          {
+            "slug": "vaonis-vespera-ii",
+            "note": "Turns any dark backyard into an observatory."
+          },
+          {
+            "slug": "sweattent-sauna",
+            "note": "A six-person wood-fired sauna that sets up in 15 minutes."
           }
         ]
       }
@@ -974,6 +1026,10 @@
           {
             "slug": "purest-cup-pour-over",
             "note": "A filter-free glass pour-over for the guy who takes his morning coffee as seriously as his evening pour."
+          },
+          {
+            "slug": "decent-de1-espresso",
+            "note": "The espresso machine that graphs every shot. The coffee nerd endgame."
           }
         ]
       },
@@ -1060,6 +1116,10 @@
           {
             "slug": "fossil-specimen",
             "note": "A real shark tooth, trilobite or ammonite. Small pieces fit this budget."
+          },
+          {
+            "slug": "roman-coin-colosseum",
+            "note": "A genuine 1,600-year-old Roman coin in a Colosseum display."
           }
         ]
       },
@@ -1255,6 +1315,10 @@
           {
             "slug": "fanatec-sim-racing-wheel",
             "note": "For the off-season: a direct-drive racing wheel for his sim setup."
+          },
+          {
+            "slug": "honda-motocompacto",
+            "note": "Honda's folding electric scooter that packs into a box for the trunk."
           }
         ]
       }
@@ -1284,6 +1348,10 @@
           {
             "slug": "handmade-nixie-tube-clock",
             "note": "Glowing vintage display tubes, handmade into a desk clock."
+          },
+          {
+            "slug": "restored-vintage-typewriter",
+            "note": "A restored manual typewriter, the most satisfying analog machine he will ever own."
           }
         ]
       },
@@ -1356,6 +1424,10 @@
           {
             "slug": "chris-reeve-sebenza-31",
             "note": "A titanium folder with tolerances collectors rave about."
+          },
+          {
+            "slug": "restored-vintage-typewriter",
+            "note": "A 1950s Olympia: hundreds of precision parts that still work perfectly."
           }
         ]
       },
