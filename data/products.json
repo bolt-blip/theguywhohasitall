@@ -1067,5 +1067,186 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "slug": "pizza-axe",
+    "name": "Pizza Axe",
+    "brand": "Uncommon Goods",
+    "category": "oddities",
+    "price": 58,
+    "why": "A pizza cutter shaped like a battle axe, for the guy who wants to split his slices like firewood.",
+    "description": "The Pizza Axe has a stainless-steel blade on an acacia wood handle, and it rocks through a whole pie in one chop. It also works on quesadillas and vegetables.\n\nIt comes with a sheath, so it can hang on the wall next to the pizza oven between uses.",
+    "specs": [
+      "Stainless-steel blade, acacia wood handle",
+      "8.4 x 5.1 inches",
+      "Includes a faux-leather sheath",
+      "Hand wash"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/pizza-axe",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "purest-cup-pour-over",
+    "name": "Purest Cup pour-over coffee maker",
+    "brand": "Etai Rahmil",
+    "category": "bar-and-smoke",
+    "price": 129,
+    "why": "A glass pour-over that brews without any filter at all: no paper, no metal, no plastic.",
+    "description": "Designed by Portland glass artist Etai Rahmil, the Purest Cup uses a textured glass dripper that holds back the grounds by itself, so nothing gets between him and the coffee's flavor.\n\nThe kit includes the dripper, a diffuser lid, a stir stick and a 20-ounce carafe. It's dishwasher safe.",
+    "specs": [
+      "Borosilicate glass",
+      "20-oz carafe",
+      "No filters needed",
+      "Dishwasher safe"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/purest-cup-pour-over-coffee-maker",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "wooden-lawn-bowling-set",
+    "name": "Wooden lawn bowling travel set",
+    "brand": "Uncommon Goods",
+    "category": "outdoor",
+    "price": 120,
+    "why": "A ten-pin bowling alley in a carry case: set it up on the lawn, the beach or the hallway.",
+    "description": "Ten polished hardwood pins and two balls pack into a carrying case and set up anywhere for a game of backyard bowling. It's a great tailgate, beach and family-gathering game.\n\nThe pins stand about nine inches tall.",
+    "specs": [
+      "Solid hardwood, polished finish",
+      "10 pins, 2 balls, carry case",
+      "Pins about 9 inches tall"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/wooden-lawn-bowling-travel-set",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "industrial-drink-dispenser",
+    "name": "Industrial brass and copper drink dispenser",
+    "brand": "Jake Allen",
+    "category": "bar-and-smoke",
+    "price": 160,
+    "why": "Copper pipe, a brass tap and reclaimed wood that turn any bottle into a pour-from-the-wall bar fixture.",
+    "description": "Made by hand in Cheshire, England, by designer Jake Allen. A copper tube fits into a bottle of his choice and feeds a brass tap mounted on a reclaimed wood board, so he can pour whiskey or wine like it's on draft.\n\nThe materials are recycled, so every one looks a little different.",
+    "specs": [
+      "Brass, copper and reclaimed wood",
+      "About 22 x 10 x 6 inches",
+      "Handmade in England"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/industrial-brass-copper-drink-dispenser",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "nitro-cold-brew-machine",
+    "name": "Cartridge-free nitro cold brew machine",
+    "brand": "Uncommon Goods",
+    "category": "bar-and-smoke",
+    "price": 399,
+    "why": "Coffee-shop nitro cold brew at home, made with nitrogen pulled from the air. No cartridges.",
+    "description": "This countertop machine pulls nitrogen out of the air and infuses it into cold brew in about five seconds, giving him the creamy, cascading pour of a nitro tap without buying gas cartridges.\n\nIt works with homemade or store-bought cold brew.",
+    "specs": [
+      "No nitrogen cartridges needed",
+      "Stainless steel and silicone",
+      "About 15 inches tall"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/cartridge-free-nitro-cold-brew-machine",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "artisan-root-beer-kit",
+    "name": "Make-your-own artisan root beer kit",
+    "brand": "Uncommon Goods",
+    "category": "bar-and-smoke",
+    "price": 35,
+    "why": "He brews his own small-batch root beer from real sarsaparilla, birch bark and ginger root.",
+    "description": "This Florida-made kit has everything he needs to make about four liters of old-fashioned root beer from botanicals like sarsaparilla, birch bark, ginger root and juniper. He can mix the syrup into seltzer for instant soda, or bottle it with yeast and let it carbonate naturally.\n\nA QR code links to a how-to video.",
+    "specs": [
+      "Makes about 4 liters",
+      "Bottling kit and yeast included",
+      "Made in the USA"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/make-your-own-artisan-root-beer-kit",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "campfire-beer-caramelizer",
+    "name": "Campfire beer caramelizer",
+    "brand": "Uncommon Goods",
+    "category": "outdoor",
+    "price": 35,
+    "why": "A red-hot steel rod he plunges into a cold beer to caramelize it into a smoky, frothy treat.",
+    "description": "It's the old tavern trick of the hot poker, made for the campfire. He heats the stainless-steel rod in the fire, or in the fireplace on a winter night, then plunges it into a cold beer. The heat caramelizes the sugars and leaves a foamy head with a sweet, smoky edge.\n\nIt's great with bocks and dark beers, and it works in cocktails too. The beech beer-tap handle comes off, so the rod packs flat.",
+    "specs": [
+      "Stainless-steel rod, beech wood handle",
+      "About 20 inches long",
+      "Works at a campfire or fireplace",
+      "Rod is dishwasher safe"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/campfire-beer-caramelizer",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "celestial-tide-dial",
+    "name": "Desktop celestial tide dial",
+    "brand": "Uncommon Goods",
+    "category": "desk-and-edc",
+    "price": 45,
+    "priceLabel": "$45–$95",
+    "why": "A replica of a 1570 navigator's instrument that reads the tides from the moon, with no batteries.",
+    "description": "This dial is a replica of a 16th-century tidal instrument whose original is in a museum. He sets it by the moon to work out the tides, the way sailors did 450 years ago. The larger version adds a nocturnal dial on the back that tells time at night from the stars.\n\nIt's made in Spain from metal and sapele mahogany.",
+    "specs": [
+      "Replica of a 1570 instrument",
+      "Metal and sapele mahogany",
+      "Petite (2-inch face) or Large (5-inch, two-sided)",
+      "Made in Spain"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/desktop-celestial-tide-dial",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
