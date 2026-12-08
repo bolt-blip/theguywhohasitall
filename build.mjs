@@ -228,9 +228,9 @@ const newsletter = () => `<section id="list" class="wrap section-tight">
       <h2>5 cool things. Every Friday.</h2>
       <p>The best new finds before the holidays sneak up on you. No spam.</p>
     </div>
-    <form ${site.newsletter.action ? `action="${esc(site.newsletter.action)}" method="post" target="_blank"` : 'data-pending="true"'} class="news-form">
+    <form ${site.newsletter.action ? `action="${esc(site.newsletter.action)}" method="post" target="_blank" data-live="true"` : 'data-pending="true"'} class="news-form">
       <label for="email" class="sr">Email address</label>
-      <input id="email" name="email" type="email" required placeholder="you@email.com" autocomplete="email">
+      <input id="email" name="email_address" type="email" required placeholder="you@email.com" autocomplete="email">
       <button type="submit">Sign me up</button>
       <p class="news-msg" role="status" hidden></p>
     </form>

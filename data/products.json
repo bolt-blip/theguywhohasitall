@@ -54,7 +54,7 @@
     "added": "2026-12-07",
     "imageSrc": "https://assets.play.date/media/Playdate%20Media%20Kit%204.0.zip",
     "imageCredit": "Panic Playdate media kit",
-    "imageZipEntry": "__list__"
+    "imageZipEntry": "Playdate photos/Playdate-1\\.png$"
   },
   {
     "slug": "analogue-3d",
@@ -842,7 +842,7 @@
     "added": "2026-12-08",
     "imageSrc": "https://prusa.io/prusa-core-one-mediakit",
     "imageCredit": "Prusa Research media kit",
-    "imageZipEntry": "__list__"
+    "imageZipEntry": "Media Kit \\(1\\)\\.jpg$"
   },
   {
     "slug": "st-dupont-ligne-2",

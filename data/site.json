@@ -5,8 +5,8 @@
   "tagline": "Gifts for the impossible-to-shop-for",
   "description": "Rare, niche and ridiculously cool gifts you won't find in the usual places. Hand-picked for the guy who already owns everything.",
   "newsletter": {
-    "action": "",
-    "note": "Set action to the newsletter provider's form URL to turn on signups."
+    "action": "https://app.kit.com/forms/10299957/subscriptions",
+    "note": "Kit (kit.com) free plan, form 10299957 \"Clare form\". Account: Chris Bolt, signed in in his Chrome."
   },
   "budgets": [
     {

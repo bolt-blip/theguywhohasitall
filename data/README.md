@@ -47,3 +47,5 @@ Everything on the site is generated from these files. Add a product by adding an
 
 ## site.json: registry ("His list" at /list/)
 `"registry": { "projectId": "<firebase project id>", "apiKey": "<firebase web API key>" }` turns on the /list/ page (indexed, in nav) and the "I have this / I want this" buttons on product pages. Without it, /list/ is a noindex demo that saves only in the visitor's browser. Lists live in Firestore collection `lists`, keyed by SHA-256 of the phone number; access rules are in `/firestore.rules` (paste into Firebase console > Firestore > Rules when they change). The web API key is public by design; the rules are what protect the data.
+
+- `imageZipEntry` (optional): when `imageSrc` is a press-kit .zip, a regex picking the image file inside it. Leave it unmatched once and the CI log lists the zip contents.

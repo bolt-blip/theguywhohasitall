@@ -52,3 +52,23 @@ document.querySelectorAll('form[data-pending]').forEach((f) => {
     m.textContent = "Thanks! Signups open very soon. We'll be in touch.";
   });
 });
+
+// Live newsletter form (Kit): submit in the background, fall back to a normal post
+document.querySelectorAll('form[data-live]').forEach((f) => {
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const m = f.querySelector('.news-msg');
+    const b = f.querySelector('button');
+    b.disabled = true;
+    try {
+      const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      m.hidden = false;
+      m.textContent = "You're in. Check your inbox to confirm, then look out for Friday.";
+      f.querySelector('input').value = '';
+      if (window.gtag) gtag('event', 'sign_up', { method: 'newsletter' });
+    } catch (err) {
+      f.submit();
+    } finally { b.disabled = false; }
+  });
+});
