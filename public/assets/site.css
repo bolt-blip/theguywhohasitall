@@ -142,3 +142,4 @@ p{margin:0}
 @media (max-width:900px){.hero{grid-template-columns:1fr;gap:40px;padding-top:56px;padding-bottom:56px}.hero-pick{transform:none;max-width:520px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.hero-pick{transform:none}}
 @media (max-width:600px){.site-header .row{gap:10px}.site-header nav{gap:6px 16px;font-size:14px}.proof{gap:8px 20px}}
+.credit{margin-top:8px;font-size:12px;color:var(--dim)}
