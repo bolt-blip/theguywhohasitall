@@ -178,3 +178,15 @@ p{margin:0}
 @media (max-width:640px){.pick{grid-template-columns:1fr}.pick-media .art{min-height:160px}.pick .card-foot{flex-wrap:wrap}}
 @media (max-width:640px){.guide-intro p{font-size:17px}}
 .credit{margin-top:8px;font-size:12px;color:var(--dim)}
+
+/* ---- filter bar ---- */
+.filterbar{display:flex;flex-direction:column;gap:14px;margin-bottom:24px}
+.filter-row{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+.filter-label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);align-self:center;margin-right:4px}
+.chip-sm{min-height:40px;padding:0 16px;font-size:14px}
+.sort{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+.sort select{min-height:40px;padding:0 36px 0 14px;border:1px solid var(--line2);border-radius:999px;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23E2B84A' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center;color:var(--text);font:inherit;font-size:14px;appearance:none;cursor:pointer}
+.filter-count{margin:0}
+.filter-empty{padding:24px 0}
+.band-head a{font-weight:600}
+@media (max-width:600px){.filterbar .filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;margin-right:-24px;padding-right:24px}.filterbar .filters::-webkit-scrollbar{display:none}.filterbar .chip{flex:none}}

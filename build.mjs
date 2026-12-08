@@ -114,6 +114,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
   <div class="wrap row">
     <a class="logo" href="/">The Guy Who Has It All<span>.</span></a>
     <nav aria-label="Main">
+      <a href="/gifts/">All gifts</a>
       <a href="/guides/">Gift guides</a>
       <a href="/#categories">Categories</a>
       <a href="/#finds">This week's finds</a>
@@ -155,7 +156,7 @@ function card(p) {
     ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="680" height="440">`
     : art(p);
   const main = (p.links || [])[0];
-  return `<article class="card" data-cat="${c.slug}">
+  return `<article class="card" data-cat="${c.slug}" data-price="${p.price ?? ''}">
   <a class="card-img" href="${prodUrl(p)}" tabindex="-1" aria-hidden="true">${img}</a>
   <div class="card-body">
     <a class="eyebrow" href="${catUrl(c)}">${esc(c.name)}</a>
@@ -180,6 +181,33 @@ const guideCard = (g) => `<a class="guide-card" href="/guides/${g.slug}/">
 
 const grid = (list, empty = 'Finds for this one are coming soon.') =>
   list.length ? `<div class="grid-finds">${list.map(card).join('\n')}</div>` : `<p class="muted">${empty}</p>`;
+
+// Interactive filter bar (category / price / sort). Works on the .grid-finds that follows it.
+const filterBar = (list, { cats = true } = {}) => {
+  const used = categories.filter((c) => list.some((p) => p.category === c.slug));
+  const prices = site.budgets.filter((b) => list.some((p) => inBudget(p, b)));
+  return `<div class="filterbar" data-filterbar>
+  ${cats && used.length > 1 ? `<div class="filters" role="group" aria-label="Filter by category" data-group="cat">
+    <button type="button" class="chip on" data-value="all" aria-pressed="true">All</button>
+    ${used.map((c) => `<button type="button" class="chip" data-value="${c.slug}" aria-pressed="false">${esc(c.name)}</button>`).join('\n    ')}
+  </div>` : ''}
+  <div class="filter-row">
+    ${prices.length > 1 ? `<div class="filters" role="group" aria-label="Filter by price" data-group="price">
+      <span class="filter-label">Price</span>
+      <button type="button" class="chip chip-sm on" data-value="all" aria-pressed="true">Any</button>
+      ${prices.map((b) => `<button type="button" class="chip chip-sm" data-value="${b.min}-${b.max ?? ''}" aria-pressed="false">${esc(b.label)}</button>`).join('\n      ')}
+    </div>` : ''}
+    <label class="sort">Sort
+      <select data-sort>
+        <option value="default">Our picks</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+      </select>
+    </label>
+  </div>
+  <p class="filter-count muted small" role="status" aria-live="polite"></p>
+</div>`;
+};
 
 const newsletter = () => `<section id="list" class="wrap section-tight">
   <div class="news">
@@ -274,11 +302,9 @@ const urls = [];
   <div class="wrap section">
     <div class="band-head">
       <h2>This week's finds</h2>
-      <div class="filters" role="group" aria-label="Filter finds by category">
-        <button type="button" class="chip on" data-filter="all" aria-pressed="true">All</button>
-        ${usedCats.map((c) => `<button type="button" class="chip" data-filter="${c.slug}" aria-pressed="false">${esc(c.name)}</button>`).join('\n        ')}
-      </div>
+      <a href="/gifts/">See all ${products.length} gifts →</a>
     </div>
+    ${filterBar(finds)}
     ${grid(finds)}
   </div>
 </section>
@@ -318,7 +344,7 @@ for (const c of categories) {
   <p class="count">${list.length} ${list.length === 1 ? 'find' : 'finds'}</p>
   ${c.note ? `<p class="note">${esc(c.note)}</p>` : ''}
 </section>
-<section class="wrap section-tight">${grid(list)}</section>
+<section class="wrap section-tight">${list.length > 3 ? filterBar(list, { cats: false }) : ''}${grid(list)}</section>
 ${(() => { const gs = guides.filter((g) => guidePicks(g).some((p) => p.category === c.slug)).slice(0, 3); return gs.length ? `<section class="wrap section-tight"><h2 class="h3">Gift guides with ${esc(c.name.toLowerCase())} picks</h2><div class="grid-guides">${gs.map(guideCard).join('')}</div></section>` : ''; })()}
 <section class="wrap section-tight">
   <h2 class="h3">More obsessions</h2>
@@ -388,6 +414,25 @@ ${newsletter()}`;
     jsonld: [crumbs([['Home', '/'], [c.name, catUrl(c)], [p.name, prodUrl(p)]]), productLd],
   }));
   if (!p.placeholder) urls.push([prodUrl(p), p.updated || p.added]);
+}
+
+// All gifts page
+{
+  const body = `
+<section class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>All gifts</span></nav>
+  <h1>Every gift for the guy who has everything</h1>
+  <p class="lede">All ${products.length} finds in one place. Filter by his obsession and your budget.</p>
+</section>
+<section class="wrap section-tight">${filterBar(products)}${grid(products)}</section>
+${newsletter()}`;
+  write('gifts/index.html', layout({
+    title: 'All gifts for the man who has everything',
+    description: `Browse all ${products.length} hand-picked gifts for men who have everything. Filter by category and price, from under $100 to go-big gifts.`,
+    canonical: '/gifts/', body,
+    jsonld: [crumbs([['Home', '/'], ['All gifts', '/gifts/']]), itemList('All gifts', products, '/gifts/')],
+  }));
+  urls.push(['/gifts/', latest(...products.map((p) => p.added))]);
 }
 
 // Budget pages
