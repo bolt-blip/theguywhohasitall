@@ -20,7 +20,8 @@
     "buyingTip": "Buy from the official Flipper store or an authorized reseller; knockoffs exist. Add-on boards like the Wi-Fi dev board make a good second gift.",
     "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Flipper_Zero.jpg",
     "imageCredit": "Turbospok via Wikimedia Commons, CC BY-SA 4.0",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Flipper_Zero.jpg"
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Flipper_Zero.jpg",
+    "heroPick": true
   },
   {
     "slug": "busy-bar",
@@ -147,7 +148,6 @@
     ],
     "featured": true,
     "added": "2026-12-07",
-    "heroPick": true,
     "whoFor": "The maker who already has a 3D printer and wants to work in real wood and metal, or the woodworker who wants perfect signs and inlays.",
     "buyingTip": "He'll need a little desk space and some patience to learn CAM software. Makera's tutorials make the first projects easy.",
     "imageSrc": "https://cdn.shopify.com/s/files/1/0633/3897/1361/files/10_217b8bb4-6a45-45c1-ac60-3b9dc8bebdee.jpg",
