@@ -2249,5 +2249,31 @@
     "whoFor": "The outdoorsy guy, the dad at the park, or anyone who loved throwing things as a kid.",
     "buyingTip": "Choose right- or left-handed to match his throwing arm. He'll need an open field the size of a football field, with no people and not much wind.",
     "added": "2026-12-08"
+  },
+  {
+    "slug": "lego-barad-dur-10333",
+    "name": "LEGO Lord of the Rings Barad-dûr (10333)",
+    "brand": "LEGO",
+    "category": "nerd",
+    "price": 459.99,
+    "priceLabel": "$459.99",
+    "why": "Sauron's fortress in 5,471 pieces, standing 33 inches tall with a glowing Eye on top.",
+    "description": "LEGO's Barad-dûr is a towering build of the Dark Lord's fortress from The Lord of the Rings, crowned by a light-up Eye of Sauron. It opens up to reveal detailed interiors, including the forge where the One Ring was made, and comes with 10 minifigures.\n\nIt's one of the tallest sets LEGO has made, and it becomes the centerpiece of any shelf.",
+    "specs": [
+      "5,471 pieces",
+      "About 33 in (83 cm) tall",
+      "Light-up Eye of Sauron",
+      "10 minifigures"
+    ],
+    "links": [
+      {
+        "retailer": "LEGO",
+        "url": "https://www.lego.com/en-us/product/the-lord-of-the-rings-barad-dur-10333",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08",
+    "whoFor": "The Tolkien fan, the adult LEGO builder, or the guy who rewatches the extended editions every year.",
+    "buyingTip": "LEGO limits it to 2 per customer, and big licensed sets eventually retire and climb in price. Plan for a long build and a shelf that can fit about 33 inches of height."
   }
 ]
