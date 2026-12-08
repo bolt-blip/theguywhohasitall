@@ -1680,7 +1680,11 @@
     ],
     "added": "2026-12-08",
     "whoFor": "The serious furniture maker or cabinet builder who wants faster, stronger joints.",
-    "buyingTip": "Tenons are sold separately once the starter set runs out. A Festool dust extractor makes it much cleaner to use."
+    "buyingTip": "Tenons are sold separately once the starter set runs out. A Festool dust extractor makes it much cleaner to use.",
+    "imageSrc": "https://www.festool.com/-/media/tts/fcp/press/2025/dfc-500-df-500-r/gallery/festool-dfc500-df500r-01.webp",
+    "imageCredit": "Image source: Festool GmbH",
+    "imageCreditUrl": "https://www.festool.com/press/product-news/2025-df-500",
+    "imageFit": "contain"
   },
   {
     "slug": "spinzall-centrifuge",
@@ -1904,7 +1908,10 @@
     ],
     "whoFor": "The phone-photo guy who would enjoy slowing down, and anyone who misses the click of a film advance lever.",
     "buyingTip": "Add a few rolls of 35mm film and a CR2 battery so he can shoot on day one. Stock comes and goes, so check availability.",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/6/65/PENTAX_17%3B_October_2024_%2802%29.jpg",
+    "imageCredit": "MIKI Yoshihito via Wikimedia Commons, CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:PENTAX_17;_October_2024_(02).jpg"
   },
   {
     "slug": "wazer-desktop-waterjet",
@@ -2063,7 +2070,11 @@
     ],
     "whoFor": "The writer, letter-sender or analog romantic who would rather type a note than text it.",
     "buyingTip": "Single machines sell fast, so shop the current stock. Pick a pica or elite typeface, and add a few spare ribbons.",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Olivetti_Lettera_32_%282%29.jpg",
+    "imageCredit": "mpclemens via Wikimedia Commons, CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Olivetti_Lettera_32_(2).jpg",
+    "imageAlt": "A restored Olivetti Lettera 32 portable typewriter"
   },
   {
     "slug": "tungsten-cube",

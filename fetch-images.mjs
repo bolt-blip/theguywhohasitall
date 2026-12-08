@@ -43,7 +43,11 @@ for (const p of products) {
       buf = execFileSync('unzip', ['-p', zf, pick], { maxBuffer: 1 << 28 });
       fs.unlinkSync(zf);
     }
-    await sharp(buf).resize({ width: 1200, height: 900, fit: 'cover', position: 'attention' }).webp({ quality: 78 }).toFile(out);
+    // imageFit "contain" letterboxes wide shots on white instead of cropping them.
+    const fit = p.imageFit === 'contain'
+      ? { width: 1200, height: 900, fit: 'contain', background: '#ffffff' }
+      : { width: 1200, height: 900, fit: 'cover', position: 'attention' };
+    await sharp(buf).flatten({ background: '#ffffff' }).resize(fit).webp({ quality: 78 }).toFile(out);
     ok++; console.log(`ok   ${p.slug}`);
   } catch (e) { fail++; console.log(`FAIL ${p.slug}: ${e.message}`); }
 }
