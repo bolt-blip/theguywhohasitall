@@ -65,9 +65,10 @@
         ? `<span class="muted small">Your list, ${fmt(d)}:</span>
            <button data-v="have" class="${v === 'have' ? 'on' : ''}" aria-pressed="${v === 'have'}">I have this</button>
            <button data-v="want" class="${v === 'want' ? 'on' : ''}" aria-pressed="${v === 'want'}">I want this</button>
+           <button data-v="nope" class="${v === 'nope' ? 'on' : ''}" aria-pressed="${v === 'nope'}">Not interested</button>
            <a class="small" href="/list/">See my list</a>`
         : `<span class="muted small">Hard to shop for?</span>
-           <button data-v="have">I have this</button><button data-v="want">I want this</button>
+           <button data-v="have">I have this</button><button data-v="want">I want this</button><button data-v="nope">Not interested</button>
            <span class="muted small">Add it to <a href="/list/">your list</a> so people can look you up by number.</span>`;
     };
     render();
@@ -102,11 +103,12 @@
     const marks = mine.marks;
     const vals = Object.values(marks);
     $('.reg-who').textContent = `${mine.name || 'Your list'} · ${fmt(me)}`;
-    $('.reg-count').textContent = `${vals.filter((v) => v === 'want').length} wanted, ${vals.filter((v) => v === 'have').length} owned`;
+    $('.reg-count').textContent = `${vals.filter((v) => v === 'want').length} wanted, ${vals.filter((v) => v === 'have').length} owned, ${vals.filter((v) => v === 'nope').length} not interested`;
     const shown = items.filter((it) => filter === 'all' || marks[it.s] === filter);
     $('[data-step=list] .reg-items').innerHTML = shown.map((it) => `<li class="reg-item">${thumb(it)}<div><a href="/p/${it.s}/">${esc(it.n)}</a><small>${esc(it.c)}</small></div>
       <button data-s="${it.s}" data-v="have" class="${marks[it.s] === 'have' ? 'on' : ''}" aria-pressed="${marks[it.s] === 'have'}">Has it</button>
-      <button data-s="${it.s}" data-v="want" class="${marks[it.s] === 'want' ? 'on' : ''}" aria-pressed="${marks[it.s] === 'want'}">Want it</button></li>`).join('') || '<li class="muted">Nothing here yet.</li>';
+      <button data-s="${it.s}" data-v="want" class="${marks[it.s] === 'want' ? 'on' : ''}" aria-pressed="${marks[it.s] === 'want'}">Want it</button>
+      <button data-s="${it.s}" data-v="nope" class="${marks[it.s] === 'nope' ? 'on' : ''}" aria-pressed="${marks[it.s] === 'nope'}">Not interested</button></li>`).join('') || '<li class="muted">Nothing here yet.</li>';
   }
   let saveChain = Promise.resolve();
   const persist = () => { saveChain = saveChain.then(() => save(me, mine)).catch(() => { $('.reg-save-msg').hidden = false; }); };
@@ -119,7 +121,7 @@
     if (!mine) { mine = { name: name || '', marks: {} }; changed = true; }
     if (name && name !== mine.name) { mine.name = name; changed = true; }
     const add = params.get('add'), as = params.get('as');
-    if (add && bySlug[add] && (as === 'have' || as === 'want')) { mine.marks[add] = as; changed = true; history.replaceState(null, '', '/list/'); }
+    if (add && bySlug[add] && ['have', 'want', 'nope'].includes(as)) { mine.marks[add] = as; changed = true; history.replaceState(null, '', '/list/'); }
     if (changed) persist();
     renderMine();
   }
@@ -147,7 +149,7 @@
       const xs = items.filter((it) => l.marks[it.s] === v);
       return `<h3>${title} (${xs.length})</h3>` + (xs.length ? `<ul class="reg-items">${xs.map((it) => `<li class="reg-item">${thumb(it)}<div><a href="/p/${it.s}/">${esc(it.n)}</a><small>${esc(it.c)}</small></div></li>`).join('')}</ul>` : '<p class="muted">Nothing yet.</p>');
     };
-    return `<h2>${esc(l.name || 'His')}${l.name ? '’s' : ''} list</h2>${sec('want', 'He wants')}${sec('have', 'Skip these, he has them')}`;
+    return `<h2>${esc(l.name || 'His')}${l.name ? '’s' : ''} list</h2>${sec('want', 'He wants')}${sec('have', 'Skip these, he has them')}${sec('nope', "Skip these, he's not interested")}`;
   }
   async function lookup(d) {
     const out = $('.reg-result');

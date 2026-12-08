@@ -611,11 +611,11 @@ write('list/index.html', layout({
     </form>
     <div class="reg-step" data-step="list" hidden>
       <div class="reg-bar">
-        <p><strong class="reg-who"></strong> · <span class="reg-count"></span><br><span class="muted small">Tap Has it or Want it to change your list. Changes save automatically.</span></p>
+        <p><strong class="reg-who"></strong> · <span class="reg-count"></span><br><span class="muted small">Tap Has it, Want it or Not interested to change your list. Changes save automatically.</span></p>
         <button class="btn-ghost" data-switch>Use a different number</button>
       </div>
       <p class="reg-err reg-save-msg" hidden>Some changes didn't save. Reload the page and try again.</p>
-      <div class="chips reg-filter"><button class="chip on" data-f="all">All</button><button class="chip" data-f="want">Want it</button><button class="chip" data-f="have">Has it</button></div>
+      <div class="chips reg-filter"><button class="chip on" data-f="all">All</button><button class="chip" data-f="want">Want it</button><button class="chip" data-f="have">Has it</button><button class="chip" data-f="nope">Not interested</button></div>
       <ul class="reg-items"></ul>
     </div>
   </div>
