@@ -648,7 +648,7 @@
     "links": [
       {
         "retailer": "Solo Stove",
-        "url": "https://www.solostove.com/en-us/p/solo-stove-bonfire",
+        "url": "https://www.solostove.com/us/en-us/p/bonfire-plus-stand",
         "affiliate": false
       }
     ],
@@ -683,21 +683,23 @@
   {
     "slug": "handmade-nixie-tube-clock",
     "name": "Handmade Nixie tube clock",
-    "brand": "Uncommon Goods",
+    "brand": "NixieClockTeam",
     "category": "oddities",
-    "price": null,
-    "why": "A clock that glows with vintage Nixie tubes, handmade in Massachusetts.",
-    "description": "Nixie tubes are glowing number displays from the 1950s and 60s. This clock is handmade in Massachusetts and brings that warm orange glow to his desk.",
+    "price": 249,
+    "why": "A clock that glows with vintage Soviet-era Nixie tubes, handmade in small batches.",
+    "description": "Nixie tubes are glowing number displays from the 1950s to 70s. Each digit is a wire cathode that lights up warm orange inside a glass tube. NixieClockTeam is a small workshop in Odesa, Ukraine, with thousands of sales. It builds them into wood and brass desk clocks using new-old-stock tubes.\n\nIt's retro-futuristic and impossible to ignore.",
     "links": [
       {
-        "retailer": "Uncommon Goods",
-        "url": "https://www.uncommongoods.com/product/nixie-tube-clock",
+        "retailer": "NixieClockTeam on Etsy",
+        "url": "https://www.etsy.com/shop/NixieClockTeam",
         "affiliate": false
       }
     ],
     "added": "2026-12-07",
     "whoFor": "The engineer, the retro-tech fan or the guy with a carefully curated desk.",
-    "buyingTip": "Each is handmade, so check the current lead time before ordering for a date."
+    "buyingTip": "Each clock is handmade and ships from Ukraine, so allow extra delivery time. Tubes like IN-14 and IN-12 are the classic look, and IN-18s are bigger and pricier.",
+    "priceLabel": "From ~$249",
+    "priceApprox": true
   },
   {
     "slug": "meteorite-specimen",
@@ -1559,8 +1561,13 @@
     ],
     "links": [
       {
-        "retailer": "Newegg (Autel USA authorized)",
-        "url": "https://www.newegg.com/p/380-0007-000C6",
+        "retailer": "B&H Photo",
+        "url": "https://www.bhphotovideo.com/c/product/1731725-REG/autel_robotics_102001512_evo_ii_dual_640t.html",
+        "affiliate": false
+      },
+      {
+        "retailer": "Advexure",
+        "url": "https://advexure.com/collections/autel-evo-ii-enterprise/products/autel-evo-ii-640t-enterprise-bundle",
         "affiliate": false
       }
     ],
@@ -2060,13 +2067,12 @@
   {
     "slug": "restored-vintage-typewriter",
     "name": "Restored vintage manual typewriter",
-    "brand": "Typewriters 101",
+    "brand": "myTypewriter.com",
     "category": "desk-and-edc",
-    "price": 300,
-    "priceLabel": "~$300–$700",
-    "priceApprox": true,
+    "price": 795,
+    "priceLabel": "$795–$1,200",
     "why": "A serviced 1950s Olympia or Hermes that types like new, with no Wi-Fi and no notifications.",
-    "description": "Restorers clean, adjust and test classic portables like the 1950s Olympia SM3, which is often called the best portable typewriter ever made. Each one is fitted with a fresh ribbon and ready to type.\n\nIt makes one of the most satisfying sounds in the world.",
+    "description": "Restorers clean, oil, adjust and test classic portables like the 1950s Olympia SM3, which is often called the best portable typewriter ever made. Original paint and decals are kept, and every machine ships fully working.\n\nIt makes one of the most satisfying sounds in the world.",
     "specs": [
       "Classic 1950s-60s portables",
       "Serviced and tested",
@@ -2075,13 +2081,13 @@
     ],
     "links": [
       {
-        "retailer": "Typewriters 101",
-        "url": "https://www.typewriters101.com/store/",
+        "retailer": "myTypewriter.com",
+        "url": "https://mytypewriter.com/collections/portables",
         "affiliate": false
       }
     ],
     "whoFor": "The writer, letter-sender or analog romantic who would rather type a note than text it.",
-    "buyingTip": "Single machines sell fast, so shop the current stock. Pick a pica or elite typeface, and add a few spare ribbons.",
+    "buyingTip": "Each machine is one of a kind and sells fast, so shop the current stock. Olympia, Hermes and Smith-Corona portables are all great typists. Add a few spare ribbons.",
     "added": "2026-12-08",
     "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Olivetti_Lettera_32_%282%29.jpg",
     "imageCredit": "mpclemens via Wikimedia Commons, CC BY 2.0",
