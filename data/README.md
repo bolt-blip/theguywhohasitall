@@ -43,3 +43,4 @@ Everything on the site is generated from these files. Add a product by adding an
 - `googleVerification`: the content value of Google Search Console's HTML-tag verification.
 - `bingVerification`: the content value of Bing Webmaster Tools' `msvalidate.01` tag.
 - `public/og/default.png` is the social share image used when a page has no product photo.
+- `ga4Id`: Google Analytics 4 measurement ID (`G-XXXXXXX`). When set, the tag is added to every page and the privacy page gains an analytics paragraph.

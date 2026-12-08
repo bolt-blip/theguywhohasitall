@@ -100,6 +100,8 @@ ${article ? `<meta property="article:published_time" content="${article.publishe
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${esc(ogImage)}">
 <link rel="alternate" type="application/rss+xml" title="${esc(site.name)} gift guides" href="/feed.xml">
+${site.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(site.ga4Id)}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',${JSON.stringify(site.ga4Id)});</script>` : ''}
 <meta name="theme-color" content="#101010">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -561,6 +563,7 @@ simple('disclosure', 'Affiliate disclosure', `
 simple('privacy', 'Privacy', `
 <p>We don't sell your data. If you sign up for the newsletter, we use your email address only to send it, and you can unsubscribe at any time.</p>
 <p>When you click a link to a seller, that seller and any affiliate network may set cookies to track the referral. Their own privacy policies apply on their sites.</p>
+${site.ga4Id ? `<p>We use Google Analytics to count visitors and see which pages and links are popular. It sets cookies and collects things like the pages you view, your approximate location, device and browser. We don't use it to identify you, and we don't sell this data. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out add-on</a> or by blocking cookies. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses this data</a>.</p>` : ''}
 <p>Questions: <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`, 'Privacy policy for The Guy Who Has It All.');
 
 // 404
