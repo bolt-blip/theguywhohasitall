@@ -2302,5 +2302,31 @@
     "added": "2026-12-08",
     "whoFor": "The engineer, the machinist, or the guy who fidgets with whatever is on his desk.",
     "buyingTip": "MetMo ships from the UK and prices in pounds (£99), so the US price depends on the exchange rate. A stainless steel version is also available."
+  },
+  {
+    "slug": "perimeter-trip-alarm-6-pack",
+    "name": "12-gauge perimeter trip alarm (6-pack)",
+    "brand": "Perimeter Trip Alarm",
+    "category": "outdoor",
+    "price": null,
+    "restricted": true,
+    "why": "Old-school tripwire alarms that fire a loud blank when something crosses the line at camp.",
+    "description": "Each alarm stakes into the ground and holds a 12-gauge blank, and a .22 blank adapter is common too. Run a tripwire around the campsite, cabin or property line, and anything that crosses it sets off a gunshot-loud bang. It works as an early warning for people and a scare for bears and other wildlife.\n\nThe pack of six covers a whole perimeter. It's a gadget straight out of a survival movie.",
+    "specs": [
+      "Pack of 6 alarm units",
+      "Fires a 12-gauge blank (blanks sold separately)",
+      "Tripwire perimeter setup",
+      "For camping, hunting camps and property"
+    ],
+    "links": [
+      {
+        "retailer": "Amazon",
+        "url": "https://www.amazon.com/dp/B0DRNQWJ8R",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08",
+    "whoFor": "The backcountry camper, the hunting-camp regular, or the guy with land who likes to know what's moving at night.",
+    "buyingTip": "Use blank shells only, never live ammunition. Check state and local rules on blanks, tripwire devices and noise before setting it up, and mark the wire so people don't trip on it."
   }
 ]
