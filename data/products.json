@@ -1438,5 +1438,29 @@
     "added": "2026-12-08",
     "whoFor": "The hot sauce fan, the cook or the guy who puts chili flakes on everything.",
     "buyingTip": "Add a bag of good dried chilies, like Calabrian or chipotle, so he can use it right away."
+  },
+  {
+    "slug": "vollebak-full-metal-jacket-copper",
+    "name": "Vollebak Full Metal Jacket, Copper edition",
+    "brand": "Vollebak",
+    "category": "outdoor",
+    "price": 1895,
+    "why": "A waterproof jacket woven from 11 km of real copper. It's a TIME Best Invention.",
+    "description": "Vollebak built this jacket from a Swiss Schoeller fabric that is about 60% copper, which is roughly 11 kilometers of copper thread. It's waterproof, windproof and breathable, and copper is naturally antimicrobial. Over time it creases and ages like metal.\n\nIt has seven pockets, including two big bellows pockets on the front. TIME named it one of its Best Inventions.",
+    "specs": [
+      "About 60% copper (Schoeller fabric, Switzerland)",
+      "Waterproof, windproof, breathable membrane",
+      "7 pockets",
+      "Made in Romania",
+      "1.4 kg"
+    ],
+    "links": [
+      {
+        "retailer": "Vollebak",
+        "url": "https://vollebak.com/en-us/products/full-metal-jacket-copper-edition",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
