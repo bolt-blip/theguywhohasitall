@@ -1511,5 +1511,302 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "slug": "autel-evo-ii-dual-640t",
+    "name": "Autel EVO II Dual 640T V3 thermal drone",
+    "brand": "Autel Robotics",
+    "category": "nerd",
+    "price": 4799,
+    "why": "A folding drone with a thermal camera that spots deer, people and hot spots in total darkness.",
+    "description": "The EVO II Dual 640T pairs a 640×512 radiometric thermal camera with an 8K visual camera, so he can fly at night and see heat signatures from hundreds of feet up. It's used for search and rescue, roof and solar inspections, wildlife spotting and property checks, and it folds small enough for a backpack.\n\nNew foreign-made drone models can no longer be approved for sale in the US, but this one already is. The FCC has proposed stopping sales of foreign-made thermal drones, so check availability before buying. Flying it requires FAA registration.",
+    "specs": [
+      "640×512 thermal camera + 8K camera",
+      "Up to about 38 minutes of flight",
+      "Folds for transport",
+      "FAA registration required"
+    ],
+    "links": [
+      {
+        "retailer": "Newegg (Autel USA authorized)",
+        "url": "https://www.newegg.com/p/380-0007-000C6",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "qysea-fifish-v-evo",
+    "name": "QYSEA FIFISH V-EVO underwater drone",
+    "brand": "QYSEA",
+    "category": "outdoor",
+    "price": 1399,
+    "priceLabel": "$1,399–$1,699",
+    "why": "A 4K underwater drone that dives to 330 feet and swims in any direction while he watches from the boat.",
+    "description": "The FIFISH V-EVO is a tethered underwater drone with a 4K/60fps camera and 5,000 lumens of lights. It can hover, spin and move in any direction, lock onto a subject or follow a diver on its own, and it dives to 100 meters.\n\nThe Arm Pack adds a robotic claw so he can pick things up off the bottom.",
+    "specs": [
+      "Dives to 100 m (330 ft)",
+      "4K 60fps camera, 5,000-lumen lights",
+      "360° omnidirectional movement",
+      "Optional robotic arm"
+    ],
+    "links": [
+      {
+        "retailer": "QYSEA",
+        "url": "https://store.qysea.com/products/fifish-v-evo",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "radiacode-103",
+    "name": "Radiacode 103 radiation detector",
+    "brand": "Radiacode",
+    "category": "nerd",
+    "price": 319,
+    "why": "A pocket gamma spectrometer that tells him which radioactive isotope he's looking at.",
+    "description": "It's more than a Geiger counter: the Radiacode 103 uses a scintillation crystal to measure the energy spectrum of gamma radiation, so it can identify the isotope behind it. Point it at a granite countertop, an old radium watch dial, uranium glass or a banana and watch the spectrum build on his phone.\n\nIt pairs with an app over Bluetooth and maps readings as he walks.",
+    "specs": [
+      "CsI(Tl) scintillation detector",
+      "Identifies isotopes by gamma spectrum",
+      "Bluetooth app with mapping",
+      "Pocket-sized"
+    ],
+    "links": [
+      {
+        "retailer": "Radiacode",
+        "url": "https://www.radiacode.com/products",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "light-phone-iii",
+    "name": "Light Phone III",
+    "brand": "Light",
+    "category": "desk-and-edc",
+    "price": 799,
+    "priceLabel": "~$799",
+    "priceApprox": true,
+    "why": "A beautiful minimalist phone with no apps to doomscroll: the luxury of being unreachable.",
+    "description": "The Light Phone III does calls, texts, maps, a camera and a few other tools on a matte black-and-white screen, and nothing else. There's no browser, no social media and no email. It's designed to be used as little as possible.\n\nIt's a status symbol for the guy who wants his attention back.",
+    "specs": [
+      "Calls, texts, maps, camera, music",
+      "Matte OLED screen",
+      "No browser, social apps or email"
+    ],
+    "links": [
+      {
+        "retailer": "Light",
+        "url": "https://www.thelightphone.com/shop/products/light-phone-iii",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "tormek-t-8",
+    "name": "Tormek T-8 sharpening system",
+    "brand": "Tormek",
+    "category": "workshop",
+    "price": 1066,
+    "why": "The Swedish water-cooled grinder that puts a razor edge on every knife, chisel and axe he owns.",
+    "description": "The Tormek T-8 turns a large, slow-spinning water stone so the edge never overheats, and a leather honing wheel finishes it to a mirror. With its jigs, it repeats the exact same angle every time on kitchen knives, chisels, plane irons, axes and lathe tools.\n\nIt's the sharpening machine serious woodworkers and knife collectors save up for.",
+    "specs": [
+      "250 mm water-cooled grinding stone",
+      "Leather honing wheel",
+      "Precision angle jigs",
+      "Made in Sweden"
+    ],
+    "links": [
+      {
+        "retailer": "Rockler",
+        "url": "https://www.rockler.com/tormek-t-8-sharpening-system",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "festool-domino-df-500",
+    "name": "Festool Domino DF 500 joiner",
+    "brand": "Festool",
+    "category": "workshop",
+    "price": 1359,
+    "why": "The cult woodworking tool that cuts perfect mortise-and-tenon joints in seconds.",
+    "description": "The Domino cuts precise, oval mortises with an oscillating bit, so he can join furniture parts with strong loose tenons almost as fast as he can mark them. Woodworkers call it the tool they didn't know they needed until they used one.\n\nThe Q-Set comes in a Systainer case with a starter set of tenons.",
+    "specs": [
+      "Cuts mortises for 4–10 mm tenons",
+      "Systainer case",
+      "Made in Germany"
+    ],
+    "links": [
+      {
+        "retailer": "Rockler",
+        "url": "https://www.rockler.com/festool-domino-df-500-joiner-set-574432",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "spinzall-centrifuge",
+    "name": "Spinzall 2.1 culinary centrifuge",
+    "brand": "Booker and Dax",
+    "category": "bar-and-smoke",
+    "price": 1199,
+    "why": "The centrifuge craft cocktail bars use to make crystal-clear juices and fat-washed spirits.",
+    "description": "Designed by cocktail scientist Dave Arnold's company, the Spinzall spins liquids at up to about 4,000 RPM to separate solids, so cloudy lime juice comes out water-clear and fat-washed bourbon comes out spotless. It processes liquid continuously instead of in small tubes.\n\nIt's the ultimate home-bar flex.",
+    "specs": [
+      "Continuous-flow centrifuge",
+      "3,800–4,200 RPM rotor",
+      "Made for bars and restaurants"
+    ],
+    "links": [
+      {
+        "retailer": "Modernist Pantry",
+        "url": "https://modernistpantry.com/products/spinzall-2-0.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "searzall-pro",
+    "name": "Searzall Pro torch attachment",
+    "brand": "Booker and Dax",
+    "category": "bar-and-smoke",
+    "price": 120,
+    "why": "It turns a blowtorch into a handheld broiler for a perfect crust on sous-vide steak.",
+    "description": "The Searzall Pro fits on a standard propane or MAPP torch and spreads the flame through layers of fine mesh, so he gets an even, broiler-style sear with no torch taste. It's the finishing tool for sous-vide steaks, crème brûlée and melting cheese.",
+    "specs": [
+      "Fits standard propane and MAPP torches",
+      "Stainless and mesh construction"
+    ],
+    "links": [
+      {
+        "retailer": "Modernist Pantry",
+        "url": "https://modernistpantry.com/products/booker-and-dax-searzall-pro.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "bulova-lunar-pilot",
+    "name": "Bulova Lunar Pilot chronograph",
+    "brand": "Bulova",
+    "category": "desk-and-edc",
+    "price": 716,
+    "priceLabel": "~$700–$895",
+    "priceApprox": true,
+    "why": "A remake of the Bulova chronograph an astronaut wore on the Moon during Apollo 15.",
+    "description": "On Apollo 15, astronaut Dave Scott's Omega lost its crystal, and he timed his moonwalk with a Bulova chronograph instead. The Lunar Pilot is Bulova's tribute to that watch, with a high-frequency quartz movement that's far more accurate than ordinary quartz.\n\nIt's a moon watch with a story most people have never heard.",
+    "specs": [
+      "45 mm steel case",
+      "262 kHz high-frequency quartz movement",
+      "Comes with leather strap and extra strap"
+    ],
+    "links": [
+      {
+        "retailer": "Bulova",
+        "url": "https://www.bulova.com/us/en/product/96B251",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "simpleshot-scout-lt2-pro-carbon",
+    "name": "SimpleShot Scout LT2 PRO carbon fiber slingshot",
+    "brand": "SimpleShot",
+    "category": "weapons",
+    "price": 106.24,
+    "priceLabel": "$106–$125",
+    "restricted": true,
+    "why": "A precision competition slingshot in carbon fiber, with fiber-optic sights.",
+    "description": "The Scout is one of the most popular target slingshots in the world, and the LT2 PRO carbon fiber version is the lightweight premium build, with tool-free band clips and built-in fiber-optic aiming dots. It turns can-plinking into a precision sport.\n\nSlingshots are restricted in a few states, so check local laws.",
+    "specs": [
+      "Carbon fiber frame",
+      "Integrated band clips",
+      "Fiber-optic sights"
+    ],
+    "links": [
+      {
+        "retailer": "SimpleShot",
+        "url": "https://simple-shot.com/products/scout-lt2-pro-carbon-fiber",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "tentsile-stingray",
+    "name": "Tentsile Stingray tree tent",
+    "brand": "Tentsile",
+    "category": "outdoor",
+    "price": 729,
+    "why": "A three-person tent that hangs between three trees, so he camps in the air.",
+    "description": "The Stingray stretches between three trees with ratchet straps to make a taut, floating floor above the ground, away from rocks, roots, water and bugs. A rainfly and a mesh insect net go on top, and the space underneath is for gear.\n\nIt's camping that looks like a treehouse.",
+    "specs": [
+      "Sleeps 3",
+      "Suspends between three trees",
+      "Rainfly and insect mesh included"
+    ],
+    "links": [
+      {
+        "retailer": "Tentsile",
+        "url": "https://www.tentsile.com/products/stingray-3-person-tree-tent-3-1",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "lift5-efoil",
+    "name": "Lift5 eFoil",
+    "brand": "Lift Foils",
+    "category": "garage-and-ride",
+    "price": 14999,
+    "why": "An electric hydrofoil surfboard that flies silently above the water, with no waves needed.",
+    "description": "The Lift5 uses an electric motor and an underwater wing to lift the board a couple of feet above the surface, so he glides silently across flat lakes, bays and ocean swells. A wireless hand controller sets the speed.\n\nIt's one of the most fun things money can buy on the water.",
+    "specs": [
+      "Electric hydrofoil surfboard",
+      "Wireless hand controller",
+      "Works on flat water, no waves needed"
+    ],
+    "links": [
+      {
+        "retailer": "Luxury Surf (Lift dealer)",
+        "url": "https://luxury-surf.com/products/lift5-efoil",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "berlin-wall-piece",
+    "name": "Authentic piece of the Berlin Wall",
+    "brand": "Napoleon Exhibit",
+    "category": "oddities",
+    "price": 22.95,
+    "priceLabel": "$23–$160",
+    "why": "A real painted fragment of the Berlin Wall, mounted, with a certificate of authenticity.",
+    "description": "The Berlin Wall divided the city from 1961 until it fell in 1989. This is a genuine piece of it, set in acrylic with a certificate of authenticity. Sizes range from a small chip to an extra-large display piece, and many still carry graffiti paint.\n\nIt's a piece of 20th-century history for his shelf.",
+    "specs": [
+      "Genuine Berlin Wall fragment",
+      "Mounted in acrylic",
+      "Certificate of authenticity"
+    ],
+    "links": [
+      {
+        "retailer": "Napoleon Exhibit",
+        "url": "https://napoleonexhibit.com/store/Authentic-Piece-of-The-Berlin-Wall-with-Certificate-of-Authenticity_194023724069.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
