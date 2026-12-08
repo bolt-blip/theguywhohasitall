@@ -1186,6 +1186,10 @@
           {
             "slug": "thunderbird-atlatl",
             "note": "A handmade prehistoric spear-thrower for the backyard."
+          },
+          {
+            "slug": "metmo-brass-gear-train",
+            "note": "A brass pocket gearbox with a 16,384:1 reduction. The ultimate desk fidget."
           }
         ]
       }
@@ -2152,6 +2156,10 @@
           {
             "slug": "radiacode-103",
             "note": "A pocket gamma spectrometer that identifies isotopes. Pure science-nerd joy."
+          },
+          {
+            "slug": "metmo-brass-gear-train",
+            "note": "A 16,384:1 brass gear train you can hold in one hand."
           }
         ]
       },

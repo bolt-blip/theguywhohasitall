@@ -2275,5 +2275,32 @@
     "added": "2026-12-08",
     "whoFor": "The Tolkien fan, the adult LEGO builder, or the guy who rewatches the extended editions every year.",
     "buyingTip": "LEGO limits it to 2 per customer, and big licensed sets eventually retire and climb in price. Plan for a long build and a shelf that can fit about 33 inches of height."
+  },
+  {
+    "slug": "metmo-brass-gear-train",
+    "name": "MetMo Brass Gear Train",
+    "brand": "MetMo",
+    "category": "desk-and-edc",
+    "price": 135,
+    "priceLabel": "~$135 (£99)",
+    "priceApprox": true,
+    "why": "A pocket-sized brass gearbox with a 16,384:1 reduction. Spin the first gear and the last one barely moves.",
+    "description": "MetMo's Gear Train is a precision-machined desk toy that shows how gearing trades speed for torque. Brass gears are mounted on an anodized aluminum base. Spin the input gear as fast as you like and the output gear barely creeps, thanks to a 16,384:1 reduction.\n\nIt's also a puzzle: take the gears out and the locking pin only goes back in once every gear lines up again.",
+    "specs": [
+      "16,384:1 gear reduction",
+      "Brass gears, anodized aluminum base, stainless hardware",
+      "66 × 39 × 23 mm, 186 g",
+      "Designed and made in the UK"
+    ],
+    "links": [
+      {
+        "retailer": "MetMo",
+        "url": "https://www.metmo.co.uk/products/metmo-brass-gear-train",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08",
+    "whoFor": "The engineer, the machinist, or the guy who fidgets with whatever is on his desk.",
+    "buyingTip": "MetMo ships from the UK and prices in pounds (£99), so the US price depends on the exchange rate. A stainless steel version is also available."
   }
 ]
