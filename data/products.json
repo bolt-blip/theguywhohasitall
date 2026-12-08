@@ -1201,5 +1201,52 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "slug": "campfire-beer-caramelizer",
+    "name": "Campfire beer caramelizer",
+    "brand": "Uncommon Goods",
+    "category": "outdoor",
+    "price": 35,
+    "why": "A red-hot steel rod he plunges into a cold beer to caramelize it into a smoky, frothy treat.",
+    "description": "It's the old tavern trick of the hot poker, made for the campfire. He heats the stainless-steel rod in the fire, or in the fireplace on a winter night, then plunges it into a cold beer. The heat caramelizes the sugars and leaves a foamy head with a sweet, smoky edge.\n\nIt's great with bocks and dark beers, and it works in cocktails too. The beech beer-tap handle comes off, so the rod packs flat.",
+    "specs": [
+      "Stainless-steel rod, beech wood handle",
+      "About 20 inches long",
+      "Works at a campfire or fireplace",
+      "Rod is dishwasher safe"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/campfire-beer-caramelizer",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "celestial-tide-dial",
+    "name": "Desktop celestial tide dial",
+    "brand": "Uncommon Goods",
+    "category": "desk-and-edc",
+    "price": 45,
+    "priceLabel": "$45–$95",
+    "why": "A replica of a 1570 navigator's instrument that reads the tides from the moon, with no batteries.",
+    "description": "This dial is a replica of a 16th-century tidal instrument whose original is in a museum. He sets it by the moon to work out the tides, the way sailors did 450 years ago. The larger version adds a nocturnal dial on the back that tells time at night from the stars.\n\nIt's made in Spain from metal and sapele mahogany.",
+    "specs": [
+      "Replica of a 1570 instrument",
+      "Metal and sapele mahogany",
+      "Petite (2-inch face) or Large (5-inch, two-sided)",
+      "Made in Spain"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/desktop-celestial-tide-dial",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
