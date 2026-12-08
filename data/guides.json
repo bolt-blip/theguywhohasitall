@@ -1190,6 +1190,10 @@
           {
             "slug": "metmo-brass-gear-train",
             "note": "A brass pocket gearbox with a 16,384:1 reduction. The ultimate desk fidget."
+          },
+          {
+            "slug": "streetwise-heat-pepper-launcher",
+            "note": "A CO2 pepper-round launcher for less-lethal home defense. Check your local laws."
           }
         ]
       }
