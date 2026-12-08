@@ -11,6 +11,7 @@ const read = (f) => JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8
 const site = read('site.json');
 const categories = read('categories.json');
 const products = read('products.json');
+const guides = fs.existsSync(path.join(root, 'data', 'guides.json')) ? read('guides.json') : [];
 const year = new Date().getUTCFullYear();
 
 // ---------- validation ----------
@@ -24,6 +25,20 @@ for (const p of products) {
   if (!catBySlug[p.category]) throw new Error(`Unknown category "${p.category}" on ${p.slug}`);
   for (const l of p.links || []) if (!/^https:\/\//.test(l.url || '')) throw new Error(`Link must be https on ${p.slug}`);
 }
+const prodBySlug = Object.fromEntries(products.map((p) => [p.slug, p]));
+const guideSeen = new Set();
+for (const g of guides) {
+  for (const k of ['slug', 'title', 'description', 'intro', 'sections', 'published']) if (!g[k]) throw new Error(`Guide missing "${k}": ${g.slug || g.title}`);
+  if (!/^[a-z0-9-]+$/.test(g.slug)) throw new Error(`Bad guide slug: ${g.slug}`);
+  if (guideSeen.has(g.slug)) throw new Error(`Duplicate guide slug: ${g.slug}`);
+  guideSeen.add(g.slug);
+  for (const s of g.sections) for (const pick of s.picks || []) if (!prodBySlug[pick.slug]) throw new Error(`Guide ${g.slug} picks unknown product "${pick.slug}"`);
+}
+const guidePicks = (g) => g.sections.flatMap((s) => (s.picks || []).map((x) => prodBySlug[x.slug]));
+const guideTitle = (g) => (g.seoTitle || g.title).replace('{count}', guidePicks(g).length);
+const guidesFor = (p) => guides.filter((g) => guidePicks(g).includes(p));
+const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const latest = (...ds) => ds.filter(Boolean).sort().pop();
 
 // Press-kit photos downloaded by fetch-images.mjs
 for (const p of products) {
@@ -46,23 +61,45 @@ function write(rel, html) {
   fs.writeFileSync(f, html);
 }
 
-function layout({ title, description, canonical, body, noindex = false, jsonld = [] }) {
-  const fullTitle = title ? `${title} | ${site.name}` : `${site.name}: ${site.tagline}`;
+// Titles: keep the brand suffix only when the whole thing stays short enough for search results.
+const makeTitle = (title) => {
+  if (!title) return `Unique Gifts for Men Who Have Everything | ${site.name}`;
+  const withBrand = `${title} | ${site.name}`;
+  return withBrand.length <= 65 ? withBrand : title;
+};
+const absUrl = (u) => (!u ? null : u.startsWith('http') ? u : site.url + u);
+
+function layout({ title, description, canonical, body, noindex = false, jsonld = [], ogType = 'website', image, article }) {
+  const fullTitle = makeTitle(title);
   const url = site.url + canonical;
+  const desc = description || site.description;
+  const ogImage = absUrl(image) || site.url + '/og/default.png';
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
-<meta name="description" content="${esc(description || site.description)}">
+<meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
-${noindex ? '<meta name="robots" content="noindex">' : ''}
-<meta property="og:type" content="website">
+<meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}">
+${site.googleVerification ? `<meta name="google-site-verification" content="${esc(site.googleVerification)}">` : ''}
+${site.bingVerification ? `<meta name="msvalidate.01" content="${esc(site.bingVerification)}">` : ''}
+<meta property="og:type" content="${ogType}">
 <meta property="og:site_name" content="${esc(site.name)}">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="${esc(fullTitle)}">
-<meta property="og:description" content="${esc(description || site.description)}">
+<meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${esc(url)}">
+<meta property="og:image" content="${esc(ogImage)}">
+${image ? '' : '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
+<meta property="og:image:alt" content="${esc(site.name)}">
+${article ? `<meta property="article:published_time" content="${article.published}">\n<meta property="article:modified_time" content="${article.updated || article.published}">` : ''}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(fullTitle)}">
+<meta name="twitter:description" content="${esc(desc)}">
+<meta name="twitter:image" content="${esc(ogImage)}">
+<link rel="alternate" type="application/rss+xml" title="${esc(site.name)} gift guides" href="/feed.xml">
 <meta name="theme-color" content="#101010">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -77,6 +114,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
   <div class="wrap row">
     <a class="logo" href="/">The Guy Who Has It All<span>.</span></a>
     <nav aria-label="Main">
+      <a href="/guides/">Gift guides</a>
       <a href="/#categories">Categories</a>
       <a href="/#finds">This week's finds</a>
       <a href="/#finder">Gift finder</a>
@@ -90,6 +128,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <nav aria-label="Categories" class="foot-cats">${categories.map((c) => `<a href="${catUrl(c)}">${esc(c.name)}</a>`).join('')}</nav>
+    ${guides.length ? `<nav aria-label="Gift guides" class="foot-cats foot-guides">${guides.map((g) => `<a href="/guides/${g.slug}/">${esc(g.title)}</a>`).join('')}</nav>` : ''}
     <div class="row foot-bottom">
       <p class="disclosure">We pick everything on this site ourselves. If you buy through our links, we may earn a commission. It never changes your price. <a href="/disclosure/">Affiliate disclosure</a></p>
       <p>&copy; ${year} TheGuyWhoHasItAll.com · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a></p>
@@ -132,6 +171,13 @@ function card(p) {
 </article>`;
 }
 
+const guideCard = (g) => `<a class="guide-card" href="/guides/${g.slug}/">
+  <span class="eyebrow">${esc(g.kicker || 'Gift guide')}</span>
+  <span class="guide-card-title">${esc(g.title)}</span>
+  <span class="guide-card-desc">${esc(g.description)}</span>
+  <span class="guide-card-meta">${guidePicks(g).length} picks →</span>
+</a>`;
+
 const grid = (list, empty = 'Finds for this one are coming soon.') =>
   list.length ? `<div class="grid-finds">${list.map(card).join('\n')}</div>` : `<p class="muted">${empty}</p>`;
 
@@ -153,6 +199,23 @@ const newsletter = () => `<section id="list" class="wrap section-tight">
 const budgetChips = (active) => `<div class="chips">${site.budgets
   .map((b) => `<a class="chip${b.slug === active ? ' on' : ''}" href="/budget/${b.slug}/">${esc(b.label)}</a>`)
   .join('')}</div>`;
+
+const itemList = (name, list, url) => ({
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name,
+  url: site.url + url,
+  numberOfItems: list.length,
+  itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: site.url + prodUrl(p), name: p.name })),
+});
+const org = {
+  '@type': 'Organization',
+  '@id': site.url + '/#org',
+  name: site.name,
+  url: site.url + '/',
+  logo: { '@type': 'ImageObject', url: site.url + '/og/logo.png', width: 512, height: 512 },
+  ...(site.email ? { email: site.email } : {}),
+};
 
 const crumbs = (items) => ({
   '@context': 'https://schema.org',
@@ -220,17 +283,28 @@ const urls = [];
   </div>
 </section>
 
-<section id="finder" class="wrap section">
+${guides.length ? `<section id="guides" class="wrap section">
+  <div class="band-head"><h2>Gift guides</h2><a href="/guides/">All guides →</a></div>
+  <div class="grid-guides">${guides.slice(0, 6).map(guideCard).join('\n')}</div>
+</section>` : ''}
+
+<section id="finder" class="band"><div class="wrap section">
   <h2>What are you spending?</h2>
   <p class="muted big">Every pick is something he probably doesn't already own.</p>
   ${budgetChips()}
-</section>
+</div></section>
 ${newsletter()}`;
   write('index.html', layout({
     canonical: '/', body,
-    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url + '/' }],
+    jsonld: [
+      { '@context': 'https://schema.org', '@graph': [
+        org,
+        { '@type': 'WebSite', '@id': site.url + '/#website', name: site.name, alternateName: 'TheGuyWhoHasItAll.com', url: site.url + '/', description: site.description, publisher: { '@id': site.url + '/#org' } },
+      ] },
+      itemList("This week's finds", finds, '/'),
+    ],
   }));
-  urls.push('/');
+  urls.push(['/', latest(...products.map((p) => p.added), ...guides.map((g) => g.updated))]);
 }
 
 // Category pages
@@ -245,17 +319,19 @@ for (const c of categories) {
   ${c.note ? `<p class="note">${esc(c.note)}</p>` : ''}
 </section>
 <section class="wrap section-tight">${grid(list)}</section>
+${(() => { const gs = guides.filter((g) => guidePicks(g).some((p) => p.category === c.slug)).slice(0, 3); return gs.length ? `<section class="wrap section-tight"><h2 class="h3">Gift guides with ${esc(c.name.toLowerCase())} picks</h2><div class="grid-guides">${gs.map(guideCard).join('')}</div></section>` : ''; })()}
 <section class="wrap section-tight">
   <h2 class="h3">More obsessions</h2>
   <div class="chips">${categories.filter((x) => x !== c).map((x) => `<a class="chip" href="${catUrl(x)}">${esc(x.name)}</a>`).join('')}</div>
 </section>
 ${newsletter()}`;
   write(`c/${c.slug}/index.html`, layout({
-    title: `${c.name} gifts for the guy who has everything`,
-    description: c.blurb, canonical: catUrl(c), body, noindex: list.length === 0,
-    jsonld: [crumbs([['Home', '/'], [c.name, catUrl(c)]])],
+    title: `${c.name} gifts for the man who has everything`,
+    description: `${list.length} hand-picked ${c.name.toLowerCase()} gifts for the guy who has everything. ${c.blurb}`,
+    canonical: catUrl(c), body, noindex: list.length === 0,
+    jsonld: [crumbs([['Home', '/'], [c.name, catUrl(c)]]), itemList(`${c.name} gifts`, list, catUrl(c))],
   }));
-  if (list.length) urls.push(catUrl(c));
+  if (list.length) urls.push([catUrl(c), latest(...list.map((p) => p.added))]);
 }
 
 // Product pages
@@ -293,19 +369,25 @@ for (const p of products) {
     <h2>Why he'll love it</h2>
     ${paras(p.description)}
     ${p.specs?.length ? `<h2>Quick specs</h2><ul class="specs">${p.specs.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
+    ${guidesFor(p).length ? `<h2>Featured in</h2><ul class="featured-in">${guidesFor(p).map((g) => `<li><a href="/guides/${g.slug}/">${esc(g.title)}</a></li>`).join('')}</ul>` : ''}
   </div>
 </article>
 ${related.length ? `<section class="band"><div class="wrap section"><h2>More ${esc(c.name)} finds</h2>${grid(related)}</div></section>` : ''}
 ${newsletter()}`;
   const productLd = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: p.why, category: c.name };
   if (p.brand) productLd.brand = { '@type': 'Brand', name: p.brand };
-  if (p.image) productLd.image = p.image.startsWith('http') ? p.image : site.url + p.image;
+  if (p.image) productLd.image = absUrl(p.image);
+  productLd.url = site.url + prodUrl(p);
+  if (p.price != null && !p.priceApprox && !p.priceLabel?.includes('–') && links[0]) {
+    productLd.offers = { '@type': 'Offer', price: Number(p.price).toFixed(2), priceCurrency: 'USD', url: links[0].url, seller: { '@type': 'Organization', name: links[0].retailer } };
+  }
+  const pTitle = `${p.name}: gift idea for the man who has everything`;
   write(`p/${p.slug}/index.html`, layout({
-    title: `${p.name}: a gift for the guy who has everything`,
-    description: p.why, canonical: prodUrl(p), body, noindex: !!p.placeholder,
+    title: pTitle.length <= 65 ? pTitle : `${p.name} gift idea`,
+    description: `${p.why}${priceText(p) ? ` ${priceText(p)}.` : ''}`, canonical: prodUrl(p), body, noindex: !!p.placeholder, image: p.image,
     jsonld: [crumbs([['Home', '/'], [c.name, catUrl(c)], [p.name, prodUrl(p)]]), productLd],
   }));
-  if (!p.placeholder) urls.push(prodUrl(p));
+  if (!p.placeholder) urls.push([prodUrl(p), p.updated || p.added]);
 }
 
 // Budget pages
@@ -320,29 +402,121 @@ for (const b of site.budgets) {
 </section>
 <section class="wrap section-tight">${grid(list, 'Picks for this budget are coming soon.')}</section>
 ${newsletter()}`;
+  const bName = b.max == null ? `Luxury gifts over ${money(b.min)}` : b.min === 0 ? `Gifts under ${money(b.max)}` : `Gifts from ${money(b.min)} to ${money(b.max)}`;
   write(`budget/${b.slug}/index.html`, layout({
-    title: `Gifts for the guy who has everything: ${b.label}`, canonical: `/budget/${b.slug}/`, body, noindex: list.length === 0,
+    title: `${bName} for the man who has everything`,
+    description: `${list.length} unique ${bName.toLowerCase()} for men who have everything. Rare, niche and hand-picked finds he probably doesn't own yet.`,
+    canonical: `/budget/${b.slug}/`, body, noindex: list.length === 0,
+    jsonld: [crumbs([['Home', '/'], [b.label, `/budget/${b.slug}/`]]), itemList(bName, list, `/budget/${b.slug}/`)],
   }));
-  if (list.length) urls.push(`/budget/${b.slug}/`);
+  if (list.length) urls.push([`/budget/${b.slug}/`, latest(...list.map((p) => p.added))]);
+}
+
+// Gift guides
+const pickRow = (p, note, n) => {
+  const c = catBySlug[p.category];
+  const main = (p.links || [])[0];
+  const img = p.image ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="680" height="440">` : art(p);
+  return `<article class="pick" id="${p.slug}">
+  <a class="pick-media" href="${prodUrl(p)}" tabindex="-1" aria-hidden="true">${img}</a>
+  <div class="pick-body">
+    <p class="pick-num">${n}. <a class="eyebrow" href="${catUrl(c)}">${esc(c.name)}</a></p>
+    <h3><a href="${prodUrl(p)}">${esc(p.name)}</a></h3>
+    ${p.brand && p.brand !== 'Various' ? `<p class="brand">by ${esc(p.brand)}</p>` : ''}
+    <p class="pick-note">${esc(note || p.why)}</p>
+    <div class="card-foot">
+      ${priceText(p) ? `<span class="price">${esc(priceText(p))}</span>` : '<span class="price muted">See price</span>'}
+      <span class="pick-actions">
+        <a href="${prodUrl(p)}">Details</a>
+        ${main ? `<a class="btn-outline" href="${esc(main.url)}" rel="${buyRel(main)}" target="_blank">Check price at ${esc(main.retailer)} →</a>` : ''}
+      </span>
+    </div>
+  </div>
+</article>`;
+};
+
+for (const g of guides) {
+  const url = `/guides/${g.slug}/`;
+  const picks = guidePicks(g);
+  let n = 0;
+  const hasRestricted = picks.some((p) => p.restricted || p.category === 'weapons');
+  const others = guides.filter((x) => x !== g).slice(0, 3);
+  const body = `
+<article class="guide">
+  <header class="wrap page-head guide-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Gift guides</a> / <span>${esc(g.title)}</span></nav>
+    <p class="kicker">${esc(g.kicker || 'Gift guide')}</p>
+    <h1>${esc(g.title)}</h1>
+    <p class="byline">By the editors of ${esc(site.name)} · Updated <time datetime="${g.updated || g.published}">${fmtDate(g.updated || g.published)}</time> · ${picks.length} picks</p>
+    <div class="prose guide-intro">${paras(g.intro)}</div>
+    <p class="muted small guide-disclosure">We pick everything ourselves. If you buy through our links we may earn a commission, at no cost to you. <a href="/disclosure/">How this works</a></p>
+    ${hasRestricted ? '<p class="note">Some picks below are blades or sporting weapons. Check your state and local laws before buying; some sellers won\'t ship to every state.</p>' : ''}
+    <nav class="toc" aria-label="In this guide"><p class="toc-title">In this guide</p><ol>${g.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.heading)}</a></li>`).join('')}${(g.tips || []).map((t, i) => `<li><a href="#t${i + 1}">${esc(t.heading)}</a></li>`).join('')}</ol></nav>
+  </header>
+  <div class="wrap guide-body">
+    ${g.sections.map((s, i) => `<section class="guide-section" id="s${i + 1}">
+      <h2>${esc(s.heading)}</h2>
+      ${s.text ? `<div class="prose">${paras(s.text)}</div>` : ''}
+      <div class="picks">${(s.picks || []).map((x) => pickRow(prodBySlug[x.slug], x.note, ++n)).join('\n')}</div>
+    </section>`).join('\n')}
+    ${(g.tips || []).map((t, i) => `<section class="guide-section prose" id="t${i + 1}"><h2>${esc(t.heading)}</h2>${paras(t.text)}</section>`).join('\n')}
+  </div>
+</article>
+${others.length ? `<section class="band"><div class="wrap section"><h2>More gift guides</h2><div class="grid-guides">${others.map(guideCard).join('')}</div></div></section>` : ''}
+${newsletter()}`;
+  write(`guides/${g.slug}/index.html`, layout({
+    title: guideTitle(g), description: g.description, canonical: url, body, ogType: 'article', article: g,
+    jsonld: [
+      crumbs([['Home', '/'], ['Gift guides', '/guides/'], [g.title, url]]),
+      {
+        '@context': 'https://schema.org', '@type': 'Article', headline: guideTitle(g), description: g.description,
+        datePublished: g.published, dateModified: g.updated || g.published, image: [site.url + '/og/default.png'],
+        mainEntityOfPage: site.url + url, author: { '@type': 'Organization', name: `${site.name} editors`, url: site.url + '/about/' },
+        publisher: org,
+      },
+      itemList(g.title, picks, url),
+    ],
+  }));
+  urls.push([url, g.updated || g.published]);
+}
+
+if (guides.length) {
+  const body = `
+<section class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Gift guides</span></nav>
+  <h1>Gift guides for the man who has everything</h1>
+  <p class="lede">Hand-picked lists for every obsession and budget. Start with <a href="/guides/${guides.find((g) => g.pillar)?.slug || guides[0].slug}/">the big list</a> if you don't know where to begin.</p>
+</section>
+<section class="wrap section-tight"><div class="grid-guides">${guides.map(guideCard).join('\n')}</div></section>
+${newsletter()}`;
+  write('guides/index.html', layout({
+    title: 'Gift guides for the man who has everything', canonical: '/guides/', body,
+    description: 'Gift guides for men who have everything: Christmas ideas, luxury picks, gifts under $200, and guides for tech guys, makers, knife collectors and outdoorsmen.',
+    jsonld: [crumbs([['Home', '/'], ['Gift guides', '/guides/']]), {
+      '@context': 'https://schema.org', '@type': 'ItemList', name: 'Gift guides',
+      itemListElement: guides.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/guides/${g.slug}/`, name: g.title })),
+    }],
+  }));
+  urls.push(['/guides/', latest(...guides.map((g) => g.updated || g.published))]);
 }
 
 // Static pages
 const simple = (slug, title, html, description) => {
   write(`${slug}/index.html`, layout({ title, description, canonical: `/${slug}/`, body: `<section class="wrap page-head prose"><h1>${title}</h1>${html}</section>` }));
-  urls.push(`/${slug}/`);
+  urls.push([`/${slug}/`]);
 };
 simple('about', 'About', `
 <p>The Guy Who Has It All is a hand-picked list of rare, niche and genuinely cool things for the man who already owns everything. Most of it you won't find in the usual places.</p>
 <p>We look for things with a story: small makers, cult-favorite gear, clever tools and objects he'll actually use or proudly show off.</p>
-<p>Got a find we should know about? Tell us at <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`);
+<p>Got a find we should know about? Tell us at <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`, 'Who we are and how we pick rare, niche gifts for the man who has everything.');
 simple('disclosure', 'Affiliate disclosure', `
 <p>We pick every product on this site ourselves. Some links are affiliate links: if you buy through them, the seller may pay us a small commission. It never changes the price you pay.</p>
 <p>Affiliate links are marked as sponsored for search engines. Brands can't pay to be included in our picks. If we ever run a paid placement, it will be clearly labeled as sponsored.</p>
-<p>Prices change often. The price you see on the seller's site at checkout is the one that counts.</p>`);
+<p>Prices change often. The price you see on the seller's site at checkout is the one that counts.</p>`, 'How affiliate links work on The Guy Who Has It All, and why they never change your price.');
 simple('privacy', 'Privacy', `
 <p>We don't sell your data. If you sign up for the newsletter, we use your email address only to send it, and you can unsubscribe at any time.</p>
 <p>When you click a link to a seller, that seller and any affiliate network may set cookies to track the referral. Their own privacy policies apply on their sites.</p>
-<p>Questions: <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`);
+<p>Questions: <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`, 'Privacy policy for The Guy Who Has It All.');
 
 // 404
 write('404.html', layout({
@@ -353,10 +527,23 @@ write('404.html', layout({
 // SEO files
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${site.url}${u}</loc></url>`).join('\n')}
+${urls.map(([u, mod]) => `  <url><loc>${site.url}${u}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `);
-write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
+const rfc822 = (d) => new Date(d + 'T12:00:00Z').toUTCString();
+write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>${esc(site.name)} gift guides</title>
+  <link>${site.url}/guides/</link>
+  <atom:link href="${site.url}/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>${esc(site.description)}</description>
+  <language>en-us</language>
+${[...guides].sort((a, z) => (z.updated || z.published).localeCompare(a.updated || a.published)).map((g) => `  <item><title>${esc(g.title)}</title><link>${site.url}/guides/${g.slug}/</link><guid>${site.url}/guides/${g.slug}/</guid><pubDate>${rfc822(g.published)}</pubDate><description>${esc(g.description)}</description></item>`).join('\n')}
+</channel>
+</rss>
+`);
+write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /404.html\n\nSitemap: ${site.url}/sitemap.xml\n`);
 write('CNAME', site.domain + '\n');
 
-console.log(`Built ${urls.length} indexable pages, ${products.length} products, ${categories.length} categories -> dist/`);
+console.log(`Built ${urls.length} indexable pages, ${products.length} products, ${categories.length} categories, ${guides.length} guides -> dist/`);

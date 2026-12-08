@@ -1,0 +1,365 @@
+[
+  {
+    "slug": "gifts-for-the-man-who-has-everything",
+    "title": "Gifts for the man who has everything",
+    "seoTitle": "{count} Gifts for the Man Who Has Everything (2026 Guide)",
+    "description": "Rare, niche and genuinely surprising gifts for the man who has everything: desktop CNCs, cult knives, glowing Nixie clocks, meteorites and more he almost certainly doesn't own.",
+    "kicker": "The big list",
+    "pillar": true,
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "You already know the problem. He buys what he wants the second he wants it, so anything you can find at the mall or in the first page of search results, he already has. Another wallet or whiskey stone set is not going to cut it.\n\nThe trick is to skip the obvious and go niche: small makers, cult-favorite gear, things with a waiting list and objects with a story. Everything below is something most guys have never seen in person, sorted by what he's into so you can jump straight to his obsession.",
+    "sections": [
+      {
+        "heading": "For the guy who loves gadgets",
+        "text": "Gadget guys own every mainstream device already. These are the cult-favorite ones that tend to fly under the radar.",
+        "picks": [
+          { "slug": "flipper-zero", "note": "The hacker multi-tool that went viral, now a staple of every tinkerer's backpack. It reads remotes, access cards and radio signals and turns all of it into a game." },
+          { "slug": "playdate", "note": "A bright yellow handheld game console with a crank. It's charming, it's weird, and it's from Panic, the indie studio behind some of the most beloved Mac apps and games." },
+          { "slug": "analogue-3d", "note": "If his old N64 is in a box somewhere, this is the most emotional gift on the list. It plays original cartridges on a modern 4K TV." },
+          { "slug": "teenage-engineering-op-1-field", "note": "Musicians covet it, and design nerds buy it just to keep on the desk. A true \"he definitely doesn't have this\" gift." }
+        ]
+      },
+      {
+        "heading": "For the guy who builds things",
+        "text": "If he has a garage full of tools, the next step up is digital fabrication: machines that turn a sketch into a real part.",
+        "picks": [
+          { "slug": "makera-z1-desktop-cnc", "note": "A real CNC mill small enough for a desk, and the easiest way into carving wood, plastic and soft metal at home." },
+          { "slug": "bambu-lab-h2d", "note": "A big, fast, dual-nozzle 3D printer that works out of the box. He'll be printing replacement parts and gadgets by the weekend." },
+          { "slug": "xtool-f2-ultra", "note": "A laser engraver that marks metal in color and engraves wood and leather. Expect everything he owns to get personalized." }
+        ]
+      },
+      {
+        "heading": "For the knife and blade collector",
+        "text": "Knife guys can be the hardest to buy for because they know exactly what's good. These are the names they respect.",
+        "picks": [
+          { "slug": "montana-knife-co-speedgoat-2", "note": "MKC drops sell out in minutes, so getting one is half the gift. Ultralight and built for hunting and backpacking." },
+          { "slug": "hinderer-xm-18", "note": "The folding knife collectors talk about in hushed tones. Overbuilt, beautifully finished and made in Ohio." },
+          { "slug": "buck-110-custom", "note": "Design a one-of-one version of the most iconic American pocketknife, engraving included. Nobody else will have his." },
+          { "slug": "albion-the-dane-sword", "note": "A museum-grade Viking sword made to order. The wait is long, so this is the ultimate gift for a planner." }
+        ]
+      },
+      {
+        "heading": "For his desk and everyday carry",
+        "picks": [
+          { "slug": "tactile-turn-bolt-action-pen", "note": "A machined titanium pen with a rifle-style bolt. He'll click it in every meeting." },
+          { "slug": "grovemade-desk-shelf", "note": "A solid walnut or maple desk shelf that makes any setup look custom." },
+          { "slug": "busy-bar", "note": "A glowing pixel status light that tells the house when he's on a call. Made by the Flipper Zero team." },
+          { "slug": "benchmade-folder", "note": "An American-made pocketknife he'll grab every single morning, with custom colors and engraving available." }
+        ]
+      },
+      {
+        "heading": "For his bar and smoke time",
+        "picks": [
+          { "slug": "flaviar-membership", "note": "Rare and small-batch spirits he's never tried, delivered all year. For adults 21+." },
+          { "slug": "humboldt-humidor", "note": "A handsome humidor that keeps his cigars perfect for years." },
+          { "slug": "aged-and-ore-neat-traveler", "note": "A packable tasting glass so he never drinks good whiskey from a hotel cup again." },
+          { "slug": "new-west-knifeworks-g-fusion-chef", "note": "A handmade chef's knife with a handle that looks like art. For the guy who cooks for the crowd." }
+        ]
+      },
+      {
+        "heading": "For the garage and the open road",
+        "picks": [
+          { "slug": "onewheel-gt-s-series", "note": "Feels like snowboarding on pavement and trails. Once he tries it, he'll ride it everywhere." },
+          { "slug": "super73-r-adventure", "note": "A moto-style e-bike that looks like a vintage motorcycle. Pure fun on two wheels." },
+          { "slug": "fanatec-sim-racing-wheel", "note": "A direct-drive racing wheel that turns his gaming setup into a real cockpit." }
+        ]
+      },
+      {
+        "heading": "For the backyard and the campsite",
+        "picks": [
+          { "slug": "ooni-karu-2-pro", "note": "Restaurant-style pizza in about a minute. Instantly makes his backyard the place to be." },
+          { "slug": "snow-peak-takibi-fire-grill", "note": "Japanese-engineered fire pit and grill that folds flat. Beautiful in the way only Snow Peak gear is." },
+          { "slug": "biolite-firepit-plus", "note": "A smart fire pit with fans that cut the smoke, so his clothes don't smell like a campfire all week." }
+        ]
+      },
+      {
+        "heading": "For the guy who has literally everything",
+        "text": "When nothing else works, give him something nobody else could: a story, a piece of space, or a relic from deep time.",
+        "picks": [
+          { "slug": "mysterious-package-company", "note": "An immersive story that arrives as real letters and strange artifacts in his mailbox. He won't realize it's a gift at first." },
+          { "slug": "meteorite-specimen", "note": "An authenticated piece of a meteorite. It literally fell from space." },
+          { "slug": "fossil-specimen", "note": "A real dinosaur tooth, trilobite or ammonite with notes on where it was found." },
+          { "slug": "handmade-nixie-tube-clock", "note": "Vintage Nixie tubes glowing warm orange on his desk. Handmade, retro-futuristic and impossible to ignore." }
+        ]
+      }
+    ],
+    "tips": [
+      { "heading": "How to shop for the man who has everything", "text": "Start with his obsession, not his age or job. A guy who already owns the mainstream version of everything still gets excited about the niche version of the thing he loves.\n\nLook for scarcity. Waiting lists, small-batch drops and made-to-order items are hard to buy on impulse, which is exactly why he won't already have them.\n\nWhen in doubt, give an experience in a box. A mystery story, a spirits membership or a fossil with a story behind it beats another gadget that will end up in a drawer." }
+    ]
+  },
+  {
+    "slug": "christmas-gifts-for-men-who-have-everything",
+    "title": "Christmas gifts for men who have everything",
+    "seoTitle": "Christmas Gifts for Men Who Have Everything (2026)",
+    "description": "Unique Christmas gift ideas for the man who has everything, from cult gadgets and collector knives to backyard pizza ovens and mysterious mail. Plus last-minute picks that still arrive in time.",
+    "kicker": "Holiday 2026",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "The Christmas list for the guy who has everything usually reads \"I don't need anything.\" He means it, too. But there is a difference between needing something and being genuinely surprised by it on Christmas morning.\n\nThese are our favorite holiday picks this year: things that are fun to unwrap, that he'll actually use, and that most guys have never heard of. Order early. Several of these come from small makers and popular drops that can sell out or ship slowly in December.",
+    "sections": [
+      {
+        "heading": "Best under the tree",
+        "text": "The gifts that get the biggest reaction when the paper comes off.",
+        "picks": [
+          { "slug": "playdate", "note": "A yellow handheld with a crank. Everyone in the room will want a turn." },
+          { "slug": "flipper-zero", "note": "The gadget he's seen all over social media but never bought for himself." },
+          { "slug": "analogue-3d", "note": "His childhood N64 games on the big TV in 4K, just in time for family game night. It sells out often, so check stock now." },
+          { "slug": "busy-bar", "note": "A glowing desk sign that looks great with a bow on it." }
+        ]
+      },
+      {
+        "heading": "Stocking stuffers he'll actually keep",
+        "picks": [
+          { "slug": "tactile-turn-bolt-action-pen", "note": "Machined titanium, clicks like a rifle bolt, fits in a stocking." },
+          { "slug": "aged-and-ore-neat-traveler", "note": "A travel whiskey glass for the guy who flies home for the holidays." },
+          { "slug": "crkt-folding-knives", "note": "Clever designs from well-known knife makers at a stocking-friendly price." },
+          { "slug": "meteorite-specimen", "note": "A small authenticated meteorite fragment is a stocking stuffer nobody forgets." }
+        ]
+      },
+      {
+        "heading": "The big one",
+        "text": "If you're going all in this year, these are the showstoppers.",
+        "picks": [
+          { "slug": "makera-z1-desktop-cnc", "note": "A desktop CNC mill. Expect him to disappear into the garage until New Year's." },
+          { "slug": "onewheel-gt-s-series", "note": "The electric one-wheeled board he'll ride the second the weather breaks." },
+          { "slug": "ooni-karu-2-pro", "note": "Christmas Eve pizza night, starting this year and every year after." },
+          { "slug": "albion-the-dane-sword", "note": "Made to order with a long wait, so wrap the order confirmation in a long box. He'll love the anticipation." }
+        ]
+      },
+      {
+        "heading": "Gifts that keep arriving after Christmas",
+        "text": "Perfect if you're late, or if you want the surprise to last into the new year.",
+        "picks": [
+          { "slug": "mysterious-package-company", "note": "A story told through mailed letters and objects that keep arriving for days or weeks." },
+          { "slug": "flaviar-membership", "note": "Rare spirits delivered all year. For adults 21+." },
+          { "slug": "buck-110-custom", "note": "A custom-built Buck 110 he designs with you. Print the design and put it under the tree." }
+        ]
+      }
+    ],
+    "tips": [
+      { "heading": "Don't miss the shipping cutoffs", "text": "Small makers often stop guaranteeing Christmas delivery in mid-December, and popular items like the Analogue 3D and Montana Knife Company drops can sell out without warning. If you see something you love on this list, order it now and check the seller's holiday shipping page.\n\nRunning late? Memberships, made-to-order items and mailed experiences make great gifts even if they arrive after the 25th. Print the confirmation, put it in a card and let the surprise continue." }
+    ]
+  },
+  {
+    "slug": "unique-gifts-for-men-under-200",
+    "title": "Unique gifts for men under $200",
+    "seoTitle": "Unique Gifts for Men Under $200 He Doesn't Already Own",
+    "description": "Unique gift ideas for men under $200: titanium EDC, collector knives, cult gadgets, meteorites and more. Hand-picked for the guy who already has everything.",
+    "kicker": "Budget guide",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "You don't need a huge budget to impress the guy who has everything. You need to find the thing he didn't know existed.\n\nEvery pick below lands at or around $200 or less and comes from a specialist maker or a cult-favorite brand, not the gift aisle. Prices change, so check the seller for today's price.",
+    "sections": [
+      {
+        "heading": "Under $100",
+        "picks": [
+          { "slug": "crkt-folding-knives", "note": "Designed with well-known custom knife makers, priced like a nice dinner out." },
+          { "slug": "aged-and-ore-neat-traveler", "note": "A tough travel glass for the guy who brings his own bourbon on the road." },
+          { "slug": "tactile-turn-bolt-action-pen", "note": "The pen that turns into a fidget toy. Machined in Texas." },
+          { "slug": "buck-110-custom", "note": "The classic Buck 110, built the way he'd spec it. Upgrades raise the price." },
+          { "slug": "meteorite-specimen", "note": "Small authenticated meteorite fragments start at very reasonable prices." }
+        ]
+      },
+      {
+        "heading": "$100 to $200",
+        "picks": [
+          { "slug": "flipper-zero", "note": "The most fun gadget you can buy for under $200, full stop." },
+          { "slug": "hak5-security-tools", "note": "Real pro gear for the guy in IT or cybersecurity. He'll know exactly what it is." },
+          { "slug": "benchmade-folder", "note": "A premium American-made pocketknife. Entry models sit right around this budget." },
+          { "slug": "humboldt-humidor", "note": "Handsome desktop humidors start in this range." },
+          { "slug": "mysterious-package-company", "note": "Many of their mailed story experiences start around $100." }
+        ]
+      }
+    ],
+    "tips": [
+      { "heading": "Make a smaller gift feel bigger", "text": "Personalize it. Engraving on a Buck or Benchmade knife turns a nice gift into an heirloom. Pair a meteorite or fossil with a small display case, or a travel glass with a bottle he hasn't tried." }
+    ]
+  },
+  {
+    "slug": "luxury-gifts-for-men-who-have-everything",
+    "title": "Luxury gifts for men who have everything",
+    "seoTitle": "Luxury Gifts for Men Who Have Everything: {count} Big-Ticket Picks",
+    "description": "Luxury gifts for the man who has everything, from desktop CNC machines and laser engravers to a made-to-order Viking sword, e-rides and a teenage engineering synth.",
+    "kicker": "Go big",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "Luxury gifts for men usually means another watch or another bottle. If he already has those, look for the big-ticket things that are rare rather than just expensive: machines that let him make things, rides that are pure fun and made-to-order pieces with a waiting list.\n\nAll of these are $500 and up. A few are serious investments, so we've noted who each one is really for.",
+    "sections": [
+      {
+        "heading": "Machines that make things",
+        "picks": [
+          { "slug": "makera-z1-desktop-cnc", "note": "The entry point to desktop CNC. For the guy who's always fixing, building or prototyping." },
+          { "slug": "makera-carvera-air", "note": "Automatic tool changes and probing in a compact machine. For the maker who wants fewer interruptions." },
+          { "slug": "makera-carvera", "note": "The enclosed flagship. For the guy who is serious about metal and wood parts at home." },
+          { "slug": "bambu-lab-h2d", "note": "A large-format, dual-material 3D printer with optional laser and cutting modules." },
+          { "slug": "xtool-f2-ultra", "note": "Fiber and diode lasers in one. Color-marks metal and engraves almost anything." }
+        ]
+      },
+      {
+        "heading": "Rides and racing",
+        "picks": [
+          { "slug": "onewheel-gt-s-series", "note": "The trail-ready, high-speed Onewheel. Addictive." },
+          { "slug": "super73-r-adventure", "note": "Vintage moto looks, e-bike convenience, built for longer rides." },
+          { "slug": "fanatec-sim-racing-wheel", "note": "Direct-drive force feedback for the guy who watches every F1 race." }
+        ]
+      },
+      {
+        "heading": "Heirlooms and statement pieces",
+        "picks": [
+          { "slug": "albion-the-dane-sword", "note": "A historically accurate Viking-age sword, made in the US to order. A true heirloom." },
+          { "slug": "teenage-engineering-op-1-field", "note": "Part synth, part sculpture. Beautiful on a desk even when it's not making music." },
+          { "slug": "ooni-karu-2-pro", "note": "The pizza oven that turns his backyard into the neighborhood's favorite restaurant." },
+          { "slug": "hinderer-xm-18", "note": "Just under $500 and often sold out. To a knife collector, it's pure luxury." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gifts-for-tech-guys",
+    "title": "Gifts for tech guys who have everything",
+    "seoTitle": "Gifts for Tech Guys Who Have Everything: Cult Gadgets",
+    "description": "Gift ideas for tech guys and nerds who already own every mainstream gadget: Flipper Zero, Playdate, Analogue 3D, teenage engineering, Hak5 and more.",
+    "kicker": "Nerd gifts",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "Buying tech for a tech guy is risky. He already has the latest phone, the good headphones and a smart-home setup you don't fully understand. Anything mainstream, he's either bought or decided against.\n\nThe move is cult gadgets: small companies, enthusiast hardware and things with a dedicated online community. These are the ones he's probably seen on forums and never bought for himself.",
+    "sections": [
+      {
+        "heading": "Cult gadgets",
+        "picks": [
+          { "slug": "flipper-zero", "note": "The open-source multi-tool for hardware hacking. Huge community, endless new apps." },
+          { "slug": "busy-bar", "note": "A pixel status light and focus timer for his desk, from the Flipper team." },
+          { "slug": "hak5-security-tools", "note": "The gear real penetration testers use. Perfect for anyone in IT or security." }
+        ]
+      },
+      {
+        "heading": "Games and retro",
+        "picks": [
+          { "slug": "playdate", "note": "A tiny handheld with a crank controller and a catalog of weird, wonderful indie games." },
+          { "slug": "analogue-3d", "note": "Plays original N64 cartridges in 4K with no emulation. Retro gamer heaven." },
+          { "slug": "fanatec-sim-racing-wheel", "note": "Turns any racing game into a real driving workout." }
+        ]
+      },
+      {
+        "heading": "Make and create",
+        "picks": [
+          { "slug": "teenage-engineering-op-1-field", "note": "A synth, sampler and recorder in one gorgeous slab." },
+          { "slug": "bambu-lab-h2d", "note": "A 3D printer that just works, so he can print upgrades for all his other gadgets." },
+          { "slug": "handmade-nixie-tube-clock", "note": "Glowing vintage display tech. Every engineer's dream desk clock." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gifts-for-knife-collectors",
+    "title": "Gifts for knife collectors and blade guys",
+    "seoTitle": "Gifts for Knife Collectors: Knives He Doesn't Have Yet",
+    "description": "The best gifts for knife collectors, from hard-to-get Montana Knife Company and Hinderer blades to a custom Buck 110, Benchmade, a handmade chef's knife and a Viking sword.",
+    "kicker": "Blades",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "Buying a knife for a knife guy is intimidating. He knows his steels, he has opinions about lock types, and he can spot a gas-station blade from across the room.\n\nSo stick to the makers collectors actually respect. These are knives with reputations, waiting lists and stories, at a range of budgets. Always check your state and local laws, and note that some sellers won't ship blades to every state.",
+    "sections": [
+      {
+        "heading": "Hard to get, easy to love",
+        "picks": [
+          { "slug": "montana-knife-co-speedgoat-2", "note": "MKC knives sell out in minutes. Landing one is a flex." },
+          { "slug": "hinderer-xm-18", "note": "The collector's folder. Tough as nails and beautifully finished." }
+        ]
+      },
+      {
+        "heading": "Make it his",
+        "picks": [
+          { "slug": "buck-110-custom", "note": "Pick the steel, handle and bolsters and add an engraving. A one-of-one classic." },
+          { "slug": "benchmade-folder", "note": "Benchmade's customizer lets you choose colors and engraving on favorites like the Bugout." }
+        ]
+      },
+      {
+        "heading": "Great value",
+        "picks": [
+          { "slug": "crkt-folding-knives", "note": "Designs from well-known custom makers at everyday prices. Great for adding to a collection." }
+        ]
+      },
+      {
+        "heading": "Beyond the pocketknife",
+        "picks": [
+          { "slug": "new-west-knifeworks-g-fusion-chef", "note": "A handmade chef's knife for the guy who's as serious in the kitchen as he is on the trail." },
+          { "slug": "albion-the-dane-sword", "note": "A museum-grade Viking sword, made to order. The final boss of blade gifts." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gifts-for-men-who-like-to-make-things",
+    "title": "Gifts for men who like to make things",
+    "seoTitle": "Gifts for Makers & Woodworkers: Desktop CNC, Lasers, 3D Printers",
+    "description": "Gift ideas for makers, woodworkers and DIY guys who already own every hand tool: desktop CNC mills, laser engravers and 3D printers that turn ideas into real parts.",
+    "kicker": "Workshop",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "If he already has a wall of hand tools and a garage that smells like sawdust, the next upgrade isn't another drill. It's digital fabrication: machines that take a drawing on his laptop and turn it into a real, finished part.\n\nThese used to be industrial-only. Now they fit on a bench, and they're the most exciting gift you can give a maker.",
+    "sections": [
+      {
+        "heading": "Desktop CNC mills",
+        "text": "A CNC mill carves parts out of a solid block of wood, plastic or soft metal. Great for signs, inlays, custom parts and prototypes.",
+        "picks": [
+          { "slug": "makera-z1-desktop-cnc", "note": "The friendliest way into CNC, small enough for a desk." },
+          { "slug": "makera-carvera-air", "note": "A step up with automatic tool changes and probing." },
+          { "slug": "makera-carvera", "note": "Fully enclosed with an automatic tool changer, for serious work." }
+        ]
+      },
+      {
+        "heading": "3D printers and lasers",
+        "picks": [
+          { "slug": "bambu-lab-h2d", "note": "Prints in two materials at once and can add laser and cutting modules." },
+          { "slug": "xtool-f2-ultra", "note": "Engraves wood and leather and color-marks metal. Personalized gifts for everyone, forever." }
+        ]
+      },
+      {
+        "heading": "For the finished workshop",
+        "picks": [
+          { "slug": "grovemade-desk-shelf", "note": "A beautifully made wooden shelf. Inspiration for what he'll build next." },
+          { "slug": "tactile-turn-bolt-action-pen", "note": "Precision machining he can carry every day. Makers appreciate makers." }
+        ]
+      }
+    ],
+    "tips": [
+      { "heading": "CNC, laser or 3D printer?", "text": "A 3D printer adds material layer by layer, which is great for plastic parts, prototypes and gadgets. A CNC mill removes material, so it makes stronger parts from real wood and metal. A laser engraver marks and cuts surfaces, which is perfect for personalization and signs.\n\nIf he mostly works in wood, start with a CNC. If he loves gadgets and fixing things, a 3D printer. If he loves making gifts for other people, a laser." }
+    ]
+  },
+  {
+    "slug": "backyard-and-outdoor-gifts-for-men",
+    "title": "Backyard and outdoor gifts for men",
+    "seoTitle": "Backyard & Outdoor Gifts for Men Who Have Everything",
+    "description": "Outdoor and backyard gift ideas for the man who has everything: smokeless fire pits, a Japanese fire grill, a multi-fuel pizza oven and gear for real adventures.",
+    "kicker": "Outdoor",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "Some guys live for the backyard: the fire pit, the grill, friends hanging out until late. Others would rather be at a campsite. Either way, these are upgrades that make outdoor time better and that he's unlikely to have already.",
+    "sections": [
+      {
+        "heading": "Fire pits",
+        "picks": [
+          { "slug": "solo-stove-bonfire", "note": "The low-smoke fire pit that started the trend. Portable enough for camping." },
+          { "slug": "biolite-firepit-plus", "note": "Fans feed the flames for less smoke, and it doubles as a grill." },
+          { "slug": "snow-peak-takibi-fire-grill", "note": "A Japanese-designed fire stand that folds flat and keeps the fire off the ground." }
+        ]
+      },
+      {
+        "heading": "Cook outside",
+        "picks": [
+          { "slug": "ooni-karu-2-pro", "note": "Wood, charcoal or gas. Pizza in about a minute." }
+        ]
+      },
+      {
+        "heading": "Get out there",
+        "picks": [
+          { "slug": "onewheel-gt-s-series", "note": "Trails, pavement and grass. The most fun he'll have on one wheel." },
+          { "slug": "montana-knife-co-speedgoat-2", "note": "An ultralight fixed blade for hunting and backpacking trips." },
+          { "slug": "super73-r-adventure", "note": "A moto-style e-bike set up for longer rides and rougher roads." }
+        ]
+      }
+    ]
+  }
+]

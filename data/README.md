@@ -24,3 +24,22 @@ Everything on the site is generated from these files. Add a product by adding an
 | placeholder | no | true = shows a "details coming soon" note and adds noindex |
 | restricted | no | true = shows the local-laws note (blades, air guns) |
 | added | no | YYYY-MM-DD |
+
+## guides.json fields (gift-guide articles at /guides/<slug>/)
+| field | required | notes |
+|---|---|---|
+| slug | yes | URL: /guides/<slug>/ — use the search phrase, e.g. `gifts-for-tech-guys` |
+| title | yes | H1 on the page |
+| seoTitle | no | `<title>` tag, under ~60 characters; `{count}` is replaced with the number of picks |
+| description | yes | meta description, ~150 characters |
+| kicker | no | small label above the title |
+| pillar | no | true on the main guide; linked from /guides/ |
+| published, updated | yes / no | YYYY-MM-DD; bump `updated` when you change a guide |
+| intro | yes | blank line = new paragraph |
+| sections | yes | [{ heading, text?, picks: [{ slug, note }] }]; slug must exist in products.json |
+| tips | no | [{ heading, text }] shown after the picks |
+
+## site.json SEO fields
+- `googleVerification`: the content value of Google Search Console's HTML-tag verification.
+- `bingVerification`: the content value of Bing Webmaster Tools' `msvalidate.01` tag.
+- `public/og/default.png` is the social share image used when a page has no product photo.
