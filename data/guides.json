@@ -14,77 +14,180 @@
         "heading": "For the guy who loves gadgets",
         "text": "Gadget guys own every mainstream device already. These are the cult-favorite ones that tend to fly under the radar.",
         "picks": [
-          { "slug": "flipper-zero", "note": "The hacker multi-tool that went viral, now a staple of every tinkerer's backpack. It reads remotes, access cards and radio signals and turns all of it into a game." },
-          { "slug": "playdate", "note": "A bright yellow handheld game console with a crank. It's charming, it's weird, and it's from Panic, the indie studio behind some of the most beloved Mac apps and games." },
-          { "slug": "analogue-3d", "note": "If his old N64 is in a box somewhere, this is the most emotional gift on the list. It plays original cartridges on a modern 4K TV." },
-          { "slug": "teenage-engineering-op-1-field", "note": "Musicians covet it, and design nerds buy it just to keep on the desk. A true \"he definitely doesn't have this\" gift." }
+          {
+            "slug": "flipper-zero",
+            "note": "The hacker multi-tool that went viral, now a staple of every tinkerer's backpack. It reads remotes, access cards and radio signals and turns all of it into a game."
+          },
+          {
+            "slug": "playdate",
+            "note": "A bright yellow handheld game console with a crank. It's charming, it's weird, and it's from Panic, the indie studio behind some of the most beloved Mac apps and games."
+          },
+          {
+            "slug": "analogue-3d",
+            "note": "If his old N64 is in a box somewhere, this is the most emotional gift on the list. It plays original cartridges on a modern 4K TV."
+          },
+          {
+            "slug": "teenage-engineering-op-1-field",
+            "note": "Musicians covet it, and design nerds buy it just to keep on the desk. A true \"he definitely doesn't have this\" gift."
+          }
         ]
       },
       {
         "heading": "For the guy who builds things",
         "text": "If he has a garage full of tools, the next step up is digital fabrication: machines that turn a sketch into a real part.",
         "picks": [
-          { "slug": "makera-z1-desktop-cnc", "note": "A real CNC mill small enough for a desk, and the easiest way into carving wood, plastic and soft metal at home." },
-          { "slug": "bambu-lab-h2d", "note": "A big, fast, dual-nozzle 3D printer that works out of the box. He'll be printing replacement parts and gadgets by the weekend." },
-          { "slug": "xtool-f2-ultra", "note": "A laser engraver that marks metal in color and engraves wood and leather. Expect everything he owns to get personalized." }
+          {
+            "slug": "makera-z1-desktop-cnc",
+            "note": "A real CNC mill small enough for a desk, and the easiest way into carving wood, plastic and soft metal at home."
+          },
+          {
+            "slug": "bambu-lab-h2d",
+            "note": "A big, fast, dual-nozzle 3D printer that works out of the box. He'll be printing replacement parts and gadgets by the weekend."
+          },
+          {
+            "slug": "xtool-f2-ultra",
+            "note": "A laser engraver that marks metal in color and engraves wood and leather. Expect everything he owns to get personalized."
+          }
         ]
       },
       {
         "heading": "For the knife and blade collector",
         "text": "Knife guys can be the hardest to buy for because they know exactly what's good. These are the names they respect.",
         "picks": [
-          { "slug": "montana-knife-co-speedgoat-2", "note": "MKC drops sell out in minutes, so getting one is half the gift. Ultralight and built for hunting and backpacking." },
-          { "slug": "hinderer-xm-18", "note": "The folding knife collectors talk about in hushed tones. Overbuilt, beautifully finished and made in Ohio." },
-          { "slug": "buck-110-custom", "note": "Design a one-of-one version of the most iconic American pocketknife, engraving included. Nobody else will have his." },
-          { "slug": "albion-the-dane-sword", "note": "A museum-grade Viking sword made to order. The wait is long, so this is the ultimate gift for a planner." }
+          {
+            "slug": "montana-knife-co-speedgoat-2",
+            "note": "MKC drops sell out in minutes, so getting one is half the gift. Ultralight and built for hunting and backpacking."
+          },
+          {
+            "slug": "hinderer-xm-18",
+            "note": "The folding knife collectors talk about in hushed tones. Overbuilt, beautifully finished and made in Ohio."
+          },
+          {
+            "slug": "buck-110-custom",
+            "note": "Design a one-of-one version of the most iconic American pocketknife, engraving included. Nobody else will have his."
+          },
+          {
+            "slug": "albion-the-dane-sword",
+            "note": "A museum-grade Viking sword made to order. The wait is long, so this is the ultimate gift for a planner."
+          }
         ]
       },
       {
         "heading": "For his desk and everyday carry",
         "picks": [
-          { "slug": "tactile-turn-bolt-action-pen", "note": "A machined titanium pen with a rifle-style bolt. He'll click it in every meeting." },
-          { "slug": "grovemade-desk-shelf", "note": "A solid walnut or maple desk shelf that makes any setup look custom." },
-          { "slug": "busy-bar", "note": "A glowing pixel status light that tells the house when he's on a call. Made by the Flipper Zero team." },
-          { "slug": "benchmade-folder", "note": "An American-made pocketknife he'll grab every single morning, with custom colors and engraving available." }
+          {
+            "slug": "tactile-turn-bolt-action-pen",
+            "note": "A machined titanium pen with a rifle-style bolt. He'll click it in every meeting."
+          },
+          {
+            "slug": "grovemade-desk-shelf",
+            "note": "A solid walnut or maple desk shelf that makes any setup look custom."
+          },
+          {
+            "slug": "busy-bar",
+            "note": "A glowing pixel status light that tells the house when he's on a call. Made by the Flipper Zero team."
+          },
+          {
+            "slug": "benchmade-folder",
+            "note": "An American-made pocketknife he'll grab every single morning, with custom colors and engraving available."
+          }
         ]
       },
       {
         "heading": "For his bar and smoke time",
         "picks": [
-          { "slug": "flaviar-membership", "note": "Rare and small-batch spirits he's never tried, delivered all year. For adults 21+." },
-          { "slug": "aged-and-ore-neat-traveler", "note": "A packable tasting glass so he never drinks good whiskey from a hotel cup again." },
-          { "slug": "new-west-knifeworks-g-fusion-chef", "note": "A handmade chef's knife with a handle that looks like art. For the guy who cooks for the crowd." }
+          {
+            "slug": "flaviar-membership",
+            "note": "Rare and small-batch spirits he's never tried, delivered all year. For adults 21+."
+          },
+          {
+            "slug": "aged-and-ore-neat-traveler",
+            "note": "A packable tasting glass so he never drinks good whiskey from a hotel cup again."
+          },
+          {
+            "slug": "new-west-knifeworks-g-fusion-chef",
+            "note": "A handmade chef's knife with a handle that looks like art. For the guy who cooks for the crowd."
+          },
+          {
+            "slug": "stone-drink-dispenser",
+            "note": "A whiskey bottle poured from a hand-cut block of granite."
+          }
         ]
       },
       {
         "heading": "For the garage and the open road",
         "picks": [
-          { "slug": "onewheel-gt-s-series", "note": "Feels like snowboarding on pavement and trails. Once he tries it, he'll ride it everywhere." },
-          { "slug": "super73-r-adventure", "note": "A moto-style e-bike that looks like a vintage motorcycle. Pure fun on two wheels." },
-          { "slug": "fanatec-sim-racing-wheel", "note": "A direct-drive racing wheel that turns his gaming setup into a real cockpit." }
+          {
+            "slug": "onewheel-gt-s-series",
+            "note": "Feels like snowboarding on pavement and trails. Once he tries it, he'll ride it everywhere."
+          },
+          {
+            "slug": "super73-r-adventure",
+            "note": "A moto-style e-bike that looks like a vintage motorcycle. Pure fun on two wheels."
+          },
+          {
+            "slug": "fanatec-sim-racing-wheel",
+            "note": "A direct-drive racing wheel that turns his gaming setup into a real cockpit."
+          },
+          {
+            "slug": "sur-ron-light-bee-x",
+            "note": "The light electric dirt bike that turned every trail into a playground."
+          }
         ]
       },
       {
         "heading": "For the backyard and the campsite",
         "picks": [
-          { "slug": "ooni-karu-2-pro", "note": "Restaurant-style pizza in about a minute. Instantly makes his backyard the place to be." },
-          { "slug": "snow-peak-takibi-fire-grill", "note": "Japanese-engineered fire pit and grill that folds flat. Beautiful in the way only Snow Peak gear is." },
-          { "slug": "biolite-firepit-plus", "note": "A smart fire pit with fans that cut the smoke, so his clothes don't smell like a campfire all week." }
+          {
+            "slug": "ooni-karu-2-pro",
+            "note": "Restaurant-style pizza in about a minute. Instantly makes his backyard the place to be."
+          },
+          {
+            "slug": "snow-peak-takibi-fire-grill",
+            "note": "Japanese-engineered fire pit and grill that folds flat. Beautiful in the way only Snow Peak gear is."
+          },
+          {
+            "slug": "biolite-firepit-plus",
+            "note": "A smart fire pit with fans that cut the smoke, so his clothes don't smell like a campfire all week."
+          }
         ]
       },
       {
         "heading": "For the guy who has literally everything",
         "text": "When nothing else works, give him something nobody else could: a story, a piece of space, or a relic from deep time.",
         "picks": [
-          { "slug": "mysterious-package-company", "note": "An immersive story that arrives as real letters and strange artifacts in his mailbox. He won't realize it's a gift at first." },
-          { "slug": "meteorite-specimen", "note": "An authenticated piece of a meteorite. It literally fell from space." },
-          { "slug": "fossil-specimen", "note": "A real dinosaur tooth, trilobite or ammonite with notes on where it was found." },
-          { "slug": "handmade-nixie-tube-clock", "note": "Vintage Nixie tubes glowing warm orange on his desk. Handmade, retro-futuristic and impossible to ignore." }
+          {
+            "slug": "mysterious-package-company",
+            "note": "An immersive story that arrives as real letters and strange artifacts in his mailbox. He won't realize it's a gift at first."
+          },
+          {
+            "slug": "meteorite-specimen",
+            "note": "An authenticated piece of a meteorite. It literally fell from space."
+          },
+          {
+            "slug": "fossil-specimen",
+            "note": "A real dinosaur tooth, trilobite or ammonite with notes on where it was found."
+          },
+          {
+            "slug": "handmade-nixie-tube-clock",
+            "note": "Vintage Nixie tubes glowing warm orange on his desk. Handmade, retro-futuristic and impossible to ignore."
+          },
+          {
+            "slug": "sisyphus-table",
+            "note": "A steel ball silently draws endless patterns in sand. Furniture as art."
+          },
+          {
+            "slug": "curta-calculator",
+            "note": "The legendary 1950s pocket mechanical calculator. Collectors fight over them."
+          }
         ]
       }
     ],
     "tips": [
-      { "heading": "How to shop for the man who has everything", "text": "Start with his obsession, not his age or job. A guy who already owns the mainstream version of everything still gets excited about the niche version of the thing he loves.\n\nLook for scarcity. Waiting lists, small-batch drops and made-to-order items are hard to buy on impulse, which is exactly why he won't already have them.\n\nWhen in doubt, give an experience in a box. A mystery story, a spirits membership or a fossil with a story behind it beats another gadget that will end up in a drawer." }
+      {
+        "heading": "How to shop for the man who has everything",
+        "text": "Start with his obsession, not his age or job. A guy who already owns the mainstream version of everything still gets excited about the niche version of the thing he loves.\n\nLook for scarcity. Waiting lists, small-batch drops and made-to-order items are hard to buy on impulse, which is exactly why he won't already have them.\n\nWhen in doubt, give an experience in a box. A mystery story, a spirits membership or a fossil with a story behind it beats another gadget that will end up in a drawer."
+      }
     ]
   },
   {
@@ -101,43 +204,91 @@
         "heading": "Best under the tree",
         "text": "The gifts that get the biggest reaction when the paper comes off.",
         "picks": [
-          { "slug": "playdate", "note": "A yellow handheld with a crank. Everyone in the room will want a turn." },
-          { "slug": "flipper-zero", "note": "The gadget he's seen all over social media but never bought for himself." },
-          { "slug": "analogue-3d", "note": "His childhood N64 games on the big TV in 4K, just in time for family game night. It sells out often, so check stock now." },
-          { "slug": "busy-bar", "note": "A glowing desk sign that looks great with a bow on it." }
+          {
+            "slug": "playdate",
+            "note": "A yellow handheld with a crank. Everyone in the room will want a turn."
+          },
+          {
+            "slug": "flipper-zero",
+            "note": "The gadget he's seen all over social media but never bought for himself."
+          },
+          {
+            "slug": "analogue-3d",
+            "note": "His childhood N64 games on the big TV in 4K, just in time for family game night. It sells out often, so check stock now."
+          },
+          {
+            "slug": "busy-bar",
+            "note": "A glowing desk sign that looks great with a bow on it."
+          }
         ]
       },
       {
         "heading": "Stocking stuffers he'll actually keep",
         "picks": [
-          { "slug": "tactile-turn-bolt-action-pen", "note": "Machined titanium, clicks like a rifle bolt, fits in a stocking." },
-          { "slug": "aged-and-ore-neat-traveler", "note": "A travel whiskey glass for the guy who flies home for the holidays." },
-          { "slug": "crkt-folding-knives", "note": "Clever designs from well-known knife makers at a stocking-friendly price." },
-          { "slug": "meteorite-specimen", "note": "A small authenticated meteorite fragment is a stocking stuffer nobody forgets." }
+          {
+            "slug": "tactile-turn-bolt-action-pen",
+            "note": "Machined titanium, clicks like a rifle bolt, fits in a stocking."
+          },
+          {
+            "slug": "aged-and-ore-neat-traveler",
+            "note": "A travel whiskey glass for the guy who flies home for the holidays."
+          },
+          {
+            "slug": "crkt-folding-knives",
+            "note": "Clever designs from well-known knife makers at a stocking-friendly price."
+          },
+          {
+            "slug": "meteorite-specimen",
+            "note": "A small authenticated meteorite fragment is a stocking stuffer nobody forgets."
+          }
         ]
       },
       {
         "heading": "The big one",
         "text": "If you're going all in this year, these are the showstoppers.",
         "picks": [
-          { "slug": "makera-z1-desktop-cnc", "note": "A desktop CNC mill. Expect him to disappear into the garage until New Year's." },
-          { "slug": "onewheel-gt-s-series", "note": "The electric one-wheeled board he'll ride the second the weather breaks." },
-          { "slug": "ooni-karu-2-pro", "note": "Christmas Eve pizza night, starting this year and every year after." },
-          { "slug": "albion-the-dane-sword", "note": "Made to order with a long wait, so wrap the order confirmation in a long box. He'll love the anticipation." }
+          {
+            "slug": "makera-z1-desktop-cnc",
+            "note": "A desktop CNC mill. Expect him to disappear into the garage until New Year's."
+          },
+          {
+            "slug": "onewheel-gt-s-series",
+            "note": "The electric one-wheeled board he'll ride the second the weather breaks."
+          },
+          {
+            "slug": "ooni-karu-2-pro",
+            "note": "Christmas Eve pizza night, starting this year and every year after."
+          },
+          {
+            "slug": "albion-the-dane-sword",
+            "note": "Made to order with a long wait, so wrap the order confirmation in a long box. He'll love the anticipation."
+          }
         ]
       },
       {
         "heading": "Gifts that keep arriving after Christmas",
         "text": "Perfect if you're late, or if you want the surprise to last into the new year.",
         "picks": [
-          { "slug": "mysterious-package-company", "note": "A story told through mailed letters and objects that keep arriving for days or weeks." },
-          { "slug": "flaviar-membership", "note": "Rare spirits delivered all year. For adults 21+." },
-          { "slug": "buck-110-custom", "note": "A custom-built Buck 110 he designs with you. Print the design and put it under the tree." }
+          {
+            "slug": "mysterious-package-company",
+            "note": "A story told through mailed letters and objects that keep arriving for days or weeks."
+          },
+          {
+            "slug": "flaviar-membership",
+            "note": "Rare spirits delivered all year. For adults 21+."
+          },
+          {
+            "slug": "buck-110-custom",
+            "note": "A custom-built Buck 110 he designs with you. Print the design and put it under the tree."
+          }
         ]
       }
     ],
     "tips": [
-      { "heading": "Don't miss the shipping cutoffs", "text": "Small makers often stop guaranteeing Christmas delivery in mid-December, and popular items like the Analogue 3D and Montana Knife Company drops can sell out without warning. If you see something you love on this list, order it now and check the seller's holiday shipping page.\n\nRunning late? Memberships, made-to-order items and mailed experiences make great gifts even if they arrive after the 25th. Print the confirmation, put it in a card and let the surprise continue." }
+      {
+        "heading": "Don't miss the shipping cutoffs",
+        "text": "Small makers often stop guaranteeing Christmas delivery in mid-December, and popular items like the Analogue 3D and Montana Knife Company drops can sell out without warning. If you see something you love on this list, order it now and check the seller's holiday shipping page.\n\nRunning late? Memberships, made-to-order items and mailed experiences make great gifts even if they arrive after the 25th. Print the confirmation, put it in a card and let the surprise continue."
+      }
     ]
   },
   {
@@ -153,25 +304,91 @@
       {
         "heading": "Under $100",
         "picks": [
-          { "slug": "crkt-folding-knives", "note": "Designed with well-known custom knife makers, priced like a nice dinner out." },
-          { "slug": "aged-and-ore-neat-traveler", "note": "A tough travel glass for the guy who brings his own bourbon on the road." },
-          { "slug": "tactile-turn-bolt-action-pen", "note": "The pen that turns into a fidget toy. Machined in Texas." },
-          { "slug": "buck-110-custom", "note": "The classic Buck 110, built the way he'd spec it. Upgrades raise the price." },
-          { "slug": "meteorite-specimen", "note": "Small authenticated meteorite fragments start at very reasonable prices." }
+          {
+            "slug": "crkt-folding-knives",
+            "note": "Designed with well-known custom knife makers, priced like a nice dinner out."
+          },
+          {
+            "slug": "aged-and-ore-neat-traveler",
+            "note": "A tough travel glass for the guy who brings his own bourbon on the road."
+          },
+          {
+            "slug": "tactile-turn-bolt-action-pen",
+            "note": "The pen that turns into a fidget toy. Machined in Texas."
+          },
+          {
+            "slug": "buck-110-custom",
+            "note": "The classic Buck 110, built the way he'd spec it. Upgrades raise the price."
+          },
+          {
+            "slug": "meteorite-specimen",
+            "note": "Small authenticated meteorite fragments start at very reasonable prices."
+          },
+          {
+            "slug": "pizza-axe",
+            "note": "A battle-axe pizza cutter with a wall sheath."
+          },
+          {
+            "slug": "celestial-tide-dial",
+            "note": "A 1570 tide-dial replica, set by the moon."
+          },
+          {
+            "slug": "chili-pepper-mill",
+            "note": "Fresh-ground chili heat, right over the plate."
+          }
         ]
       },
       {
         "heading": "$100 to $200",
         "picks": [
-          { "slug": "flipper-zero", "note": "The most fun gadget you can buy for under $200, full stop." },
-          { "slug": "hak5-security-tools", "note": "Real pro gear for the guy in IT or cybersecurity. He'll know exactly what it is." },
-          { "slug": "benchmade-folder", "note": "A premium American-made pocketknife. Entry models sit right around this budget." },
-          { "slug": "mysterious-package-company", "note": "Many of their mailed story experiences start around $100." }
+          {
+            "slug": "flipper-zero",
+            "note": "The most fun gadget you can buy for under $200, full stop."
+          },
+          {
+            "slug": "hak5-security-tools",
+            "note": "Real pro gear for the guy in IT or cybersecurity. He'll know exactly what it is."
+          },
+          {
+            "slug": "benchmade-folder",
+            "note": "A premium American-made pocketknife. Entry models sit right around this budget."
+          },
+          {
+            "slug": "mysterious-package-company",
+            "note": "Many of their mailed story experiences start around $100."
+          },
+          {
+            "slug": "modretro-chromatic",
+            "note": "A modern Game Boy for his old cartridges."
+          },
+          {
+            "slug": "clockworkpi-uconsole",
+            "note": "A build-it-yourself Linux handheld, kits from about $129."
+          },
+          {
+            "slug": "purest-cup-pour-over",
+            "note": "A filter-free glass pour-over for the coffee snob."
+          },
+          {
+            "slug": "stone-drink-dispenser",
+            "note": "A granite whiskey dispenser cut by hand in Maine."
+          },
+          {
+            "slug": "industrial-drink-dispenser",
+            "note": "Copper and brass bar tap, handmade in England."
+          },
+          {
+            "slug": "pressice-ice-ball-press",
+            "note": "Perfect ice spheres from a heavy metal press, right around $200."
+          }
         ]
       }
     ],
     "tips": [
-      { "heading": "Make a smaller gift feel bigger", "text": "Personalize it. Engraving on a Buck or Benchmade knife turns a nice gift into an heirloom. Pair a meteorite or fossil with a small display case, or a travel glass with a bottle he hasn't tried." }
+      {
+        "heading": "Make a smaller gift feel bigger",
+        "text": "Personalize it. Engraving on a Buck or Benchmade knife turns a nice gift into an heirloom. Pair a meteorite or fossil with a small display case, or a travel glass with a bottle he hasn't tried."
+      }
     ]
   },
   {
@@ -187,28 +404,84 @@
       {
         "heading": "Machines that make things",
         "picks": [
-          { "slug": "makera-z1-desktop-cnc", "note": "The entry point to desktop CNC. For the guy who's always fixing, building or prototyping." },
-          { "slug": "makera-carvera-air", "note": "Automatic tool changes and probing in a compact machine. For the maker who wants fewer interruptions." },
-          { "slug": "makera-carvera", "note": "The enclosed flagship. For the guy who is serious about metal and wood parts at home." },
-          { "slug": "bambu-lab-h2d", "note": "A large-format, dual-material 3D printer with optional laser and cutting modules." },
-          { "slug": "xtool-f2-ultra", "note": "Fiber and diode lasers in one. Color-marks metal and engraves almost anything." }
+          {
+            "slug": "makera-z1-desktop-cnc",
+            "note": "The entry point to desktop CNC. For the guy who's always fixing, building or prototyping."
+          },
+          {
+            "slug": "makera-carvera-air",
+            "note": "Automatic tool changes and probing in a compact machine. For the maker who wants fewer interruptions."
+          },
+          {
+            "slug": "makera-carvera",
+            "note": "The enclosed flagship. For the guy who is serious about metal and wood parts at home."
+          },
+          {
+            "slug": "bambu-lab-h2d",
+            "note": "A large-format, dual-material 3D printer with optional laser and cutting modules."
+          },
+          {
+            "slug": "xtool-f2-ultra",
+            "note": "Fiber and diode lasers in one. Color-marks metal and engraves almost anything."
+          }
         ]
       },
       {
         "heading": "Rides and racing",
         "picks": [
-          { "slug": "onewheel-gt-s-series", "note": "The trail-ready, high-speed Onewheel. Addictive." },
-          { "slug": "super73-r-adventure", "note": "Vintage moto looks, e-bike convenience, built for longer rides." },
-          { "slug": "fanatec-sim-racing-wheel", "note": "Direct-drive force feedback for the guy who watches every F1 race." }
+          {
+            "slug": "onewheel-gt-s-series",
+            "note": "The trail-ready, high-speed Onewheel. Addictive."
+          },
+          {
+            "slug": "super73-r-adventure",
+            "note": "Vintage moto looks, e-bike convenience, built for longer rides."
+          },
+          {
+            "slug": "fanatec-sim-racing-wheel",
+            "note": "Direct-drive force feedback for the guy who watches every F1 race."
+          },
+          {
+            "slug": "stark-varg-ex",
+            "note": "An electric enduro with more power than most gas 450s."
+          }
         ]
       },
       {
         "heading": "Heirlooms and statement pieces",
         "picks": [
-          { "slug": "albion-the-dane-sword", "note": "A historically accurate Viking-age sword, made in the US to order. A true heirloom." },
-          { "slug": "teenage-engineering-op-1-field", "note": "Part synth, part sculpture. Beautiful on a desk even when it's not making music." },
-          { "slug": "ooni-karu-2-pro", "note": "The pizza oven that turns his backyard into the neighborhood's favorite restaurant." },
-          { "slug": "hinderer-xm-18", "note": "Just under $500 and often sold out. To a knife collector, it's pure luxury." }
+          {
+            "slug": "albion-the-dane-sword",
+            "note": "A historically accurate Viking-age sword, made in the US to order. A true heirloom."
+          },
+          {
+            "slug": "teenage-engineering-op-1-field",
+            "note": "Part synth, part sculpture. Beautiful on a desk even when it's not making music."
+          },
+          {
+            "slug": "ooni-karu-2-pro",
+            "note": "The pizza oven that turns his backyard into the neighborhood's favorite restaurant."
+          },
+          {
+            "slug": "hinderer-xm-18",
+            "note": "Just under $500 and often sold out. To a knife collector, it's pure luxury."
+          },
+          {
+            "slug": "norbauer-seneca",
+            "note": "Small-batch, machined and often called the world's most expensive keyboard."
+          },
+          {
+            "slug": "sisyphus-table",
+            "note": "Furniture that draws endless patterns in sand."
+          },
+          {
+            "slug": "curta-calculator",
+            "note": "A genuine 1950s Curta, the collector's mechanical calculator."
+          },
+          {
+            "slug": "st-dupont-ligne-2",
+            "note": "The Paris lighter with the signature ringing cling."
+          }
         ]
       }
     ]
@@ -226,25 +499,72 @@
       {
         "heading": "Cult gadgets",
         "picks": [
-          { "slug": "flipper-zero", "note": "The open-source multi-tool for hardware hacking. Huge community, endless new apps." },
-          { "slug": "busy-bar", "note": "A pixel status light and focus timer for his desk, from the Flipper team." },
-          { "slug": "hak5-security-tools", "note": "The gear real penetration testers use. Perfect for anyone in IT or security." }
+          {
+            "slug": "flipper-zero",
+            "note": "The open-source multi-tool for hardware hacking. Huge community, endless new apps."
+          },
+          {
+            "slug": "busy-bar",
+            "note": "A pixel status light and focus timer for his desk, from the Flipper team."
+          },
+          {
+            "slug": "hak5-security-tools",
+            "note": "The gear real penetration testers use. Perfect for anyone in IT or security."
+          },
+          {
+            "slug": "daylight-dc-1",
+            "note": "A paper-like tablet he can read in full sun, with no blue light at night."
+          },
+          {
+            "slug": "clockworkpi-uconsole",
+            "note": "A pocket Linux computer kit with a real keyboard. The cyberdeck he always wanted."
+          }
         ]
       },
       {
         "heading": "Games and retro",
         "picks": [
-          { "slug": "playdate", "note": "A tiny handheld with a crank controller and a catalog of weird, wonderful indie games." },
-          { "slug": "analogue-3d", "note": "Plays original N64 cartridges in 4K with no emulation. Retro gamer heaven." },
-          { "slug": "fanatec-sim-racing-wheel", "note": "Turns any racing game into a real driving workout." }
+          {
+            "slug": "playdate",
+            "note": "A tiny handheld with a crank controller and a catalog of weird, wonderful indie games."
+          },
+          {
+            "slug": "analogue-3d",
+            "note": "Plays original N64 cartridges in 4K with no emulation. Retro gamer heaven."
+          },
+          {
+            "slug": "fanatec-sim-racing-wheel",
+            "note": "Turns any racing game into a real driving workout."
+          },
+          {
+            "slug": "modretro-chromatic",
+            "note": "A modern, backlit Game Boy that plays his original cartridges."
+          }
         ]
       },
       {
         "heading": "Make and create",
         "picks": [
-          { "slug": "teenage-engineering-op-1-field", "note": "A synth, sampler and recorder in one gorgeous slab." },
-          { "slug": "bambu-lab-h2d", "note": "A 3D printer that just works, so he can print upgrades for all his other gadgets." },
-          { "slug": "handmade-nixie-tube-clock", "note": "Glowing vintage display tech. Every engineer's dream desk clock." }
+          {
+            "slug": "teenage-engineering-op-1-field",
+            "note": "A synth, sampler and recorder in one gorgeous slab."
+          },
+          {
+            "slug": "bambu-lab-h2d",
+            "note": "A 3D printer that just works, so he can print upgrades for all his other gadgets."
+          },
+          {
+            "slug": "handmade-nixie-tube-clock",
+            "note": "Glowing vintage display tech. Every engineer's dream desk clock."
+          },
+          {
+            "slug": "teenage-engineering-ep-133",
+            "note": "A calculator-sized sampler and drum machine from the OP-1 makers, at a fraction of the price."
+          },
+          {
+            "slug": "onetesla-ts",
+            "note": "A Tesla coil kit that plays music through real sparks."
+          }
         ]
       }
     ]
@@ -262,28 +582,53 @@
       {
         "heading": "Hard to get, easy to love",
         "picks": [
-          { "slug": "montana-knife-co-speedgoat-2", "note": "MKC knives sell out in minutes. Landing one is a flex." },
-          { "slug": "hinderer-xm-18", "note": "The collector's folder. Tough as nails and beautifully finished." }
+          {
+            "slug": "montana-knife-co-speedgoat-2",
+            "note": "MKC knives sell out in minutes. Landing one is a flex."
+          },
+          {
+            "slug": "hinderer-xm-18",
+            "note": "The collector's folder. Tough as nails and beautifully finished."
+          },
+          {
+            "slug": "chris-reeve-sebenza-31",
+            "note": "The titanium folder every other pocketknife gets measured against."
+          }
         ]
       },
       {
         "heading": "Make it his",
         "picks": [
-          { "slug": "buck-110-custom", "note": "Pick the steel, handle and bolsters and add an engraving. A one-of-one classic." },
-          { "slug": "benchmade-folder", "note": "Benchmade's customizer lets you choose colors and engraving on favorites like the Bugout." }
+          {
+            "slug": "buck-110-custom",
+            "note": "Pick the steel, handle and bolsters and add an engraving. A one-of-one classic."
+          },
+          {
+            "slug": "benchmade-folder",
+            "note": "Benchmade's customizer lets you choose colors and engraving on favorites like the Bugout."
+          }
         ]
       },
       {
         "heading": "Great value",
         "picks": [
-          { "slug": "crkt-folding-knives", "note": "Designs from well-known custom makers at everyday prices. Great for adding to a collection." }
+          {
+            "slug": "crkt-folding-knives",
+            "note": "Designs from well-known custom makers at everyday prices. Great for adding to a collection."
+          }
         ]
       },
       {
         "heading": "Beyond the pocketknife",
         "picks": [
-          { "slug": "new-west-knifeworks-g-fusion-chef", "note": "A handmade chef's knife for the guy who's as serious in the kitchen as he is on the trail." },
-          { "slug": "albion-the-dane-sword", "note": "A museum-grade Viking sword, made to order. The final boss of blade gifts." }
+          {
+            "slug": "new-west-knifeworks-g-fusion-chef",
+            "note": "A handmade chef's knife for the guy who's as serious in the kitchen as he is on the trail."
+          },
+          {
+            "slug": "albion-the-dane-sword",
+            "note": "A museum-grade Viking sword, made to order. The final boss of blade gifts."
+          }
         ]
       }
     ]
@@ -291,7 +636,7 @@
   {
     "slug": "gifts-for-men-who-like-to-make-things",
     "title": "Gifts for men who like to make things",
-    "seoTitle": "Gifts for Makers & Woodworkers: Desktop CNC, Lasers, 3D Printers",
+    "seoTitle": "Gifts for Makers: Desktop CNC, Laser Engravers & 3D Printers",
     "description": "Gift ideas for makers, woodworkers and DIY guys who already own every hand tool: desktop CNC mills, laser engravers and 3D printers that turn ideas into real parts.",
     "kicker": "Workshop",
     "published": "2026-12-08",
@@ -302,28 +647,64 @@
         "heading": "Desktop CNC mills",
         "text": "A CNC mill carves parts out of a solid block of wood, plastic or soft metal. Great for signs, inlays, custom parts and prototypes.",
         "picks": [
-          { "slug": "makera-z1-desktop-cnc", "note": "The friendliest way into CNC, small enough for a desk." },
-          { "slug": "makera-carvera-air", "note": "A step up with automatic tool changes and probing." },
-          { "slug": "makera-carvera", "note": "Fully enclosed with an automatic tool changer, for serious work." }
+          {
+            "slug": "makera-z1-desktop-cnc",
+            "note": "The friendliest way into CNC, small enough for a desk."
+          },
+          {
+            "slug": "makera-carvera-air",
+            "note": "A step up with automatic tool changes and probing."
+          },
+          {
+            "slug": "makera-carvera",
+            "note": "Fully enclosed with an automatic tool changer, for serious work."
+          },
+          {
+            "slug": "shaper-origin",
+            "note": "A handheld CNC router: he guides it, it corrects his hand. Works on any size workpiece."
+          }
         ]
       },
       {
         "heading": "3D printers and lasers",
         "picks": [
-          { "slug": "bambu-lab-h2d", "note": "Prints in two materials at once and can add laser and cutting modules." },
-          { "slug": "xtool-f2-ultra", "note": "Engraves wood and leather and color-marks metal. Personalized gifts for everyone, forever." }
+          {
+            "slug": "bambu-lab-h2d",
+            "note": "Prints in two materials at once and can add laser and cutting modules."
+          },
+          {
+            "slug": "xtool-f2-ultra",
+            "note": "Engraves wood and leather and color-marks metal. Personalized gifts for everyone, forever."
+          },
+          {
+            "slug": "prusa-core-one",
+            "note": "The open-source enthusiast printer, as a kit or assembled."
+          }
         ]
       },
       {
         "heading": "For the finished workshop",
         "picks": [
-          { "slug": "grovemade-desk-shelf", "note": "A beautifully made wooden shelf. Inspiration for what he'll build next." },
-          { "slug": "tactile-turn-bolt-action-pen", "note": "Precision machining he can carry every day. Makers appreciate makers." }
+          {
+            "slug": "grovemade-desk-shelf",
+            "note": "A beautifully made wooden shelf. Inspiration for what he'll build next."
+          },
+          {
+            "slug": "tactile-turn-bolt-action-pen",
+            "note": "Precision machining he can carry every day. Makers appreciate makers."
+          },
+          {
+            "slug": "lie-nielsen-no-4",
+            "note": "An heirloom hand plane made in Maine. Makers love a beautiful hand tool."
+          }
         ]
       }
     ],
     "tips": [
-      { "heading": "CNC, laser or 3D printer?", "text": "A 3D printer adds material layer by layer, which is great for plastic parts, prototypes and gadgets. A CNC mill removes material, so it makes stronger parts from real wood and metal. A laser engraver marks and cuts surfaces, which is perfect for personalization and signs.\n\nIf he mostly works in wood, start with a CNC. If he loves gadgets and fixing things, a 3D printer. If he loves making gifts for other people, a laser." }
+      {
+        "heading": "CNC, laser or 3D printer?",
+        "text": "A 3D printer adds material layer by layer, which is great for plastic parts, prototypes and gadgets. A CNC mill removes material, so it makes stronger parts from real wood and metal. A laser engraver marks and cuts surfaces, which is perfect for personalization and signs.\n\nIf he mostly works in wood, start with a CNC. If he loves gadgets and fixing things, a 3D printer. If he loves making gifts for other people, a laser."
+      }
     ]
   },
   {
@@ -339,23 +720,594 @@
       {
         "heading": "Fire pits",
         "picks": [
-          { "slug": "solo-stove-bonfire", "note": "The low-smoke fire pit that started the trend. Portable enough for camping." },
-          { "slug": "biolite-firepit-plus", "note": "Fans feed the flames for less smoke, and it doubles as a grill." },
-          { "slug": "snow-peak-takibi-fire-grill", "note": "A Japanese-designed fire stand that folds flat and keeps the fire off the ground." }
+          {
+            "slug": "solo-stove-bonfire",
+            "note": "The low-smoke fire pit that started the trend. Portable enough for camping."
+          },
+          {
+            "slug": "biolite-firepit-plus",
+            "note": "Fans feed the flames for less smoke, and it doubles as a grill."
+          },
+          {
+            "slug": "snow-peak-takibi-fire-grill",
+            "note": "A Japanese-designed fire stand that folds flat and keeps the fire off the ground."
+          }
         ]
       },
       {
         "heading": "Cook outside",
         "picks": [
-          { "slug": "ooni-karu-2-pro", "note": "Wood, charcoal or gas. Pizza in about a minute." }
+          {
+            "slug": "ooni-karu-2-pro",
+            "note": "Wood, charcoal or gas. Pizza in about a minute."
+          },
+          {
+            "slug": "campfire-beer-caramelizer",
+            "note": "A steel rod he heats in the fire and plunges into a cold beer. Smoky, sweet and a great campfire trick."
+          },
+          {
+            "slug": "pizza-axe",
+            "note": "The only acceptable way to cut pizza from the backyard oven."
+          }
         ]
       },
       {
         "heading": "Get out there",
         "picks": [
-          { "slug": "onewheel-gt-s-series", "note": "Trails, pavement and grass. The most fun he'll have on one wheel." },
-          { "slug": "montana-knife-co-speedgoat-2", "note": "An ultralight fixed blade for hunting and backpacking trips." },
-          { "slug": "super73-r-adventure", "note": "A moto-style e-bike set up for longer rides and rougher roads." }
+          {
+            "slug": "onewheel-gt-s-series",
+            "note": "Trails, pavement and grass. The most fun he'll have on one wheel."
+          },
+          {
+            "slug": "montana-knife-co-speedgoat-2",
+            "note": "An ultralight fixed blade for hunting and backpacking trips."
+          },
+          {
+            "slug": "super73-r-adventure",
+            "note": "A moto-style e-bike set up for longer rides and rougher roads."
+          },
+          {
+            "slug": "oru-bay-st",
+            "note": "A 12-foot kayak that folds into a box for the trunk."
+          },
+          {
+            "slug": "gransfors-small-forest-axe",
+            "note": "A hand-forged Swedish axe for kindling and camp chores."
+          },
+          {
+            "slug": "wooden-lawn-bowling-set",
+            "note": "Backyard bowling in a carry case, for the beach, the lawn or the tailgate."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "home-bar-gifts-for-men",
+    "title": "Home bar and whiskey gifts for men",
+    "seoTitle": "Home Bar & Whiskey Gifts for Men Who Have Everything",
+    "description": "Home bar gifts for the man who has everything: a granite whiskey dispenser, an ice ball press, a copper bar tap, rare-spirits membership, a Paris lighter and more.",
+    "kicker": "Bar & Smoke",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "The guy with a well-stocked bar already owns the decanter, the rocks glasses and the whiskey stones. What he doesn't have is the stuff that turns his bar into a conversation: a bottle that pours from a block of granite, an ice ball that forms in front of your eyes, a spirit he's never heard of.\n\nThese are our favorite bar and drinks gifts for men who have everything. Spirits and smoking gifts are for adults 21 and over.",
+    "sections": [
+      {
+        "heading": "Bar centerpieces",
+        "text": "The pieces guests ask about the second they walk in.",
+        "picks": [
+          {
+            "slug": "stone-drink-dispenser",
+            "note": "A bottle set upside down into a hand-cut block of New England granite, poured through a steel tap. It weighs about 13 pounds and no two are alike."
+          },
+          {
+            "slug": "industrial-drink-dispenser",
+            "note": "Copper pipe, a brass tap and reclaimed wood, handmade in England. His favorite bottle, on draft."
+          },
+          {
+            "slug": "pressice-ice-ball-press",
+            "note": "Drop in a block of ice and watch the heavy metal press melt it into a perfect clear sphere. Pure bar theater."
+          }
+        ]
+      },
+      {
+        "heading": "Something new to pour",
+        "picks": [
+          {
+            "slug": "flaviar-membership",
+            "note": "Rare and small-batch spirits he's never tried, delivered through the year."
+          },
+          {
+            "slug": "nitro-cold-brew-machine",
+            "note": "Coffee-shop nitro cold brew at home, with nitrogen pulled from the air. Great for espresso martinis, too."
+          },
+          {
+            "slug": "artisan-root-beer-kit",
+            "note": "He brews real root beer from sarsaparilla, birch bark and ginger. A fun project and a great mixer."
+          },
+          {
+            "slug": "purest-cup-pour-over",
+            "note": "A filter-free glass pour-over for the guy who takes his morning coffee as seriously as his evening pour."
+          }
+        ]
+      },
+      {
+        "heading": "For the smoke and the stories",
+        "picks": [
+          {
+            "slug": "st-dupont-ligne-2",
+            "note": "The Paris lighter famous for its ringing 'cling'. The finishing touch for a cigar night."
+          },
+          {
+            "slug": "stundenglass-gravity-infuser",
+            "note": "A glass gravity hookah that flips like an hourglass. A patio centerpiece. For adults 21+."
+          }
+        ]
+      },
+      {
+        "heading": "Hosting and games",
+        "picks": [
+          {
+            "slug": "portable-social-pong",
+            "note": "Mahogany cup pong towers that make the game feel a lot more grown up."
+          },
+          {
+            "slug": "campfire-beer-caramelizer",
+            "note": "The old tavern hot-poker trick: a red-hot rod that caramelizes a cold beer into something smoky and sweet."
+          },
+          {
+            "slug": "aged-and-ore-neat-traveler",
+            "note": "A tough tasting glass so his good whiskey travels with him."
+          },
+          {
+            "slug": "new-west-knifeworks-g-fusion-chef",
+            "note": "For the host who also runs the kitchen. Handmade in America, with a handle that looks like art."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "heading": "How to pick a bar gift he'll actually use",
+        "text": "Look at what's on his bar now. If it's mostly whiskey, a dispenser or ice press gets used every night. If he loves to host, go for games and centerpieces. If he's always chasing the next bottle, a spirits membership keeps surprising him all year."
+      }
+    ]
+  },
+  {
+    "slug": "unique-gifts-for-men-under-50",
+    "title": "Unique gifts for men under $50",
+    "seoTitle": "Unique Gifts for Men Under $50 (That Aren't Boring)",
+    "description": "Cheap but genuinely cool gifts for men under $50: a beer caramelizer, a 1570 tide dial replica, a chili mill, a root beer kit, a real meteorite and more.",
+    "kicker": "Budget guide",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "Small budget, hard-to-shop-for guy. It's the trickiest combination there is, and it's how you end up buying socks.\n\nIt doesn't have to be that way. Every pick below costs around $50 or less and is something he almost certainly doesn't own. Great for stocking stuffers, Secret Santa, white elephant or just because. Prices change, so check the seller for today's price.",
+    "sections": [
+      {
+        "heading": "For the guy who likes to tinker in the kitchen",
+        "picks": [
+          {
+            "slug": "artisan-root-beer-kit",
+            "note": "Real root beer from roots and bark. A fun weekend project that ends with a drink."
+          },
+          {
+            "slug": "chili-pepper-mill",
+            "note": "A mill built for whole dried chilies, so he can grind fresh heat over everything."
+          },
+          {
+            "slug": "campfire-beer-caramelizer",
+            "note": "A steel rod he heats in the fire and plunges into a beer. Strange, smoky and delicious."
+          }
+        ]
+      },
+      {
+        "heading": "For his desk and shelf",
+        "picks": [
+          {
+            "slug": "celestial-tide-dial",
+            "note": "A replica of a 16th-century navigator's tide dial. The small version starts under $50."
+          },
+          {
+            "slug": "meteorite-specimen",
+            "note": "An authenticated piece of a meteorite. Small fragments are surprisingly affordable."
+          },
+          {
+            "slug": "fossil-specimen",
+            "note": "A real shark tooth, trilobite or ammonite. Small pieces fit this budget."
+          }
+        ]
+      },
+      {
+        "heading": "For his pocket and his travels",
+        "picks": [
+          {
+            "slug": "crkt-folding-knives",
+            "note": "Clever designs from well-known knife makers, many under $50."
+          },
+          {
+            "slug": "aged-and-ore-neat-traveler",
+            "note": "A travel whiskey glass for the guy who's always on the road."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "heading": "Make a $50 gift feel bigger",
+        "text": "Pair it. A beer caramelizer with a six-pack of dark beer, a chili mill with a bag of good dried chilies, a meteorite with a small display stand. The pairing shows you thought about it, and that's what he'll remember."
+      }
+    ]
+  },
+  {
+    "slug": "gifts-for-woodworkers",
+    "title": "Gifts for woodworkers who have everything",
+    "seoTitle": "Gifts for Woodworkers Who Have Everything (2026)",
+    "description": "The best gifts for woodworkers who already own the tools: Shaper Origin, a Lie-Nielsen hand plane, desktop CNC mills, a hand-forged Gränsfors axe and a laser engraver.",
+    "kicker": "Workshop",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "Woodworkers are particular. He has the table saw, the clamps and a strong opinion about every brand of chisel. A random tool from the hardware store isn't going to impress him.\n\nThe best woodworking gifts fall into two camps: heirloom hand tools that are a joy to use, and new technology that lets him do things his current shop can't. We've picked the best of both.",
+    "sections": [
+      {
+        "heading": "Heirloom hand tools",
+        "picks": [
+          {
+            "slug": "lie-nielsen-no-4",
+            "note": "Made in Maine and ready to take glass-smooth shavings out of the box. The plane he'll leave to his kids."
+          },
+          {
+            "slug": "gransfors-small-forest-axe",
+            "note": "Hand-forged in Sweden and stamped with the smith's initials. For splitting kindling and admiring on the wall."
+          }
+        ]
+      },
+      {
+        "heading": "Precision, powered",
+        "picks": [
+          {
+            "slug": "shaper-origin",
+            "note": "A handheld CNC router that corrects his hand as he cuts. Perfect joinery and inlays on any size workpiece."
+          },
+          {
+            "slug": "makera-z1-desktop-cnc",
+            "note": "A desktop CNC for signs, inlays and small parts, without giving up half the shop."
+          },
+          {
+            "slug": "makera-carvera-air",
+            "note": "A step up, with automatic tool changes for multi-step carves."
+          },
+          {
+            "slug": "xtool-f2-ultra",
+            "note": "Engrave his maker's mark on everything he builds, from cutting boards to leather tags."
+          }
+        ]
+      },
+      {
+        "heading": "Inspiration for the house",
+        "picks": [
+          {
+            "slug": "grovemade-desk-shelf",
+            "note": "Beautifully made walnut or maple. The kind of piece he'll study and then try to build himself."
+          },
+          {
+            "slug": "sisyphus-table",
+            "note": "Kinetic sand-art furniture. Part table, part sculpture, all conversation piece."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "heading": "Hand tools or tech?",
+        "text": "If he talks about grain, sharpening and quiet Saturday mornings, go hand tools. If he's always sketching projects on his phone or complaining about how long joinery takes, go tech: a Shaper Origin or desktop CNC opens up work his saw and router can't do."
+      }
+    ]
+  },
+  {
+    "slug": "gifts-for-gamers",
+    "title": "Gifts for gamers who have everything",
+    "seoTitle": "Gifts for Gamers Who Have Everything: Retro & Cult Picks",
+    "description": "Gift ideas for gamers who already own every console: a modern Game Boy, an N64 that plays in 4K, Playdate, a build-it-yourself Linux handheld and a direct-drive racing wheel.",
+    "kicker": "Nerd gifts",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "He owns every current console and his game library is bigger than his attention span. So skip the gift cards and new releases.\n\nThe gaming gifts that land are the ones with nostalgia or novelty: hardware that plays his childhood cartridges better than the originals, weird little indie handhelds, and gear that makes his favorite games feel real.",
+    "sections": [
+      {
+        "heading": "Retro, done right",
+        "text": "These don't emulate the old consoles. They recreate the original hardware, so his old cartridges play exactly the way he remembers, on better screens.",
+        "picks": [
+          {
+            "slug": "analogue-3d",
+            "note": "His original N64 cartridges in 4K on the big TV. It sells out often, so check stock."
+          },
+          {
+            "slug": "modretro-chromatic",
+            "note": "A modern, backlit Game Boy that plays original Game Boy and Game Boy Color cartridges."
+          }
+        ]
+      },
+      {
+        "heading": "Handhelds he's never seen",
+        "picks": [
+          {
+            "slug": "playdate",
+            "note": "The yellow handheld with a crank, and a catalog of weird and wonderful indie games."
+          },
+          {
+            "slug": "clockworkpi-uconsole",
+            "note": "A pocket Linux computer he builds himself. Emulators, terminals and tinkering on the go."
+          },
+          {
+            "slug": "flipper-zero",
+            "note": "Not a game console, but its pixel dolphin pet turns hacking the world around him into a game."
+          }
+        ]
+      },
+      {
+        "heading": "Level up the setup",
+        "picks": [
+          {
+            "slug": "fanatec-sim-racing-wheel",
+            "note": "Direct-drive force feedback that makes racing games feel real."
+          },
+          {
+            "slug": "norbauer-seneca",
+            "note": "A small-batch machined keyboard for the guy who's tuned everything else in his setup."
+          },
+          {
+            "slug": "teenage-engineering-ep-133",
+            "note": "For the gamer who also makes music: a pocket sampler and drum machine."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gifts-for-motorcycle-riders",
+    "title": "Gifts for motorcycle and e-ride guys",
+    "seoTitle": "Gifts for Motorcycle Riders & Dirt Bike Guys Who Have It All",
+    "description": "Gifts for motorcycle riders and dirt bike guys: a Sur-Ron, the Stark Varg electric enduro, a movie-prop Ruroc helmet, a SUPER73 e-bike and a Onewheel.",
+    "kicker": "Garage & Ride",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "If he rides, he already has the jacket, the gloves and a garage full of parts. The gifts that get him excited are the next ride, or gear that makes him look like he stepped out of a movie.\n\nElectric is where the fun is right now. Light e-dirt bikes and electric enduros are quiet enough to ride trails without bothering anyone, and fast enough to make him grin. Check local rules for where each one can be ridden.",
+    "sections": [
+      {
+        "heading": "Ride gear",
+        "picks": [
+          {
+            "slug": "ruroc-atlas-4",
+            "note": "A full-face road helmet with styling that looks like it came off a film set. Safety-rated for the road."
+          }
+        ]
+      },
+      {
+        "heading": "Electric dirt and enduro",
+        "picks": [
+          {
+            "slug": "sur-ron-light-bee-x",
+            "note": "About 110 pounds, almost silent, instant torque. The bike that started the light e-dirt bike craze."
+          },
+          {
+            "slug": "stark-varg-ex",
+            "note": "An electric enduro with more power than most gas 450s, tuned from his phone. The ultimate garage flex."
+          }
+        ]
+      },
+      {
+        "heading": "Fun on the streets and trails",
+        "picks": [
+          {
+            "slug": "super73-r-adventure",
+            "note": "Vintage motorcycle looks, e-bike convenience."
+          },
+          {
+            "slug": "onewheel-gt-s-series",
+            "note": "One wheel, lean to steer. It feels like snowboarding on pavement and dirt."
+          },
+          {
+            "slug": "fanatec-sim-racing-wheel",
+            "note": "For the off-season: a direct-drive racing wheel for his sim setup."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "weird-gifts-for-men",
+    "title": "Weird and wonderful gifts for men",
+    "seoTitle": "Weird Gifts for Men Who Have Everything (In a Good Way)",
+    "description": "Weird, funny and wonderful gifts for the man who has everything: a singing Tesla coil, a battle-axe pizza cutter, a sand-drawing table, a mechanical calculator and mystery mail.",
+    "kicker": "Oddities",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "Sometimes the best gift for the guy who has everything is the one that makes him say \"what is that?\" These are the strange, clever and delightfully odd finds that become the story he tells at every party.\n\nNone of them are gag gifts that end up in a drawer. Every one is well made and actually gets used, or at least admired.",
+    "sections": [
+      {
+        "heading": "Mad scientist",
+        "picks": [
+          {
+            "slug": "onetesla-ts",
+            "note": "He builds a Tesla coil that plays music through foot-long sparks. Read the safety guide first."
+          },
+          {
+            "slug": "curta-calculator",
+            "note": "The 1950s hand-cranked 'math grenade' with an incredible backstory. A real collector's piece."
+          },
+          {
+            "slug": "handmade-nixie-tube-clock",
+            "note": "Glowing vintage display tubes, handmade into a desk clock."
+          }
+        ]
+      },
+      {
+        "heading": "Hypnotic home decor",
+        "picks": [
+          {
+            "slug": "sisyphus-table",
+            "note": "A steel ball silently draws endless patterns in sand. Guests will stare at it for an hour."
+          },
+          {
+            "slug": "celestial-tide-dial",
+            "note": "A working replica of a 1570 tide instrument, set by the moon."
+          },
+          {
+            "slug": "meteorite-specimen",
+            "note": "An authenticated piece of space rock for his shelf."
+          }
+        ]
+      },
+      {
+        "heading": "Funny, but useful",
+        "picks": [
+          {
+            "slug": "pizza-axe",
+            "note": "A pizza cutter shaped like a battle axe, with a sheath for the wall."
+          },
+          {
+            "slug": "campfire-beer-caramelizer",
+            "note": "A red-hot rod he plunges into his beer. Yes, really. It's delicious."
+          },
+          {
+            "slug": "stundenglass-gravity-infuser",
+            "note": "A gravity hookah that flips like an hourglass. Mesmerizing. For adults 21+."
+          }
+        ]
+      },
+      {
+        "heading": "The ultimate surprise",
+        "picks": [
+          {
+            "slug": "mysterious-package-company",
+            "note": "A mystery that arrives in his mailbox as letters and strange artifacts. He won't know it's a gift at first."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gifts-for-engineers",
+    "title": "Gifts for engineers who have everything",
+    "seoTitle": "Gifts for Engineers Who Have Everything: Clever & Rare",
+    "description": "Gift ideas for engineers who already own every gadget: a Curta mechanical calculator, a musical Tesla coil kit, a Linux handheld, an open-source 3D printer and a Nixie clock.",
+    "kicker": "Nerd gifts",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "Engineers love knowing how things work. The best gifts for them are either beautifully engineered objects they can admire, or kits and tools that let them build, hack and tinker.\n\nEvery pick below is something an engineer will appreciate on a technical level, and most are things he's read about but never bought for himself.",
+    "sections": [
+      {
+        "heading": "Engineering you can hold",
+        "picks": [
+          {
+            "slug": "curta-calculator",
+            "note": "The most famous mechanical calculator ever made. A masterpiece of tiny gears."
+          },
+          {
+            "slug": "norbauer-seneca",
+            "note": "A keyboard machined and tuned like a precision instrument."
+          },
+          {
+            "slug": "chris-reeve-sebenza-31",
+            "note": "A titanium folder with tolerances collectors rave about."
+          }
+        ]
+      },
+      {
+        "heading": "Build it, hack it",
+        "picks": [
+          {
+            "slug": "onetesla-ts",
+            "note": "A solder-it-yourself Tesla coil that plays MIDI through lightning."
+          },
+          {
+            "slug": "clockworkpi-uconsole",
+            "note": "A Raspberry Pi-powered handheld computer kit with a real keyboard."
+          },
+          {
+            "slug": "flipper-zero",
+            "note": "The open-source multi-tool for radio, NFC and infrared tinkering."
+          },
+          {
+            "slug": "prusa-core-one",
+            "note": "An open-source 3D printer he can build from a kit and fully understand."
+          }
+        ]
+      },
+      {
+        "heading": "For the desk",
+        "picks": [
+          {
+            "slug": "handmade-nixie-tube-clock",
+            "note": "Vintage Nixie tubes glowing on his desk."
+          },
+          {
+            "slug": "daylight-dc-1",
+            "note": "A paper-like tablet for reading datasheets in full sun, with no blue light."
+          },
+          {
+            "slug": "busy-bar",
+            "note": "A pixel status sign that tells everyone he's deep in a problem."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gifts-for-hunters-and-archers",
+    "title": "Gifts for hunters and archers",
+    "seoTitle": "Gifts for Hunters & Archers Who Have Everything",
+    "description": "Gifts for hunters and archery guys: a Bear Super Kodiak recurve, a big-bore air rifle, a Montana Knife Co. blade, a hand-forged Gränsfors axe and more.",
+    "kicker": "Weapons & Outdoor",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "Hunters and archers know their gear, and they're loyal to the brands they trust. The safest bet is a classic with a reputation: a traditional bow, a hand-forged axe or a knife from a maker hunters respect.\n\nEverything here is legal to buy and own in most US states, but rules for archery equipment, air guns and blades vary. Check your state and local laws, and note that some sellers won't ship every item to every state.",
+    "sections": [
+      {
+        "heading": "Archery",
+        "picks": [
+          {
+            "slug": "bear-super-kodiak",
+            "note": "Fred Bear's classic wood-laminate hunting recurve. Beautiful on the wall and smooth in the field."
+          },
+          {
+            "slug": "centerpoint-crossbow",
+            "note": "Crossbows for target practice and hunting season, at a range of prices."
+          }
+        ]
+      },
+      {
+        "heading": "Air guns",
+        "picks": [
+          {
+            "slug": "umarex-hammer",
+            "note": "A .50-caliber big-bore air rifle. Some areas regulate big-bore air guns, so check first."
+          },
+          {
+            "slug": "pcp-air-rifle",
+            "note": "Quiet, accurate precharged air rifles for target shooting and pest control."
+          }
+        ]
+      },
+      {
+        "heading": "Blades and camp",
+        "picks": [
+          {
+            "slug": "montana-knife-co-speedgoat-2",
+            "note": "An ultralight hunting knife from the maker whose drops sell out in minutes."
+          },
+          {
+            "slug": "gransfors-small-forest-axe",
+            "note": "Hand-forged in Sweden, light enough for the pack."
+          },
+          {
+            "slug": "buck-110-custom",
+            "note": "The classic Buck 110 Folding Hunter, customized and engraved for him."
+          },
+          {
+            "slug": "snow-peak-takibi-fire-grill",
+            "note": "A fold-flat fire grill for cooking what he brings home."
+          }
         ]
       }
     ]
