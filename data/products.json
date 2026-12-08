@@ -1045,5 +1045,27 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "slug": "portable-social-pong",
+    "name": "Portable Social Pong",
+    "brand": "Elakai Outdoor",
+    "category": "bar-and-smoke",
+    "price": 229.99,
+    "why": "Cup pong goes upscale: two mahogany towers that set up anywhere and pack into a backpack.",
+    "description": "Instead of a sticky folding table, Social Pong uses two solid mahogany targets on adjustable-height stands, so he can play standing or sitting at a party, tailgate or wedding. Each target has a base that holds the out-of-play cups.\n\nThe hardware is weather-resistant, and everything packs into a padded travel backpack.",
+    "specs": [
+      "Two solid mahogany adjustable-height targets",
+      "Weather-resistant hardware",
+      "Padded travel backpack included"
+    ],
+    "links": [
+      {
+        "retailer": "Brookstone",
+        "url": "https://www.brookstone.com/products/portable-social-pong",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
