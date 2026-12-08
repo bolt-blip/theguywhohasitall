@@ -691,5 +691,393 @@
     ],
     "added": "2026-12-07",
     "restricted": true
+  },
+  {
+    "slug": "modretro-chromatic",
+    "name": "ModRetro Chromatic",
+    "brand": "ModRetro",
+    "category": "nerd",
+    "price": 149.99,
+    "priceLabel": "$150–$200",
+    "why": "A modern Game Boy built on FPGA hardware, so his old cartridges play like the day he bought them.",
+    "description": "The Chromatic is a handheld that runs original Game Boy and Game Boy Color cartridges on FPGA hardware, which recreates the original chips instead of emulating them. It has a sharp backlit screen, a magnesium-alloy shell on most models and a rechargeable battery.\n\nIt ships with Tetris, and ModRetro still releases new cartridge games for it.",
+    "links": [
+      {
+        "retailer": "ModRetro",
+        "url": "https://modretro.com/collections/chromatics",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "teenage-engineering-ep-133",
+    "name": "Teenage Engineering EP-133 K.O. II",
+    "brand": "Teenage Engineering",
+    "category": "nerd",
+    "price": 299,
+    "why": "A calculator-sized sampler and drum machine that turns any sound into a beat.",
+    "description": "The K.O. II is a sampler, sequencer and composer from the Swedish design studio behind the OP-1. He can sample from its built-in mic or a cable, chop the sounds onto its 12 pads and build full tracks without a computer.\n\nIt runs on AAA batteries and has a built-in speaker, so it goes anywhere.",
+    "links": [
+      {
+        "retailer": "Teenage Engineering",
+        "url": "https://teenage.engineering/products/ep-133",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "daylight-dc-1",
+    "name": "Daylight DC-1",
+    "brand": "Daylight Computer",
+    "category": "nerd",
+    "price": 729,
+    "why": "A tablet with a paper-like screen he can read in full sun, with no glare and no blue light.",
+    "description": "The DC-1 uses a \"Live Paper\" display that refreshes fast enough for video and scrolling but looks like paper and reads perfectly in direct sunlight. A warm amber backlight replaces the blue glow of a normal tablet.\n\nIt runs Android apps and comes with a stylus for notes and sketches. It often sells out, so check stock.",
+    "links": [
+      {
+        "retailer": "Daylight",
+        "url": "https://buy.daylightcomputer.com/products/daylight-tablet",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "clockworkpi-uconsole",
+    "name": "ClockworkPi uConsole",
+    "brand": "ClockworkPi",
+    "category": "nerd",
+    "price": 129,
+    "priceLabel": "From $129 (kit)",
+    "why": "A pocket Linux computer he builds himself, with a real keyboard: the cyberdeck he always wanted.",
+    "description": "The uConsole is a kit for a handheld computer with a 5-inch screen, a full QWERTY keyboard and a trackball. He snaps it together, adds a Raspberry Pi compute module and runs full Linux on it.\n\nIt has room for a 4G modem and other add-ons, which makes it a favorite with tinkerers and radio hobbyists.",
+    "links": [
+      {
+        "retailer": "ClockworkPi",
+        "url": "https://www.clockworkpi.com/product-page/uconsole-kit-rpi-cm4-lite",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "chris-reeve-sebenza-31",
+    "name": "Chris Reeve Small Sebenza 31",
+    "brand": "Chris Reeve Knives",
+    "category": "weapons",
+    "price": 425,
+    "restricted": true,
+    "why": "The titanium folding knife every other pocket knife gets measured against.",
+    "description": "The Sebenza is made in Boise, Idaho, from solid titanium with a hand-fitted lock and a premium steel blade. Its tolerances are famous among collectors: the action is smooth, and the knife lasts decades.\n\nThe 31 is the latest version of a design first made in 1987.",
+    "links": [
+      {
+        "retailer": "Blade HQ",
+        "url": "https://www.bladehq.com/item--Chris-Reeve-Small-Sebenza-31--145990",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "bear-super-kodiak",
+    "name": "Fred Bear Super Kodiak recurve",
+    "brand": "Bear Archery",
+    "category": "weapons",
+    "price": 649.99,
+    "restricted": true,
+    "why": "A wood-and-fiberglass recurve made since 1959: traditional archery at its most beautiful.",
+    "description": "The Super Kodiak is Fred Bear's classic hunting recurve, made in hardwood laminates with a 64-inch length. It shoots smooth and quiet, and it looks just as good on the wall.\n\nIt comes in several draw weights and in right- and left-handed versions.",
+    "links": [
+      {
+        "retailer": "Bear Archery",
+        "url": "https://www.beararchery.com/products/bear-archery-64-super-kodiak-recurve-bow",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "umarex-hammer",
+    "name": "Umarex Hammer .50 air rifle",
+    "brand": "Umarex",
+    "category": "weapons",
+    "price": 999.99,
+    "restricted": true,
+    "why": "One of the most powerful air rifles ever sold, firing a half-inch slug on compressed air.",
+    "description": "The Hammer is a .50-caliber big-bore PCP air rifle that fills from a scuba tank or hand pump and puts out over 700 foot-pounds of energy. It's a serious hunting tool and a lot of fun at the range.\n\nSome cities and states regulate big-bore air guns, so check local laws before buying.",
+    "links": [
+      {
+        "retailer": "Pyramyd AIR",
+        "url": "https://www.pyramydair.com/product/umarex-hammer-50-pcp-air-rifle?m=4336",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "shaper-origin",
+    "name": "Shaper Origin",
+    "brand": "Shaper Tools",
+    "category": "workshop",
+    "price": 2899,
+    "why": "A handheld CNC router that sees the wood and corrects his hand as he cuts.",
+    "description": "Origin is a router he holds and guides by hand while a camera tracks its position and the machine makes tiny corrections to stay on the line. It cuts precise joinery, inlays and signs on workpieces of any size.\n\nHe can design on the tool itself or import a file.",
+    "links": [
+      {
+        "retailer": "Shaper",
+        "url": "https://www.shapertools.com/en-us/store/product/bundle-origin-plus-benchpilot-plus-workstation",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "lie-nielsen-no-4",
+    "name": "Lie-Nielsen No. 4 smoothing plane",
+    "brand": "Lie-Nielsen Toolworks",
+    "category": "workshop",
+    "price": 390,
+    "why": "An heirloom hand plane made in Maine that will outlive both of you.",
+    "description": "Lie-Nielsen makes its planes in Warren, Maine, from ductile iron and bronze, machined flat and square and ready to use out of the box. The No. 4 is the plane for taking glass-smooth final shavings.\n\nWoodworkers pass these down for generations.",
+    "links": [
+      {
+        "retailer": "Highland Woodworking",
+        "url": "https://www.highlandwoodworking.com/lie-nielsenno4castironsmoothplane.aspx",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "prusa-core-one",
+    "name": "Prusa CORE One 3D printer",
+    "brand": "Prusa Research",
+    "category": "workshop",
+    "price": 925,
+    "priceLabel": "$925 kit / $1,203 built",
+    "why": "The open-source enthusiast's printer, built in Prague, for the guy who wants to know how his machine works.",
+    "description": "The CORE One is an enclosed CoreXY printer from Josef Prusa's company. It comes as a kit he builds himself or fully assembled, and the firmware, parts and design files are open.\n\nThe enclosure keeps temperature steady for engineering materials, and Prusa's support is famous.",
+    "links": [
+      {
+        "retailer": "Prusa",
+        "url": "https://www.prusa3d.com/product/prusa-core-one/",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "st-dupont-ligne-2",
+    "name": "S.T. Dupont Ligne 2 lighter",
+    "brand": "S.T. Dupont",
+    "category": "bar-and-smoke",
+    "price": 1270.95,
+    "why": "The Paris lighter famous for the bright \"cling\" it makes every time it opens.",
+    "description": "S.T. Dupont has made luxury lighters in France since 1941. The Ligne 2 is its icon, made from brass with lacquer or precious-metal finishes, and tuned to make its signature ringing sound.\n\nIt's a gift that gets used every day and noticed every time.",
+    "links": [
+      {
+        "retailer": "Neptune Cigar",
+        "url": "https://www.neptunecigar.com/lighters/st-dupont-line-2-lighter",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "pressice-ice-ball-press",
+    "name": "Pressice ice ball press",
+    "brand": "Pressice Barware",
+    "category": "bar-and-smoke",
+    "price": 174.99,
+    "why": "A heavy metal press that melts a block of ice into a perfect sphere in under a minute.",
+    "description": "He drops a block of ice into the press, and the weight and heat of the machined aluminum melt it into a perfect 58 mm sphere. It's mesmerizing to watch and makes a big, clear ice ball that melts slowly in whiskey.\n\nIt comes with a silicone mold for the ice blocks.",
+    "links": [
+      {
+        "retailer": "Brookstone",
+        "url": "https://www.brookstone.com/products/ice-ball-press",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "stundenglass-gravity-infuser",
+    "name": "Stündenglass gravity infuser",
+    "brand": "Stündenglass",
+    "category": "bar-and-smoke",
+    "price": 599.95,
+    "why": "A glass gravity hookah that flips like an hourglass and fills itself with smoke.",
+    "description": "The Stündenglass uses two glass globes and gravity: as he turns it, water flows from one globe to the other and pulls smoke through the bowl. It works for hookah tobacco and herbs.\n\nIt's a centerpiece on any bar or patio table. For adults 21 and over.",
+    "links": [
+      {
+        "retailer": "Stündenglass",
+        "url": "https://stundenglass.com/products/stundenglass-gravity-infuser",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "norbauer-seneca",
+    "name": "Norbauer Seneca keyboard",
+    "brand": "Norbauer & Co",
+    "category": "desk-and-edc",
+    "price": 3600,
+    "priceLabel": "From ~$3,600",
+    "priceApprox": true,
+    "why": "Often called the world's most expensive keyboard: machined aluminum and tuned to sound perfect.",
+    "description": "Norbauer builds the Seneca in small batches in California, with a machined case and electro-capacitive switches tuned for a quiet, deep sound and no rattle.\n\nThere's usually a waitlist, which is part of the appeal.",
+    "links": [
+      {
+        "retailer": "Norbauer",
+        "url": "https://norbauer.com",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "ruroc-atlas-4",
+    "name": "Ruroc Atlas 4.0 helmet",
+    "brand": "Ruroc",
+    "category": "garage-and-ride",
+    "price": 279,
+    "priceLabel": "From $279",
+    "why": "A full-face motorcycle helmet that looks like it came off a movie set.",
+    "description": "Ruroc helmets are known for their aggressive styling and bold graphics. The Atlas 4.0 is a full-face road helmet with a carbon or composite shell, a magnetic chin strap and space for Ruroc's Bluetooth system.\n\nIt's safety-rated for road use.",
+    "links": [
+      {
+        "retailer": "Ruroc",
+        "url": "https://ruroc.com/atlas-4",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "sur-ron-light-bee-x",
+    "name": "Sur-Ron Light Bee X",
+    "brand": "Sur-Ron",
+    "category": "garage-and-ride",
+    "price": 4450,
+    "priceLabel": "~$4,450–$5,100",
+    "priceApprox": true,
+    "why": "The light electric dirt bike that turned every trail into a playground.",
+    "description": "The Light Bee X weighs about 110 pounds, has instant electric torque and is almost silent, so he can ride trails without bothering anyone. It's the bike that started the light electric dirt-bike craze.\n\nIt's for off-road use in most states. Prices vary by dealer.",
+    "links": [
+      {
+        "retailer": "Dealer",
+        "url": "https://goldenmotor.bike/products/2026-surron-light-bee-x",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "stark-varg-ex",
+    "name": "Stark Varg EX",
+    "brand": "Stark Future",
+    "category": "garage-and-ride",
+    "price": 13040,
+    "why": "The fastest electric enduro bike you can buy, with power he adjusts from his phone.",
+    "description": "Stark's Varg EX is an electric enduro motorcycle with more power than most gas 450s, and an app that sets its output from beginner-friendly to full race.\n\nIt's nearly silent, needs almost no maintenance and recharges from a normal outlet.",
+    "links": [
+      {
+        "retailer": "Stark Future",
+        "url": "https://starkfuture.com/products/stark-varg-ex",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "oru-bay-st",
+    "name": "Oru Bay ST folding kayak",
+    "brand": "Oru Kayak",
+    "category": "outdoor",
+    "price": 1499,
+    "why": "A full-size kayak that folds into a box he can keep in the trunk.",
+    "description": "Oru kayaks fold out of a single sheet of tough polypropylene, like origami. The Bay ST unfolds into a 12-foot touring kayak in minutes and packs back into a box that fits in a car trunk or closet.\n\nIt handles choppy water and long days on the lake.",
+    "links": [
+      {
+        "retailer": "Oru Kayak",
+        "url": "https://www.orukayak.com/products/bay-st",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "gransfors-small-forest-axe",
+    "name": "Gränsfors Bruk Small Forest Axe",
+    "brand": "Gränsfors Bruk",
+    "category": "outdoor",
+    "price": 210,
+    "why": "Hand-forged in Sweden and stamped with the initials of the smith who made it.",
+    "description": "Gränsfors Bruk has forged axes in Sweden since 1902. Each Small Forest Axe is hand-forged, stamped with the smith's initials and fitted with a hickory handle and a leather sheath.\n\nIt's light enough for a pack and good enough to pass down.",
+    "links": [
+      {
+        "retailer": "Lee Valley",
+        "url": "https://www.leevalley.com/en-us/shop/axes/100503-gransfors-small-forest-axe",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "onetesla-ts",
+    "name": "oneTeslaTS musical Tesla coil kit",
+    "brand": "oneTesla",
+    "category": "oddities",
+    "price": 399.99,
+    "why": "He builds a Tesla coil that plays music with real lightning.",
+    "description": "The oneTeslaTS is a kit for a solid-state Tesla coil that throws sparks over a foot long and plays MIDI songs through the arcs themselves. He solders it together from the kit and plays music from a computer or keyboard.\n\nIt's a weekend project and an unforgettable party trick. Read the safety guide first.",
+    "links": [
+      {
+        "retailer": "StackSocial",
+        "url": "https://www.stacksocial.com/sales/oneteslats",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "sisyphus-table",
+    "name": "Sisyphus kinetic sand table",
+    "brand": "Sisyphus Industries",
+    "category": "oddities",
+    "price": 1602,
+    "priceLabel": "From $1,602",
+    "why": "A steel ball silently draws endless patterns in sand: furniture as art.",
+    "description": "A magnet under the table moves a steel ball through a bed of sand, drawing intricate patterns that slowly erase and redraw themselves. He picks the patterns and lighting from an app.\n\nIt comes as side tables, coffee tables and more.",
+    "links": [
+      {
+        "retailer": "Sisyphus",
+        "url": "https://sisyphus-industries.com/product/metal-side-table/",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "curta-calculator",
+    "name": "Vintage Curta calculator",
+    "brand": "Contina AG",
+    "category": "oddities",
+    "price": 1500,
+    "priceLabel": "~$1,500+",
+    "priceApprox": true,
+    "why": "The 1950s \"math grenade\", a pocket mechanical calculator that collectors fight over.",
+    "description": "The Curta was designed by Curt Herzstark, partly while he was held in a concentration camp, and made in Liechtenstein from 1948 to 1972. It adds, subtracts, multiplies and divides with a hand crank, and fits in a palm.\n\nGenuine Curtas are collector pieces. Prices vary with condition and case.",
+    "links": [
+      {
+        "retailer": "eBay",
+        "url": "https://www.ebay.com/str/curtacalculators",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
