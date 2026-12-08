@@ -36,6 +36,8 @@ for (const g of guides) {
   guideSeen.add(g.slug);
   for (const s of g.sections) for (const pick of s.picks || []) if (!prodBySlug[pick.slug]) throw new Error(`Guide ${g.slug} picks unknown product "${pick.slug}"`);
 }
+const guideImg = (g) => (fs.existsSync(path.join(root, 'public/og/guides', `${g.slug}.jpg`)) ? `/og/guides/${g.slug}.jpg` : null);
+const pinImg = (g) => (fs.existsSync(path.join(root, 'public/pins', `${g.slug}.jpg`)) ? `/pins/${g.slug}.jpg` : null);
 const guidePicks = (g) => g.sections.flatMap((s) => (s.picks || []).map((x) => prodBySlug[x.slug]));
 const guideTitle = (g) => (g.seoTitle || g.title).replace('{count}', guidePicks(g).length);
 const guidesFor = (p) => guides.filter((g) => guidePicks(g).includes(p));
@@ -542,7 +544,7 @@ for (const g of guides) {
     <p class="kicker">${esc(g.kicker || 'Gift guide')}</p>
     <h1>${esc(g.title)}</h1>
     <p class="byline">By the editors of ${esc(site.name)} · Updated <time datetime="${g.updated || g.published}">${fmtDate(g.updated || g.published)}</time> · ${picks.length} picks</p>
-    ${pinLink(url, picks.find((x) => x.image)?.image, g.title)}
+    ${pinLink(url, pinImg(g) || picks.find((x) => x.image)?.image, g.title)}
     <div class="prose guide-intro">${paras(g.intro)}</div>
     <p class="muted small guide-disclosure">We pick everything ourselves. If you buy through our links we may earn a commission, at no cost to you. <a href="/disclosure/">How this works</a></p>
     ${hasRestricted ? '<p class="note">Some picks below are blades or sporting weapons. Check your state and local laws before buying; some sellers won\'t ship to every state.</p>' : ''}
@@ -562,12 +564,12 @@ for (const g of guides) {
 ${others.length ? `<section class="band"><div class="wrap section"><h2>More gift guides</h2><div class="grid-guides">${others.map(guideCard).join('')}</div></div></section>` : ''}
 ${newsletter()}`;
   write(`guides/${g.slug}/index.html`, layout({
-    title: guideTitle(g), description: g.description, canonical: url, body, ogType: 'article', article: g,
+    title: guideTitle(g), description: g.description, canonical: url, body, ogType: 'article', article: g, image: guideImg(g),
     jsonld: [
       crumbs([['Home', '/'], ['Gift guides', '/guides/'], [g.title, url]]),
       {
         '@context': 'https://schema.org', '@type': 'Article', headline: guideTitle(g), description: g.description,
-        datePublished: g.published, dateModified: g.updated || g.published, image: [site.url + '/og/default.png'],
+        datePublished: g.published, dateModified: g.updated || g.published, image: [absUrl(guideImg(g) || '/og/default.png')],
         mainEntityOfPage: site.url + url, author: { '@type': 'Organization', name: `${site.name} editors`, url: site.url + '/about/' },
         publisher: org,
       },

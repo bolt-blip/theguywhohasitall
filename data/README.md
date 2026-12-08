@@ -56,3 +56,4 @@ Everything on the site is generated from these files. Add a product by adding an
 - `whoFor`: 1–2 sentences on who the gift suits; shown as "Who it's for" and used in the product FAQ.
 - `buyingTip`: 1–2 sentences of practical buying advice (stock, sizing, add-ons, laws); shown as "Before you buy".
 - Guides can also have `faq: [{ q, a }]`, shown as a Questions section with FAQPage schema.
+- Guide share images: run `node tools/guide-images.cjs` (needs Playwright) after adding or renaming a guide, and commit `public/og/guides/*.jpg` (1200x630 share previews) and `public/pins/*.jpg` (1000x1500 Pinterest pins). Pages fall back to the default image if a file is missing.
