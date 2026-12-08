@@ -16,6 +16,8 @@ Everything on the site is generated from these files. Add a product by adding an
 | specs | no | list of short strings |
 | image | no | path under /public, e.g. "/img/products/flipper-zero.jpg", or full https URL |
 | imageAlt | no | |
+| imageSrc | no | press-kit photo URL; CI downloads it to /img/products/<slug>.webp (only sources whose terms allow it) |
+| imageCredit | no | shown under the product photo |
 | links | no | [{ "retailer": "Makera", "url": "https://…", "affiliate": true }] — first link is the main button |
 | featured | no | true = in "This week's finds" on the homepage |
 | heroPick | no | true on one product = "Find of the week" card in the homepage hero |
