@@ -1248,5 +1248,27 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "slug": "stone-drink-dispenser",
+    "name": "Granite stone drink dispenser",
+    "brand": "Jeff Henderson",
+    "category": "bar-and-smoke",
+    "price": 150,
+    "why": "A bottle flipped into a hand-cut block of New England granite with a steel tap: his own stone bar fixture.",
+    "description": "Maine stonemason Jeff Henderson cuts each dispenser by hand from New England granite in Eliot, Maine. He sets a bottle of wine or whiskey upside down in the stone, and gravity feeds it through the stainless-steel tap.\n\nThe stone alone weighs about 13 pounds, so it's a centerpiece that stays put. Every one is a little different.",
+    "specs": [
+      "Handmade in Maine from New England granite",
+      "Stainless-steel tap",
+      "About 7 inches tall, 13 lbs"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/stone-drink-dispenser",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
