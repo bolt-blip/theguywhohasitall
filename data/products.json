@@ -149,7 +149,11 @@
     "added": "2026-12-07",
     "heroPick": true,
     "whoFor": "The maker who already has a 3D printer and wants to work in real wood and metal, or the woodworker who wants perfect signs and inlays.",
-    "buyingTip": "He'll need a little desk space and some patience to learn CAM software. Makera's tutorials make the first projects easy."
+    "buyingTip": "He'll need a little desk space and some patience to learn CAM software. Makera's tutorials make the first projects easy.",
+    "imageSrc": "https://cdn.shopify.com/s/files/1/0633/3897/1361/files/10_217b8bb4-6a45-45c1-ac60-3b9dc8bebdee.jpg",
+    "imageCredit": "Image: Makera",
+    "imageCreditUrl": "https://www.makera.com",
+    "imageFit": "contain"
   },
   {
     "slug": "makera-carvera-air",
@@ -169,7 +173,11 @@
     ],
     "added": "2026-12-07",
     "whoFor": "The maker who's ready for a more capable CNC and hates stopping jobs to change bits by hand.",
-    "buyingTip": "Factor in end mills and stock material. Buying a starter bit set with it saves a second order."
+    "buyingTip": "Factor in end mills and stock material. Buying a starter bit set with it saves a second order.",
+    "imageSrc": "https://cdn.shopify.com/s/files/1/0633/3897/1361/files/air-1.jpg",
+    "imageCredit": "Image: Makera",
+    "imageCreditUrl": "https://www.makera.com",
+    "imageFit": "contain"
   },
   {
     "slug": "makera-carvera",
@@ -189,7 +197,11 @@
     ],
     "added": "2026-12-07",
     "whoFor": "The serious hobbyist or small-shop owner who makes parts in aluminum, brass and hardwood.",
-    "buyingTip": "It's a big machine for a desk, so measure the space and check his power and dust setup first."
+    "buyingTip": "It's a big machine for a desk, so measure the space and check his power and dust setup first.",
+    "imageSrc": "https://cdn.shopify.com/s/files/1/0633/3897/1361/files/Makera_Carvera_2.jpg",
+    "imageCredit": "Image: Makera",
+    "imageCreditUrl": "https://www.makera.com",
+    "imageFit": "contain"
   },
   {
     "slug": "bambu-lab-h2d",
