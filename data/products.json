@@ -2328,5 +2328,33 @@
     "added": "2026-12-08",
     "whoFor": "The backcountry camper, the hunting-camp regular, or the guy with land who likes to know what's moving at night.",
     "buyingTip": "Use blank shells only, never live ammunition. Check state and local rules on blanks, tripwire devices and noise before setting it up, and mark the wire so people don't trip on it."
+  },
+  {
+    "slug": "streetwise-heat-pepper-launcher",
+    "name": "Streetwise Heat .50 caliber pepper launcher",
+    "brand": "Streetwise",
+    "category": "weapons",
+    "price": 145,
+    "priceLabel": "~$145",
+    "priceApprox": true,
+    "restricted": true,
+    "why": "A CO2-powered pistol that fires pepper rounds instead of bullets. Less-lethal home and camp defense.",
+    "description": "The Heat is a semi-automatic, CO2-powered launcher that fires .50 caliber rounds at nearly 500 feet per second. Pepper rounds burst into a six-foot cloud of PAVA pepper on impact, so perfect aim isn't required. Rubber and metal-composite practice rounds are included for training.\n\nIt holds six rounds and needs no firearm license in most of the US.",
+    "specs": [
+      "Semi-automatic, 6-round capacity",
+      ".50 caliber, CO2-powered (12g cartridges)",
+      "About 500 fps, effective to about 60 ft",
+      "Kit includes pepper, rubber and Quicksilver rounds plus 2 CO2 cartridges"
+    ],
+    "links": [
+      {
+        "retailer": "Amazon",
+        "url": "https://www.amazon.com/dp/B0DTJGR8SJ",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08",
+    "whoFor": "The homeowner, rural property owner or camper who wants a less-lethal option without buying a firearm.",
+    "buyingTip": "Pepper launchers are restricted in some states and cities, and California needs a compliant version with no pepper rounds. Check local laws before buying, and practice with the rubber rounds."
   }
 ]
