@@ -1462,5 +1462,28 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "slug": "dalstrong-annihilator-cleaver",
+    "name": "Dalstrong Annihilator 14\" meat cleaver with stand",
+    "brand": "Dalstrong",
+    "category": "bar-and-smoke",
+    "price": 329,
+    "why": "A 14-inch, 2.5-pound Viking-style cleaver that splits ribs and bone in one swing, and displays on its own stand.",
+    "description": "The Annihilator from Dalstrong's Valhalla Series is a giant, Norse-inspired cleaver with a 6 mm-thick spine and a stainless blade hardened to 59–61 HRC. It's made for breaking down whole cuts, ribs and bone at the smoker or the butcher block.\n\nIt comes with a wood display stand and a leather sheath, so it looks just as good on the counter as it does in use.",
+    "specs": [
+      "14-inch blade, 6 mm spine",
+      "7CR17MOV-X stainless steel, 59–61 HRC",
+      "2.5 lb",
+      "Wood stand and leather sheath included"
+    ],
+    "links": [
+      {
+        "retailer": "Dalstrong",
+        "url": "https://dalstrong.com/products/annihilator-meat-cleaver-with-stand-14-valhalla-series-dalstrong",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
