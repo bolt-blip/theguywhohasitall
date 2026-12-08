@@ -220,3 +220,7 @@ p{margin:0}
 .linkish{background:none;border:0;padding:0;color:var(--brass);font:inherit;text-decoration:underline;cursor:pointer}
 .reg-item button.on[data-v=nope],.reg-mark button.on[data-v=nope]{border-color:#9A6B6B;color:#D19A9A}
 .reg-item{flex-wrap:wrap}
+.faq details{border:1px solid var(--line);border-radius:8px;margin-bottom:10px;background:var(--bg2)}
+.faq summary{cursor:pointer;padding:14px 16px;font-weight:600;color:var(--text)}
+.faq details p{padding:0 16px 14px;margin:0;color:var(--soft)}
+.more-links{margin-top:28px;color:var(--muted);font-size:15px}

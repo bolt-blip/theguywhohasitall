@@ -166,7 +166,7 @@ function art(p, large = false) {
 function card(p) {
   const c = catBySlug[p.category];
   const img = p.image
-    ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="680" height="440">`
+    ? `<img src="${esc(p.image)}" alt="${esc(altFor(p))}" loading="lazy" width="680" height="440">`
     : art(p);
   const main = (p.links || [])[0];
   return `<article class="card" data-cat="${c.slug}" data-price="${p.price ?? ''}">
@@ -184,6 +184,21 @@ function card(p) {
   </div>
 </article>`;
 }
+
+const altFor = (p) => p.imageAlt || `${p.name}${p.brand && p.brand !== 'Various' && !p.name.includes(p.brand) ? ` by ${p.brand}` : ''}`;
+const faqLd = (faqs) => ({
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+});
+const productFaqs = (p, c) => {
+  const out = [];
+  const links = p.links || [];
+  if (priceText(p)) out.push([`How much does the ${p.name} cost?`, `${priceText(p)}${p.priceApprox ? ', approximately,' : ''} at our last check. Prices change, so check the seller for today's price.`]);
+  if (links.length) out.push([`Where can I buy the ${p.name}?`, `${links.map((l) => l.retailer).join(', ').replace(/, ([^,]*)$/, ' or $1')}. We link straight to ${links.length > 1 ? 'these sellers' : 'the seller'}.`]);
+  if (p.whoFor) out.push([`Is the ${p.name} a good gift for a man who has everything?`, `${p.why} ${p.whoFor}`]);
+  if (p.restricted || c.slug === 'weapons') out.push([`Is the ${p.name} legal to buy?`, `It's legal to buy and own in most US states, but rules vary. Check your state and local laws first, and note that some sellers won't ship to every state.`]);
+  return out;
+};
 
 const guideCard = (g) => `<a class="guide-card" href="/guides/${g.slug}/">
   <span class="eyebrow">${esc(g.kicker || 'Gift guide')}</span>
@@ -384,8 +399,10 @@ for (const p of products) {
   const restricted = p.restricted || p.category === 'weapons';
   const adult = p.category === 'bar-and-smoke' && p.slug !== 'new-west-knifeworks-g-fusion-chef';
   const img = p.image
-    ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" width="1200" height="900">`
+    ? `<img src="${esc(p.image)}" alt="${esc(altFor(p))}" width="1200" height="900" fetchpriority="high" decoding="async">`
     : art(p, true);
+  const budget = p.price != null ? site.budgets.find((b) => inBudget(p, b)) : null;
+  const faqs = productFaqs(p, c);
   const body = `
 <article class="wrap product">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="${catUrl(c)}">${esc(c.name)}</a> / <span>${esc(p.name)}</span></nav>
@@ -411,14 +428,18 @@ for (const p of products) {
   <div class="product-copy">
     <h2>Why he'll love it</h2>
     ${paras(p.description)}
+    ${p.whoFor ? `<h2>Who it's for</h2>${paras(p.whoFor)}` : ''}
     ${p.specs?.length ? `<h2>Quick specs</h2><ul class="specs">${p.specs.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
+    ${p.buyingTip ? `<h2>Before you buy</h2>${paras(p.buyingTip)}` : ''}
+    ${faqs.length ? `<h2>Questions</h2><div class="faq">${faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>` : ''}
     ${guidesFor(p).length ? `<h2>Featured in</h2><ul class="featured-in">${guidesFor(p).map((g) => `<li><a href="/guides/${g.slug}/">${esc(g.title)}</a></li>`).join('')}</ul>` : ''}
+    <p class="more-links">More ideas: <a href="${catUrl(c)}">all ${esc(c.name)} gifts</a>${budget ? ` · <a href="/budget/${budget.slug}/">${esc(budget.label.toLowerCase().startsWith('go big') ? 'gifts over $2,000' : 'gifts ' + budget.label.replace(/^Under/, 'under'))}</a>` : ''} · <a href="/gifts/">every gift</a></p>
   </div>
 </article>
 ${related.length ? `<section class="band"><div class="wrap section"><h2>More ${esc(c.name)} finds</h2>${grid(related)}</div></section>` : ''}
 ${newsletter()}
 ${regLive ? regScripts(false) : ''}`;
-  const productLd = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: p.why, category: c.name };
+  const productLd = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: [p.why, p.whoFor].filter(Boolean).join(' '), category: c.name };
   if (p.brand) productLd.brand = { '@type': 'Brand', name: p.brand };
   if (p.image) productLd.image = absUrl(p.image);
   productLd.url = site.url + prodUrl(p);
@@ -429,7 +450,7 @@ ${regLive ? regScripts(false) : ''}`;
   write(`p/${p.slug}/index.html`, layout({
     title: pTitle.length <= 65 ? pTitle : `${p.name} gift idea`,
     description: `${p.why}${priceText(p) ? ` ${priceText(p)}.` : ''}`, canonical: prodUrl(p), body, noindex: !!p.placeholder, image: p.image,
-    jsonld: [crumbs([['Home', '/'], [c.name, catUrl(c)], [p.name, prodUrl(p)]]), productLd],
+    jsonld: [crumbs([['Home', '/'], [c.name, catUrl(c)], [p.name, prodUrl(p)]]), productLd, ...(faqs.length ? [faqLd(faqs)] : [])],
   }));
   if (!p.placeholder) urls.push([prodUrl(p), p.updated || p.added]);
 }
@@ -479,7 +500,7 @@ ${newsletter()}`;
 const pickRow = (p, note, n) => {
   const c = catBySlug[p.category];
   const main = (p.links || [])[0];
-  const img = p.image ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="680" height="440">` : art(p);
+  const img = p.image ? `<img src="${esc(p.image)}" alt="${esc(altFor(p))}" loading="lazy" width="680" height="440">` : art(p);
   return `<article class="pick" id="${p.slug}">
   <a class="pick-media" href="${prodUrl(p)}" tabindex="-1" aria-hidden="true">${img}</a>
   <div class="pick-body">
@@ -503,7 +524,11 @@ for (const g of guides) {
   const picks = guidePicks(g);
   let n = 0;
   const hasRestricted = picks.some((p) => p.restricted || p.category === 'weapons');
-  const others = guides.filter((x) => x !== g).slice(0, 3);
+  const mine = new Set(picks);
+  const others = guides.filter((x) => x !== g)
+    .map((x) => [x, guidePicks(x).filter((p) => mine.has(p)).length + (x.pillar ? 0.5 : 0)])
+    .sort((a, z) => z[1] - a[1]).slice(0, 3).map(([x]) => x);
+  const cats = categories.filter((c) => picks.some((p) => p.category === c.slug));
   const body = `
 <article class="guide">
   <header class="wrap page-head guide-head">
@@ -514,7 +539,7 @@ for (const g of guides) {
     <div class="prose guide-intro">${paras(g.intro)}</div>
     <p class="muted small guide-disclosure">We pick everything ourselves. If you buy through our links we may earn a commission, at no cost to you. <a href="/disclosure/">How this works</a></p>
     ${hasRestricted ? '<p class="note">Some picks below are blades or sporting weapons. Check your state and local laws before buying; some sellers won\'t ship to every state.</p>' : ''}
-    <nav class="toc" aria-label="In this guide"><p class="toc-title">In this guide</p><ol>${g.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.heading)}</a></li>`).join('')}${(g.tips || []).map((t, i) => `<li><a href="#t${i + 1}">${esc(t.heading)}</a></li>`).join('')}</ol></nav>
+    <nav class="toc" aria-label="In this guide"><p class="toc-title">In this guide</p><ol>${g.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.heading)}</a></li>`).join('')}${(g.tips || []).map((t, i) => `<li><a href="#t${i + 1}">${esc(t.heading)}</a></li>`).join('')}${g.faq?.length ? '<li><a href="#faq">Questions</a></li>' : ''}</ol></nav>
   </header>
   <div class="wrap guide-body">
     ${g.sections.map((s, i) => `<section class="guide-section" id="s${i + 1}">
@@ -523,6 +548,8 @@ for (const g of guides) {
       <div class="picks">${(s.picks || []).map((x) => pickRow(prodBySlug[x.slug], x.note, ++n)).join('\n')}</div>
     </section>`).join('\n')}
     ${(g.tips || []).map((t, i) => `<section class="guide-section prose" id="t${i + 1}"><h2>${esc(t.heading)}</h2>${paras(t.text)}</section>`).join('\n')}
+    ${g.faq?.length ? `<section class="guide-section" id="faq"><h2>Questions</h2><div class="faq">${g.faq.map((x) => `<details><summary>${esc(x.q)}</summary><p>${esc(x.a)}</p></details>`).join('')}</div></section>` : ''}
+    <section class="guide-section"><h2 class="h3">Keep browsing</h2><div class="chips">${cats.map((c) => `<a class="chip" href="${catUrl(c)}">${esc(c.name)} gifts</a>`).join('')}${site.budgets.map((b) => `<a class="chip" href="/budget/${b.slug}/">${esc(b.label)}</a>`).join('')}</div></section>
   </div>
 </article>
 ${others.length ? `<section class="band"><div class="wrap section"><h2>More gift guides</h2><div class="grid-guides">${others.map(guideCard).join('')}</div></div></section>` : ''}
@@ -538,6 +565,7 @@ ${newsletter()}`;
         publisher: org,
       },
       itemList(g.title, picks, url),
+      ...(g.faq?.length ? [faqLd(g.faq.map((x) => [x.q, x.a]))] : []),
     ],
   }));
   urls.push([url, g.updated || g.published]);
