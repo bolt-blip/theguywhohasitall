@@ -34,5 +34,9 @@
       "max": null
     }
   ],
-  "ga4Id": "G-H49HZP236G"
+  "ga4Id": "G-H49HZP236G",
+  "registry": {
+    "projectId": "theguywhohasitall",
+    "apiKey": "AIzaSyA0rB08noTizSW9InjlurhOeiVsU465h3s"
+  }
 }

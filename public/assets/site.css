@@ -190,3 +190,29 @@ p{margin:0}
 .filter-empty{padding:24px 0}
 .band-head a{font-weight:600}
 @media (max-width:600px){.filterbar .filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;margin-right:-24px;padding-right:24px}.filterbar .filters::-webkit-scrollbar{display:none}.filterbar .chip{flex:none}}
+
+/* registry demo */
+.reg h2{font-size:24px;margin:36px 0 8px}
+.reg-tabs{margin-top:28px}
+.reg-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.reg-row input{min-height:48px;padding:0 14px;border:1px solid var(--line2);border-radius:6px;background:var(--bg2);color:var(--text);font:inherit;min-width:200px}
+.reg-row .btn{border:0;cursor:pointer;font:inherit;font-weight:600}
+.reg-err{margin-top:10px;color:#E58B6B}
+.reg-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:36px 0 16px;padding:16px 18px;border:1px solid var(--line);border-radius:10px;background:var(--bg2)}
+.reg-bar p{margin-right:auto}
+.reg-bar button{cursor:pointer;font:inherit;background:none}.reg-bar .btn-outline{color:var(--brass)}.reg-bar .btn-ghost{color:var(--text)}
+.reg-switch{display:flex;gap:8px;align-items:center;color:var(--soft)}
+.reg-filter{margin-bottom:16px}
+.reg-items{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(420px,100%),1fr));gap:10px}
+.reg-item{display:flex;gap:14px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:10px}
+.reg-item img,.reg-item .reg-ph{width:64px;height:48px;object-fit:cover;border-radius:6px;background:#1E1E1E;flex-shrink:0}
+.reg-item div{flex-grow:1;min-width:0}.reg-item a{color:var(--text)}.reg-item small{display:block;color:var(--dim)}
+.reg-item button{min-height:36px;padding:0 12px;border:1px solid var(--line2);border-radius:999px;background:none;color:var(--soft);font:inherit;font-size:13px;cursor:pointer}
+.reg-item button.on[data-v=want]{border-color:var(--brass);color:var(--brass)}
+.reg-item button.on[data-v=have]{border-color:#6FA77A;color:#8CC497}
+.reg-result h3{font-size:22px;margin:32px 0 12px}
+.reg-mark{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:14px}
+.reg-mark button{min-height:36px;padding:0 14px;border:1px solid var(--line2);border-radius:999px;background:none;color:var(--soft);font:inherit;font-size:14px;cursor:pointer}
+.reg-mark button.on[data-v=want]{border-color:var(--brass);color:var(--brass)}
+.reg-mark button.on[data-v=have]{border-color:#6FA77A;color:#8CC497}
+.reg-mark .reg-err{width:100%;margin:0;font-size:14px}
