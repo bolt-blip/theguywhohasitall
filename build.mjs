@@ -10,6 +10,7 @@ const out = path.join(root, 'dist');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8'));
 
 const site = read('site.json');
+const regLive = !!(site.registry?.projectId && site.registry?.apiKey);
 const categories = read('categories.json');
 const products = read('products.json');
 const guides = fs.existsSync(path.join(root, 'data', 'guides.json')) ? read('guides.json') : [];
@@ -123,6 +124,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
     <nav aria-label="Main">
       <a href="/gifts/">All gifts</a>
       <a href="/guides/">Gift guides</a>
+      ${regLive ? '<a href="/list/">His list</a>' : ''}
       <a href="/#categories">Categories</a>
       <a href="/#finds">This week's finds</a>
       <a href="/#finder">Gift finder</a>
@@ -367,6 +369,9 @@ ${newsletter()}`;
   if (list.length) urls.push([catUrl(c), latest(...list.map((p) => p.added))]);
 }
 
+const regItems = products.filter((p) => !p.placeholder).map((p) => ({ s: p.slug, n: p.name, c: catBySlug[p.category].name, i: p.image || null }));
+const regScripts = (withItems) => `<script>window.REG_CFG=${JSON.stringify(regLive ? { projectId: site.registry.projectId, apiKey: site.registry.apiKey } : {})};${withItems ? `window.REG_ITEMS=${JSON.stringify(regItems).replace(/</g, '\\u003c')};` : ''}</script>
+<script src="/assets/registry.js?v=${ver('assets/registry.js')}" defer></script>`;
 // Product pages
 for (const p of products) {
   const c = catBySlug[p.category];
@@ -394,6 +399,7 @@ for (const p of products) {
           : `<p class="note">Buy link coming soon.</p>`}
       </div>
       ${links.some((l) => l.affiliate !== false) ? `<p class="muted small">We may earn a commission if you buy through these links. <a href="/disclosure/">How this works</a></p>` : ''}
+      ${regLive ? `<div class="reg-mark" data-reg-mark="${p.slug}"></div>` : ''}
       ${adult ? `<p class="note">For adults 21 and over.</p>` : ''}
       ${restricted ? `<p class="note">Check your state and local laws before buying. Some sellers won't ship this item to every state.</p>` : ''}
     </div>
@@ -406,7 +412,8 @@ for (const p of products) {
   </div>
 </article>
 ${related.length ? `<section class="band"><div class="wrap section"><h2>More ${esc(c.name)} finds</h2>${grid(related)}</div></section>` : ''}
-${newsletter()}`;
+${newsletter()}
+${regLive ? regScripts(false) : ''}`;
   const productLd = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: p.why, category: c.name };
   if (p.brand) productLd.brand = { '@type': 'Brand', name: p.brand };
   if (p.image) productLd.image = absUrl(p.image);
@@ -567,61 +574,51 @@ simple('disclosure', 'Affiliate disclosure', `
 <p>Prices change often. The price you see on the seller's site at checkout is the one that counts.</p>`, 'How affiliate links work on The Guy Who Has It All, and why they never change your price.');
 simple('privacy', 'Privacy', `
 <p>We don't sell your data. If you sign up for the newsletter, we use your email address only to send it, and you can unsubscribe at any time.</p>
+${regLive ? `<p><strong>Gift lists.</strong> If you make a list on our <a href="/list/">His list</a> page, we store your first name (if you give one) and the products you mark. We don't store your phone number itself, only a scrambled code made from it, so we can find your list when someone types the number. Anyone who knows your number can see and change your list. We never text or call you and never sell this data. To delete a list, unmark everything, or email us.</p>` : ''}
 <p>When you click a link to a seller, that seller and any affiliate network may set cookies to track the referral. Their own privacy policies apply on their sites.</p>
 ${site.ga4Id ? `<p>We use Google Analytics to count visitors and see which pages and links are popular. It sets cookies and collects things like the pages you view, your approximate location, device and browser. We don't use it to identify you, and we don't sell this data. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out add-on</a> or by blocking cookies. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses this data</a>.</p>` : ''}
 <p>Questions: <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`, 'Privacy policy for The Guy Who Has It All.');
 
-// Registry demo (prototype only: saves in this browser, no backend, not in sitemap or nav)
-{
-  const items = products.filter((p) => !p.placeholder).map((p) => ({ s: p.slug, n: p.name, c: catBySlug[p.category].name, i: p.image || null }));
-  write('registry-demo/index.html', layout({
-    title: 'His list (demo)', canonical: '/registry-demo/', noindex: true,
-    description: 'Demo of the Have it / Want it gift list.',
-    body: `<section class="wrap page-head reg">
-  <p class="kicker">Demo · nothing leaves your browser</p>
-  <h1>His list</h1>
-  <p class="lede">He marks what he already has and what he wants. You look him up before you buy.</p>
+// "His list" registry page (public/assets/registry.js). Live when site.registry has projectId + apiKey; otherwise a browser-only demo.
+write('list/index.html', layout({
+  title: 'His gift list: what he has and what he wants', canonical: '/list/', noindex: !regLive,
+  description: 'Look up a guy by his phone number to see what he already has and what he wants. Or make your own list so nobody buys you a duplicate.',
+  body: `<section class="wrap page-head reg">
+  ${regLive ? '<p class="kicker">His list</p>' : '<p class="kicker">Demo · saves only in this browser</p>'}
+  <h1>Stop guessing what he has.</h1>
+  <p class="lede">He marks what he already owns and what he wants. You look him up by phone number before you buy.</p>
   <div class="chips reg-tabs" role="tablist">
-    <button class="chip on" data-tab="mine" role="tab" aria-selected="true">Make my list</button>
-    <button class="chip" data-tab="find" role="tab" aria-selected="false">Look someone up</button>
+    <button class="chip on" data-tab="find" role="tab" aria-selected="true">Look someone up</button>
+    <button class="chip" data-tab="mine" role="tab" aria-selected="false">Make my list</button>
   </div>
-  <div class="reg-panel" data-panel="mine">
-    <form class="reg-step" data-step="phone">
-      <h2>1. Verify your number</h2>
-      <p class="muted">We text you a 6-digit code. That's the only text we'll ever send.</p>
-      <div class="reg-row"><input name="first" placeholder="First name" required maxlength="30" autocomplete="given-name"><input name="phone" type="tel" placeholder="(555) 555-0123" required autocomplete="tel"><button class="btn">Text me a code</button></div>
-    </form>
-    <form class="reg-step" data-step="code" hidden>
-      <h2>2. Enter the code</h2>
-      <p class="muted">Demo: no text is sent. Use <strong>123456</strong>.</p>
-      <div class="reg-row"><input name="code" inputmode="numeric" maxlength="6" placeholder="123456" required><button class="btn">Verify</button></div>
-      <p class="reg-err" hidden></p>
-    </form>
-    <div class="reg-step" data-step="list" hidden>
-      <div class="reg-bar">
-        <p><strong class="reg-who"></strong> · <span class="reg-count"></span></p>
-        <label class="reg-switch"><input type="checkbox" data-optin> Let people find my list by my number</label>
-        <button class="btn-outline" data-share>Copy share link</button>
-        <button class="btn-ghost" data-delete>Delete my list</button>
-      </div>
-      <p class="muted small reg-share-msg" hidden></p>
-      <div class="chips reg-filter"><button class="chip on" data-f="all">All</button><button class="chip" data-f="want">Want it</button><button class="chip" data-f="have">Has it</button></div>
-      <ul class="reg-items"></ul>
-    </div>
-  </div>
-  <div class="reg-panel" data-panel="find" hidden>
+  <div class="reg-panel" data-panel="find">
     <form class="reg-step" data-step="lookup">
       <h2>Who are you shopping for?</h2>
-      <p class="muted">Enter his full number. You'll only see a list if he chose to share it.</p>
+      <p class="muted">Enter his full phone number.</p>
       <div class="reg-row"><input name="phone" type="tel" placeholder="(555) 555-0123" required><button class="btn">Look him up</button></div>
     </form>
     <div class="reg-result"></div>
   </div>
+  <div class="reg-panel" data-panel="mine" hidden>
+    <form class="reg-step" data-step="phone">
+      <h2>Make your list</h2>
+      <p class="muted">Your number is how people find your list. We don't text you, call you or share it. Anyone who knows your number can see the list.</p>
+      <div class="reg-row"><input name="first" placeholder="First name" maxlength="30" autocomplete="given-name"><input name="phone" type="tel" placeholder="(555) 555-0123" required autocomplete="tel"><button class="btn">Open my list</button></div>
+    </form>
+    <div class="reg-step" data-step="list" hidden>
+      <div class="reg-bar">
+        <p><strong class="reg-who"></strong> · <span class="reg-count"></span></p>
+        <button class="btn-ghost" data-switch>Use a different number</button>
+      </div>
+      <p class="reg-err reg-save-msg" hidden>Some changes didn't save. Reload the page and try again.</p>
+      <div class="chips reg-filter"><button class="chip on" data-f="all">All</button><button class="chip" data-f="want">Want it</button><button class="chip" data-f="have">Has it</button></div>
+      <ul class="reg-items"></ul>
+    </div>
+  </div>
 </section>
-<script>window.REG_ITEMS=${JSON.stringify(items).replace(/</g, '\\u003c')}</script>
-<script src="/assets/registry-demo.js?v=${ver('assets/registry-demo.js')}" defer></script>`,
-  }));
-}
+${regScripts(true)}`,
+}));
+if (regLive) urls.push(['/list/']);
 
 // 404
 write('404.html', layout({

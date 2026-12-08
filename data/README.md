@@ -44,3 +44,6 @@ Everything on the site is generated from these files. Add a product by adding an
 - `bingVerification`: the content value of Bing Webmaster Tools' `msvalidate.01` tag.
 - `public/og/default.png` is the social share image used when a page has no product photo.
 - `ga4Id`: Google Analytics 4 measurement ID (`G-XXXXXXX`). When set, the tag is added to every page and the privacy page gains an analytics paragraph.
+
+## site.json: registry ("His list" at /list/)
+`"registry": { "projectId": "<firebase project id>", "apiKey": "<firebase web API key>" }` turns on the /list/ page (indexed, in nav) and the "I have this / I want this" buttons on product pages. Without it, /list/ is a noindex demo that saves only in the visitor's browser. Lists live in Firestore collection `lists`, keyed by SHA-256 of the phone number; access rules are in `/firestore.rules` (paste into Firebase console > Firestore > Rules when they change). The web API key is public by design; the rules are what protect the data.
