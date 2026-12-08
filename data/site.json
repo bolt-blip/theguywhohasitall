@@ -4,11 +4,35 @@
   "url": "https://theguywhohasitall.com",
   "tagline": "Gifts for the impossible-to-shop-for",
   "description": "Rare, niche and ridiculously cool gifts you won't find in the usual places. Hand-picked for the guy who already owns everything.",
-  "newsletter": { "action": "", "note": "Set action to the newsletter provider's form URL to turn on signups." },
+  "newsletter": {
+    "action": "",
+    "note": "Set action to the newsletter provider's form URL to turn on signups."
+  },
   "budgets": [
-    { "slug": "under-100", "label": "Under $100", "min": 0, "max": 100 },
-    { "slug": "100-to-500", "label": "$100–$500", "min": 100, "max": 500 },
-    { "slug": "500-to-2000", "label": "$500–$2,000", "min": 500, "max": 2000 },
-    { "slug": "2000-plus", "label": "Go big ($2,000+)", "min": 2000, "max": null }
-  ]
+    {
+      "slug": "under-100",
+      "label": "Under $100",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "slug": "100-to-500",
+      "label": "$100–$500",
+      "min": 100,
+      "max": 500
+    },
+    {
+      "slug": "500-to-2000",
+      "label": "$500–$2,000",
+      "min": 500,
+      "max": 2000
+    },
+    {
+      "slug": "2000-plus",
+      "label": "Go big ($2,000+)",
+      "min": 2000,
+      "max": null
+    }
+  ],
+  "ga4Id": "G-H49HZP236G"
 }
