@@ -17,7 +17,10 @@
     "featured": true,
     "added": "2026-12-07",
     "whoFor": "The tinkerer, the IT guy or the one who reads hacker forums for fun. If he likes knowing how the invisible signals around him work, this will become his favorite toy.",
-    "buyingTip": "Buy from the official Flipper store or an authorized reseller; knockoffs exist. Add-on boards like the Wi-Fi dev board make a good second gift."
+    "buyingTip": "Buy from the official Flipper store or an authorized reseller; knockoffs exist. Add-on boards like the Wi-Fi dev board make a good second gift.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Flipper_Zero.jpg",
+    "imageCredit": "Turbospok via Wikimedia Commons, CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Flipper_Zero.jpg"
   },
   {
     "slug": "busy-bar",
@@ -292,7 +295,10 @@
     ],
     "added": "2026-12-07",
     "whoFor": "The traditionalist who loves classic American gear, or anyone you want to give something personal and engraved.",
-    "buyingTip": "Custom builds take time to make and ship, so order early. Upgrades like premium steels and handles add to the price."
+    "buyingTip": "Custom builds take time to make and ship, so order early. Upgrades like premium steels and handles add to the price.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Buck_110_Folding_Hunter_(34335200342).jpg",
+    "imageCredit": "James Case via Wikimedia Commons, CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Buck_110_Folding_Hunter_(34335200342).jpg"
   },
   {
     "slug": "crkt-folding-knives",
@@ -313,7 +319,10 @@
     ],
     "added": "2026-12-07",
     "whoFor": "The guy who carries a knife every day, or a new collector who wants clever designs without spending much.",
-    "buyingTip": "Look at models designed with well-known custom makers; they're the most interesting. Check your local carry laws."
+    "buyingTip": "Look at models designed with well-known custom makers; they're the most interesting. Check your local carry laws.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/6/60/CRKT_Wrangler_(33716880346).jpg",
+    "imageCredit": "James Case via Wikimedia Commons, CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:CRKT_Wrangler_(33716880346).jpg"
   },
   {
     "slug": "new-west-knifeworks-g-fusion-chef",
@@ -688,7 +697,10 @@
     ],
     "added": "2026-12-07",
     "whoFor": "The space nerd, the collector or the guy who has a shelf of interesting objects.",
-    "buyingTip": "Buy from a dealer that offers a certificate of authenticity, and add a small display stand or case."
+    "buyingTip": "Buy from a dealer that offers a certificate of authenticity, and add a small display stand or case.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/9/92/Admire_Meteorite_End-Cut.jpg",
+    "imageCredit": "Steve Jurvetson via Wikimedia Commons, CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Admire_Meteorite_End-Cut.jpg"
   },
   {
     "slug": "fossil-specimen",
@@ -731,7 +743,10 @@
     "added": "2026-12-07",
     "restricted": true,
     "whoFor": "The everyday-carry guy who wants a premium American-made knife he'll use daily.",
-    "buyingTip": "The customizer lets you pick colors and add engraving. Check your local carry laws."
+    "buyingTip": "The customizer lets you pick colors and add engraving. Check your local carry laws.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/1/12/Benchmade_folding_knife_with_S30V_steel.jpg",
+    "imageCredit": "Dirt Smurf via Wikimedia Commons (CC0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Benchmade_folding_knife_with_S30V_steel.jpg"
   },
   {
     "slug": "modretro-chromatic",
@@ -811,7 +826,10 @@
     ],
     "added": "2026-12-08",
     "whoFor": "The Linux tinkerer, the ham radio fan or the guy who's always wanted a cyberdeck.",
-    "buyingTip": "The kit doesn't always include the Raspberry Pi compute module, so check what's in the box before ordering."
+    "buyingTip": "The kit doesn't always include the Raspberry Pi compute module, so check what's in the box before ordering.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/c/c6/ClockworkPi_uConsole_in_Black.jpg",
+    "imageCredit": "Masahiko OHKUBO via Wikimedia Commons, CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:ClockworkPi_uConsole_in_Black.jpg"
   },
   {
     "slug": "chris-reeve-sebenza-31",
@@ -951,7 +969,10 @@
     ],
     "added": "2026-12-08",
     "whoFor": "The cigar smoker or the man who appreciates luxury objects he can use every day.",
-    "buyingTip": "Pair it with Dupont's matching gas refills. Engraving makes it a true heirloom."
+    "buyingTip": "Pair it with Dupont's matching gas refills. Engraving makes it a true heirloom.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/3/35/St_dupont_001.jpg",
+    "imageCredit": "Tontonflingueur via Wikimedia Commons, CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:St_dupont_001.jpg"
   },
   {
     "slug": "pressice-ice-ball-press",
@@ -1170,7 +1191,10 @@
     ],
     "added": "2026-12-08",
     "whoFor": "The engineer, the math nerd or the collector of mechanical marvels.",
-    "buyingTip": "Genuine Curtas are vintage collector items. Buy from a reputable dealer and look for the original case."
+    "buyingTip": "Genuine Curtas are vintage collector items. Buy from a reputable dealer and look for the original case.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/5/58/Curta_II_Mechanical_Calculator.JPG",
+    "imageCredit": "Oldsoft via Wikimedia Commons, CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Curta_II_Mechanical_Calculator.JPG"
   },
   {
     "slug": "portable-social-pong",

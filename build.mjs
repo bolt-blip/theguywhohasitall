@@ -407,7 +407,7 @@ for (const p of products) {
 <article class="wrap product">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="${catUrl(c)}">${esc(c.name)}</a> / <span>${esc(p.name)}</span></nav>
   <div class="product-grid">
-    <div class="product-media">${img}${p.image && p.imageCredit ? `<p class="credit">Photo: ${esc(p.imageCredit)}</p>` : ''}</div>
+    <div class="product-media">${img}${p.image && p.imageCredit ? `<p class="credit">Photo: ${p.imageCreditUrl ? `<a href="${esc(p.imageCreditUrl)}" rel="noopener" target="_blank">${esc(p.imageCredit)}</a>` : esc(p.imageCredit)}</p>` : ''}</div>
     <div class="product-info">
       <a class="eyebrow" href="${catUrl(c)}">${esc(c.name)}</a>
       <h1>${esc(p.name)}</h1>
