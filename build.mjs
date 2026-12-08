@@ -554,7 +554,7 @@ if (guides.length) {
 ${newsletter()}`;
   write('guides/index.html', layout({
     title: 'Gift guides for the man who has everything', canonical: '/guides/', body,
-    description: 'Gift guides for men who have everything: Christmas ideas, luxury picks, gifts under $200, and guides for tech guys, makers, knife collectors and outdoorsmen.',
+    description: 'Gift guides for men who have everything: Christmas ideas, luxury picks, gifts under $50 and $200, and guides for gamers, engineers, woodworkers, riders, hunters, whiskey lovers and more.',
     jsonld: [crumbs([['Home', '/'], ['Gift guides', '/guides/']]), {
       '@context': 'https://schema.org', '@type': 'ItemList', name: 'Gift guides',
       itemListElement: guides.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/guides/${g.slug}/`, name: g.title })),
