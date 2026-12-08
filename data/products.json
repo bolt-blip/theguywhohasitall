@@ -1853,5 +1853,216 @@
     "added": "2026-12-08",
     "whoFor": "The history buff, Cold War nerd or anyone who lived through 1989.",
     "buyingTip": "Buy only with a certificate of authenticity from a reputable seller. Larger painted pieces cost more and look better on display."
+  },
+  {
+    "slug": "vaonis-vespera-ii",
+    "name": "Vaonis Vespera II smart telescope",
+    "brand": "Vaonis",
+    "category": "nerd",
+    "price": 1349,
+    "why": "A telescope with no eyepiece that photographs galaxies and sends them to his phone.",
+    "description": "Set the Vespera II in the yard, pick a nebula or galaxy in the app, and it finds the target, tracks it across the sky and stacks exposures into a real deep-sky photo on his phone. There's nothing to align and no laptop.\n\nIt's designed in France and looks more like a piece of modern sculpture than a telescope.",
+    "specs": [
+      "50mm apochromatic optics, 250mm focal length",
+      "8.3MP Sony STARVIS 2 sensor",
+      "About 4 hours of battery, 25GB storage",
+      "Weighs about 11 lb"
+    ],
+    "links": [
+      {
+        "retailer": "Mile High Astro",
+        "url": "https://milehighastro.com/collections/sales-tax-override/products/vaonis-vespera-ii-smart-telescope",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The guy who has always meant to get into astronomy but never wanted to learn star charts and polar alignment.",
+    "buyingTip": "The tripod and USB-C charger are sold separately on some listings. Check what's in the box, and plan for a spot away from bright streetlights.",
+    "added": "2026-12-08",
+    "priceLabel": "$1,349"
+  },
+  {
+    "slug": "pentax-17-film-camera",
+    "name": "Pentax 17 half-frame film camera",
+    "brand": "Pentax",
+    "category": "desk-and-edc",
+    "price": 499.95,
+    "priceLabel": "$499.95",
+    "why": "The first new film camera from a major brand in about 20 years, with 72 shots per roll.",
+    "description": "The Pentax 17 shoots half-frame 35mm, so a 36-exposure roll gives 72 vertical photos. It has a real film advance lever, a rewind crank and zone focus, plus a built-in meter and auto exposure so the shots come out.\n\nIt's for the guy who owns every digital gadget and has never waited a week to see his photos.",
+    "specs": [
+      "Half-frame 35mm, 72 shots per 36-exposure roll",
+      "25mm f/3.5 lens (about 37mm equivalent)",
+      "Zone focus with macro, auto exposure, ISO 50-3200",
+      "About 290 g"
+    ],
+    "links": [
+      {
+        "retailer": "CineStill",
+        "url": "https://cinestillfilm.com/products/pentax-17-half-frame-35mm-film-camera",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The phone-photo guy who would enjoy slowing down, and anyone who misses the click of a film advance lever.",
+    "buyingTip": "Add a few rolls of 35mm film and a CR2 battery so he can shoot on day one. Stock comes and goes, so check availability.",
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "wazer-desktop-waterjet",
+    "name": "WAZER desktop waterjet cutter",
+    "brand": "WAZER",
+    "category": "workshop",
+    "price": 9999,
+    "why": "An abrasive waterjet that fits on a bench and cuts steel, glass, stone and tile.",
+    "description": "WAZER shrank an industrial waterjet down to a benchtop machine. It cuts parts from a CAD file in steel, aluminum, copper, glass, stone, tile and carbon fiber, with no heat, no warping and no fumes.\n\nIt cuts the materials a laser or a hobby CNC mill can't touch.",
+    "specs": [
+      "Cuts metal, glass, stone, tile and composites",
+      "Cold-cutting abrasive waterjet",
+      "Benchtop size, runs from CAD files",
+      "Standup and bundle versions available"
+    ],
+    "links": [
+      {
+        "retailer": "MatterHackers",
+        "url": "https://www.matterhackers.com/store/l/wazer-desktop-waterjet-cutter-machine",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The maker who already has the 3D printer, the laser and the CNC, and wants to cut steel and glass at home.",
+    "buyingTip": "It needs a water supply and drain nearby and uses garnet abrasive as it cuts. The starter bundle adds supplies and is worth the upgrade.",
+    "added": "2026-12-08",
+    "priceLabel": "$9,999"
+  },
+  {
+    "slug": "decent-de1-espresso",
+    "name": "Decent DE1 espresso machine",
+    "brand": "Decent Espresso",
+    "category": "bar-and-smoke",
+    "price": 3300,
+    "priceLabel": "~$3,300+",
+    "priceApprox": true,
+    "why": "An espresso machine with a tablet for a brain that graphs every shot live.",
+    "description": "The DE1 shows pressure, flow and temperature on a built-in tablet as each shot pulls, and it can follow recipes shared by champion baristas. Owners tune a shot the way a sim racer tunes a car.\n\nCoffee nerds call it an endgame machine. It's made by a small company in Hong Kong and sold direct.",
+    "specs": [
+      "Live pressure, flow and temperature graphs",
+      "Downloadable shot profiles",
+      "Several models (DE1PRO, DE1XL, DE1XXL)",
+      "110V and 220V versions"
+    ],
+    "links": [
+      {
+        "retailer": "Decent Espresso",
+        "url": "https://decentespresso.com/de1",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The coffee obsessive who already has the grinder, the scale and the pour-over, and wants to understand every shot.",
+    "buyingTip": "Prices vary by model, color and voltage. Make sure you choose 110V for the US. Pair it with a quality burr grinder, because the machine will expose a bad one.",
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "honda-motocompacto",
+    "name": "Honda Motocompacto",
+    "brand": "Honda",
+    "category": "garage-and-ride",
+    "price": 995,
+    "why": "Honda's electric scooter that folds into a suitcase-sized box for the trunk.",
+    "description": "The Motocompacto revives the cult 1980s Honda Motocompo. The seat, handlebars and footpegs fold into a flat white box with a carry handle, small enough for a car trunk or under a desk.\n\nIt does 15 mph with about 12 miles of range. Collectors buy it as much for the design as for the ride.",
+    "specs": [
+      "Top speed 15 mph",
+      "Range up to about 12 miles",
+      "Folds into a carry-able box",
+      "Charges from a standard outlet"
+    ],
+    "links": [
+      {
+        "retailer": "Honda",
+        "url": "https://motocompacto.honda.com",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The car guy or Honda fan who wants a last-mile ride from the parking garage, or just a great piece of design.",
+    "buyingTip": "Honda sells it direct and through Honda and Acura dealers, and some dealers mark it up. Compare with Honda's $995 MSRP before you buy. Check local rules for e-scooters too.",
+    "added": "2026-12-08",
+    "priceLabel": "$995"
+  },
+  {
+    "slug": "sweattent-sauna",
+    "name": "SweatTent portable wood-fired sauna",
+    "brand": "SweatTent",
+    "category": "outdoor",
+    "price": 1429,
+    "priceLabel": "$1,429+",
+    "why": "A real wood-fired sauna for six that sets up anywhere in about 15 minutes.",
+    "description": "The SweatTent is an insulated three-layer tent with a stainless wood stove and chimney. It sets up in the backyard, at camp or on a lakeshore, and it gets past 200°F.\n\nIt's a Nordic sauna that packs into a bag.",
+    "specs": [
+      "Fits up to 6 (Large) or 10 (XL)",
+      "Steel wood stove and chimney included",
+      "Reaches 200°F+",
+      "Sets up in about 15 minutes, by one person"
+    ],
+    "links": [
+      {
+        "retailer": "SweatTent",
+        "url": "https://sweattent.com/products/sweattent",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The cold-plunge, hot-sauna wellness guy, and anyone with a lake, a cabin or a big backyard.",
+    "buyingTip": "The Pro bundle adds a cedar bench and accessories. The stove is heavy, so plan the setup spot. Use it on a non-flammable surface, clear of trees, and check local fire rules.",
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "roman-coin-colosseum",
+    "name": "Genuine Roman coin in a Colosseum display",
+    "brand": "APMEX",
+    "category": "oddities",
+    "price": 27,
+    "priceLabel": "~$27",
+    "priceApprox": true,
+    "why": "A real 1,600-year-old Roman coin mounted in a model of the Colosseum.",
+    "description": "Each set holds a genuine bronze coin from the late Roman Empire (210 to 476 AD), set inside a scale model of the Colosseum with a display box and a certificate of authenticity.\n\nIt's ancient history he can hold, for less than the price of dinner.",
+    "specs": [
+      "Genuine Roman coin, 210-476 AD",
+      "About 18 mm",
+      "Colosseum scale-model display",
+      "Certificate of authenticity"
+    ],
+    "links": [
+      {
+        "retailer": "APMEX",
+        "url": "https://www.apmex.com/product/237422/treasures-of-the-colosseum-roman-imperial-coin-set",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The history buff, and anyone who needs a stocking stuffer with a real story.",
+    "buyingTip": "The exact emperor and coin vary, and each one is a surprise. Add a magnifier so he can read the inscription.",
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "restored-vintage-typewriter",
+    "name": "Restored vintage manual typewriter",
+    "brand": "Typewriters 101",
+    "category": "desk-and-edc",
+    "price": 300,
+    "priceLabel": "~$300–$700",
+    "priceApprox": true,
+    "why": "A serviced 1950s Olympia or Hermes that types like new, with no Wi-Fi and no notifications.",
+    "description": "Restorers clean, adjust and test classic portables like the 1950s Olympia SM3, which is often called the best portable typewriter ever made. Each one is fitted with a fresh ribbon and ready to type.\n\nIt makes one of the most satisfying sounds in the world.",
+    "specs": [
+      "Classic 1950s-60s portables",
+      "Serviced and tested",
+      "Usually comes with its original case",
+      "Each machine is one of a kind"
+    ],
+    "links": [
+      {
+        "retailer": "Typewriters 101",
+        "url": "https://www.typewriters101.com/store/",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The writer, letter-sender or analog romantic who would rather type a note than text it.",
+    "buyingTip": "Single machines sell fast, so shop the current stock. Pick a pica or elite typeface, and add a few spare ribbons.",
+    "added": "2026-12-08"
   }
 ]
