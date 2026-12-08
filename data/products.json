@@ -28,7 +28,7 @@
     "links": [
       {
         "retailer": "BUSY",
-        "url": "https://busy.bar",
+        "url": "https://busy.app/products/busy-bar",
         "affiliate": false
       }
     ],
@@ -46,7 +46,7 @@
     "links": [
       {
         "retailer": "Playdate",
-        "url": "https://play.date",
+        "url": "https://play.date/shop/",
         "affiliate": false
       }
     ],
@@ -64,7 +64,7 @@
     "links": [
       {
         "retailer": "Analogue",
-        "url": "https://analogue.co",
+        "url": "https://www.analogue.co/3d",
         "affiliate": false
       }
     ],
@@ -103,7 +103,7 @@
     "links": [
       {
         "retailer": "Hak5",
-        "url": "https://shop.hak5.org",
+        "url": "https://shop.hak5.org/collections/best-selling",
         "affiliate": false
       }
     ],
@@ -121,7 +121,7 @@
     "links": [
       {
         "retailer": "Makera",
-        "url": "https://global.makera.com/collections/machines",
+        "url": "https://www.makera.com/products/makera-z1-desktop-cnc",
         "affiliate": false
       }
     ],
@@ -141,7 +141,7 @@
     "links": [
       {
         "retailer": "Makera",
-        "url": "https://global.makera.com/collections/machines",
+        "url": "https://www.makera.com/products/carvera-air",
         "affiliate": false
       }
     ],
@@ -159,7 +159,7 @@
     "links": [
       {
         "retailer": "Makera",
-        "url": "https://global.makera.com/collections/machines",
+        "url": "https://www.makera.com/products/carvera",
         "affiliate": false
       }
     ],
@@ -274,7 +274,7 @@
     "links": [
       {
         "retailer": "CRKT",
-        "url": "https://www.crkt.com",
+        "url": "https://www.crkt.com/knives/folding",
         "affiliate": false
       }
     ],
@@ -327,12 +327,12 @@
     "links": [
       {
         "retailer": "Pyramyd AIR",
-        "url": "https://www.pyramydair.com",
+        "url": "https://www.pyramydair.com/best-pcp-rifles",
         "affiliate": false
       },
       {
         "retailer": "Air Gun Depot",
-        "url": "https://www.airgundepot.com",
+        "url": "https://www.airgundepot.com/pre-charged-pneumatic-air-rifles.html",
         "affiliate": false
       }
     ],
@@ -349,7 +349,7 @@
     "links": [
       {
         "retailer": "CenterPoint Archery",
-        "url": "https://www.centerpointarchery.com",
+        "url": "https://www.centerpointarchery.com/bows/crossbows",
         "affiliate": false
       }
     ],
@@ -366,7 +366,7 @@
     "links": [
       {
         "retailer": "Flaviar",
-        "url": "https://flaviar.com",
+        "url": "https://flaviar.com/pages/flaviar-black-membership",
         "affiliate": false
       }
     ],
@@ -462,7 +462,7 @@
     "links": [
       {
         "retailer": "SUPER73",
-        "url": "https://super73.com/products/super73-r-adventure-series-core",
+        "url": "https://super73.com/products/super73-r-adventure-series-se-legacy",
         "affiliate": false
       }
     ],
@@ -481,7 +481,7 @@
     "links": [
       {
         "retailer": "Fanatec",
-        "url": "https://fanatec.com",
+        "url": "https://www.fanatec.com/us/en/p/wheel-bases/cs_dd_us/clubsport-dd-us",
         "affiliate": false
       }
     ],
@@ -536,7 +536,7 @@
     "links": [
       {
         "retailer": "BioLite",
-        "url": "https://www.bioliteenergy.com",
+        "url": "https://www.bioliteenergy.com/products/firepit-plus",
         "affiliate": false
       }
     ],
@@ -555,7 +555,7 @@
     "links": [
       {
         "retailer": "Solo Stove",
-        "url": "https://www.solostove.com",
+        "url": "https://www.solostove.com/en-us/p/solo-stove-bonfire",
         "affiliate": false
       }
     ],
@@ -576,7 +576,7 @@
     "links": [
       {
         "retailer": "The Mysterious Package Company",
-        "url": "https://www.mysteriouspackage.com",
+        "url": "https://mysteriouspackage.com/collections/collection-new",
         "affiliate": false
       }
     ],
@@ -601,23 +601,6 @@
     "added": "2026-12-07"
   },
   {
-    "slug": "authentic-1950s-nixie-tube-clock",
-    "name": "Authentic 1950s Nixie tube clock",
-    "brand": "Hammacher Schlemmer",
-    "category": "oddities",
-    "price": null,
-    "why": "A clock built with real 1950s-era Nixie tubes. Retro-futuristic and totally unique.",
-    "description": "This Nixie clock uses authentic vintage tubes to display the time in glowing orange numerals. A conversation piece for any desk or shelf.",
-    "links": [
-      {
-        "retailer": "Hammacher Schlemmer",
-        "url": "https://www.hammacher.com/product/authentic-1950s-nixie-tube-clock",
-        "affiliate": false
-      }
-    ],
-    "added": "2026-12-07"
-  },
-  {
     "slug": "meteorite-specimen",
     "name": "A real meteorite",
     "brand": "Aerolite Meteorites",
@@ -630,7 +613,7 @@
     "links": [
       {
         "retailer": "Aerolite Meteorites",
-        "url": "https://aerolite.org",
+        "url": "https://aerolite.org/shop/iron-meteorites/",
         "affiliate": false
       }
     ],
@@ -639,19 +622,21 @@
   {
     "slug": "fossil-specimen",
     "name": "A genuine fossil",
-    "brand": "Fossil Farms",
+    "brand": "FossilEra",
     "category": "oddities",
-    "price": null,
+    "price": 50,
     "why": "A real dinosaur tooth, trilobite or ammonite for his shelf.",
-    "description": "Fossil Farms sells real fossils, from small shark teeth and trilobites to large display pieces, with descriptions of where each was found.",
+    "description": "FossilEra sells real fossils, from $3 trilobites and shark teeth to museum-grade display pieces, each photographed and labeled with where it was found.",
     "links": [
       {
-        "retailer": "Fossil Farms",
-        "url": "https://www.fossilfarms.com",
+        "retailer": "FossilEra",
+        "url": "https://www.fossilera.com/fossils-for-sale/trilobites",
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "priceLabel": "~$50–$7,500",
+    "priceApprox": true
   },
   {
     "slug": "benchmade-folder",
@@ -666,7 +651,7 @@
     "links": [
       {
         "retailer": "Benchmade",
-        "url": "https://www.benchmade.com",
+        "url": "https://www.benchmade.com/collections/bugout-family",
         "affiliate": false
       }
     ],
@@ -871,13 +856,13 @@
     "name": "Pressice ice ball press",
     "brand": "Pressice Barware",
     "category": "bar-and-smoke",
-    "price": 174.99,
+    "price": 199.99,
     "why": "A heavy metal press that melts a block of ice into a perfect sphere in under a minute.",
     "description": "He drops a block of ice into the press, and the weight and heat of the machined aluminum melt it into a perfect 58 mm sphere. It's mesmerizing to watch and makes a big, clear ice ball that melts slowly in whiskey.\n\nIt comes with a silicone mold for the ice blocks.",
     "links": [
       {
-        "retailer": "Brookstone",
-        "url": "https://www.brookstone.com/products/ice-ball-press",
+        "retailer": "Walmart (sold by Pressice)",
+        "url": "https://www.walmart.com/ip/Pressice-Barware-Ice-Ball-Press-Perfect-Spheres-Less-Minute-Includes-Anodized-Aluminum-Ice-Press-Drip-Tray-Ice-Mold-Made-US-Ice-Press-Silver/1355422151",
         "affiliate": false
       }
     ],
@@ -912,8 +897,8 @@
     "description": "Norbauer builds the Seneca in small batches in California, with a machined case and electro-capacitive switches tuned for a quiet, deep sound and no rattle.\n\nThere's usually a waitlist, which is part of the appeal.",
     "links": [
       {
-        "retailer": "Norbauer",
-        "url": "https://norbauer.com",
+        "retailer": "Norbauer & Co.",
+        "url": "https://norbauer.co/pages/the-seneca",
         "affiliate": false
       }
     ],
@@ -1047,8 +1032,8 @@
     "name": "Vintage Curta calculator",
     "brand": "Contina AG",
     "category": "oddities",
-    "price": 1500,
-    "priceLabel": "~$1,500+",
+    "price": 2400,
+    "priceLabel": "~$2,400+",
     "priceApprox": true,
     "why": "The 1950s \"math grenade\", a pocket mechanical calculator that collectors fight over.",
     "description": "The Curta was designed by Curt Herzstark, partly while he was held in a concentration camp, and made in Liechtenstein from 1948 to 1972. It adds, subtracts, multiplies and divides with a hand crank, and fits in a palm.\n\nGenuine Curtas are collector pieces. Prices vary with condition and case.",
