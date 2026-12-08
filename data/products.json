@@ -51,7 +51,10 @@
       }
     ],
     "featured": true,
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "imageSrc": "https://assets.play.date/media/Playdate%20Media%20Kit%204.0.zip",
+    "imageCredit": "Panic Playdate media kit",
+    "imageZipEntry": "__list__"
   },
   {
     "slug": "analogue-3d",
@@ -68,7 +71,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "imageSrc": "https://assets.analogue.co/press/1-Analogue%203D/3-Analogue%203D%20-Black%20black%20background.jpg",
+    "imageCredit": "Analogue press kit"
   },
   {
     "slug": "teenage-engineering-op-1-field",
@@ -691,7 +696,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "imageSrc": "https://assets.teenage.engineering/_img/6978c79d886e6158d2be9dd4_original.jpeg",
+    "imageCredit": "teenage engineering press images"
   },
   {
     "slug": "daylight-dc-1",
@@ -832,7 +839,10 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "imageSrc": "https://prusa.io/prusa-core-one-mediakit",
+    "imageCredit": "Prusa Research media kit",
+    "imageZipEntry": "__list__"
   },
   {
     "slug": "st-dupont-ligne-2",
