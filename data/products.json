@@ -362,7 +362,10 @@
     "featured": true,
     "added": "2026-12-07",
     "whoFor": "The history buff, the Viking enthusiast or the collector who wants a museum-grade piece, not a wall-hanger.",
-    "buyingTip": "It's made to order with a long wait. Print the order confirmation and give that as the gift."
+    "buyingTip": "It's made to order with a long wait. Print the order confirmation and give that as the gift.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/b/be/Albion_Dane_Medieval_Sword_6_(7310661682).jpg",
+    "imageCredit": "Søren Niedziella via Wikimedia Commons, CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Albion_Dane_Medieval_Sword_6_(7310661682).jpg"
   },
   {
     "slug": "pcp-air-rifle",
@@ -386,7 +389,10 @@
     ],
     "added": "2026-12-07",
     "whoFor": "The backyard target shooter or the guy who wants quiet pest control on his property.",
-    "buyingTip": "PCP rifles need a fill source: a hand pump, a tank or a compressor. Check state and local rules before buying."
+    "buyingTip": "PCP rifles need a fill source: a hand pump, a tank or a compressor. Check state and local rules before buying.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/d/db/Horhe_jager.jpg",
+    "imageCredit": "alexntor via Wikimedia Commons, CC BY 3.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Horhe_jager.jpg"
   },
   {
     "slug": "centerpoint-crossbow",
@@ -530,7 +536,10 @@
     ],
     "added": "2026-12-07",
     "whoFor": "The guy who loves motorcycle style but wants something easier to ride around town and on dirt roads.",
-    "buyingTip": "Check local e-bike rules and classes, and ask the dealer about assembly and delivery."
+    "buyingTip": "Check local e-bike rules and classes, and ask the dealer about assembly and delivery.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/8/84/Super73-R_Adventure_Electric_Bike.jpg",
+    "imageCredit": "TaurusEmerald via Wikimedia Commons, CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Super73-R_Adventure_Electric_Bike.jpg"
   },
   {
     "slug": "fanatec-sim-racing-wheel",
@@ -721,7 +730,10 @@
     "priceLabel": "~$50–$7,500",
     "priceApprox": true,
     "whoFor": "The dinosaur-obsessed, the science teacher or the collector of curiosities.",
-    "buyingTip": "Look for pieces that list where they were found. Small shark teeth and trilobites are great entry points."
+    "buyingTip": "Look for pieces that list where they were found. Small shark teeth and trilobites are great entry points.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Ceratarges_spinosus_fossil_trilobite_Maroc.jpg",
+    "imageCredit": "James St. John via Wikimedia Commons, CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ceratarges_spinosus_fossil_trilobite_Maroc.jpg"
   },
   {
     "slug": "benchmade-folder",
@@ -1150,7 +1162,10 @@
     ],
     "added": "2026-12-08",
     "whoFor": "The electronics hobbyist or engineer who wants a weekend project with a spectacular payoff.",
-    "buyingTip": "It's a soldering kit with real high voltage. Read oneTesla's safety guide, and make sure he's comfortable with electronics."
+    "buyingTip": "It's a soldering kit with real high voltage. Read oneTesla's safety guide, and make sure he's comfortable with electronics.",
+    "imageSrc": "https://upload.wikimedia.org/wikipedia/commons/e/e6/OneTeslaTS_DRSSTC_Tesla_Coil.jpg",
+    "imageCredit": "oneTesla via Wikimedia Commons, CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:OneTeslaTS_DRSSTC_Tesla_Coil.jpg"
   },
   {
     "slug": "sisyphus-table",
