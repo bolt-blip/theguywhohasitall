@@ -2064,5 +2064,161 @@
     "whoFor": "The writer, letter-sender or analog romantic who would rather type a note than text it.",
     "buyingTip": "Single machines sell fast, so shop the current stock. Pick a pica or elite typeface, and add a few spare ribbons.",
     "added": "2026-12-08"
+  },
+  {
+    "slug": "tungsten-cube",
+    "name": "1-inch tungsten cube",
+    "brand": "Midwest Tungsten",
+    "category": "oddities",
+    "price": 149.99,
+    "priceLabel": "$149.99",
+    "why": "A one-inch cube that weighs as much as a can of soup. Picking it up feels wrong every time.",
+    "description": "Tungsten is almost as dense as gold, so this small polished cube weighs about two-thirds of a pound. Everyone who picks it up does a double take.\n\nIt started as an internet joke and became a cult desk object, the fidget nobody can put down.",
+    "specs": [
+      "1 inch (25.4 mm) solid tungsten",
+      "Weighs about 0.66 lb (300 g)",
+      "Larger sizes available, up to 7 inches"
+    ],
+    "links": [
+      {
+        "retailer": "Midwest Tungsten",
+        "url": "https://www.tungsten.com/products/tungsten-cube",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The engineer, the science nerd, or anyone who likes having something on the desk that makes visitors ask \"why is that so heavy?\"",
+    "buyingTip": "The 1-inch size is the classic. The 1.5-inch weighs a full kilogram but costs much more. Get it engraved with the element symbol for the full effect.",
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "himitsu-bako-puzzle-box",
+    "name": "Japanese himitsu-bako puzzle box",
+    "brand": "Art of Play",
+    "category": "desk-and-edc",
+    "price": 75,
+    "why": "A handmade Japanese box with no lid that only opens after a secret sequence of moves.",
+    "description": "Himitsu-bako are secret boxes from Hakone, Japan, covered in yosegi wood marquetry. There's no visible lid or latch. It opens only after the right sequence of sliding panels, from 10 to 18 moves depending on the version.\n\nIt makes a great gift box for a second gift, a note or a key.",
+    "specs": [
+      "Handmade in Hakone, Japan",
+      "Yosegi wood marquetry",
+      "10, 14 or 18 move versions",
+      "Small (Mame) size"
+    ],
+    "links": [
+      {
+        "retailer": "Art of Play",
+        "url": "https://www.artofplay.com/products/himitsu-bako-puzzle-box-mame",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The puzzle lover, and anyone who enjoys a beautiful handmade object with a secret.",
+    "buyingTip": "Hide something small inside before you wrap it, like a note, cash or a key to the real gift. The 14-move version is a good middle ground.",
+    "added": "2026-12-08",
+    "priceLabel": "$75"
+  },
+  {
+    "slug": "tinytv-2",
+    "name": "TinyTV 2",
+    "brand": "TinyCircuits",
+    "category": "nerd",
+    "price": 59.95,
+    "priceLabel": "$59.95",
+    "why": "A working retro TV with a 1-inch screen, real knobs and a tiny remote.",
+    "description": "The TinyTV 2 is a fully working miniature television. It has channel and volume knobs and comes with a tiny remote. Load his favorite old shows, movies or home videos over USB-C and it plays them nonstop on the shelf.\n\nIt's made in Ohio by TinyCircuits.",
+    "specs": [
+      "1-inch IPS screen, 216×135",
+      "Working channel and volume knobs",
+      "Tiny remote included",
+      "Load your own MP4 videos over USB-C"
+    ],
+    "links": [
+      {
+        "retailer": "TinyCircuits",
+        "url": "https://tinycircuits.com/products/tinytv-2",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The retro TV nostalgic, the desk-gadget collector, or the guy who still quotes old sitcoms.",
+    "buyingTip": "Preload it with his favorite show or family videos before you wrap it, using TinyCircuits' free converter. There's also an even smaller TinyTV Mini at the same price.",
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "walnut-gramophone-speaker",
+    "name": "Walnut gramophone phone speaker",
+    "brand": "Uncommon Goods",
+    "category": "desk-and-edc",
+    "price": 100,
+    "why": "A carved walnut gramophone horn that amplifies a phone with no power at all.",
+    "description": "This speaker is a gramophone horn handcrafted from North American walnut. Drop a phone in the slot and the shape of the horn amplifies the sound, with no Bluetooth, no batteries and no cords.\n\nIt's a beautiful object that happens to play music.",
+    "specs": [
+      "Handcrafted walnut",
+      "Passive acoustic amplification",
+      "No power, no Bluetooth",
+      "About 9 inches tall"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/acoustic-gramophone-amplifying-speaker",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The vinyl lover, the woodworking admirer, or the guy who plays music from his phone at his desk all day.",
+    "buyingTip": "It's made for background music, not room-filling volume. Check that his phone fits the slot, especially with a thick case.",
+    "added": "2026-12-08",
+    "priceLabel": "$100"
+  },
+  {
+    "slug": "thunderbird-atlatl",
+    "name": "Thunderbird atlatl starter set",
+    "brand": "Thunderbird Atlatl",
+    "category": "weapons",
+    "price": 145,
+    "priceLabel": "~$145",
+    "priceApprox": true,
+    "why": "The prehistoric spear-thrower, handmade in New York, that whips a 6-foot dart across a field.",
+    "description": "The atlatl came before the bow and arrow: a throwing stick that hooks onto a long dart and launches it with far more speed than an arm alone. Thunderbird Atlatl has handmade them in Candor, New York, since 1990.\n\nA starter set comes with an atlatl and three darts. It's a backyard sport most people have never tried.",
+    "specs": [
+      "Handmade in Candor, NY",
+      "Starter set: one atlatl and 3 darts",
+      "Several models, from beginner to hunting",
+      "5- and 6-foot darts"
+    ],
+    "links": [
+      {
+        "retailer": "Thunderbird Atlatl",
+        "url": "https://www.thunderbirdatlatl.com/shop",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The archer, the history buff, or the guy with a big backyard who has already tried everything else.",
+    "buyingTip": "The Kanakadea is the easiest model to learn on, and the Catatonk is the all-around pick. Throw in a big open field with a safe backstop, and check local rules for hunting.",
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "colorado-boomerang",
+    "name": "Handmade returning boomerang",
+    "brand": "Colorado Boomerangs",
+    "category": "outdoor",
+    "price": 42.95,
+    "priceLabel": "$42.95",
+    "why": "A real wooden boomerang, handmade in Colorado, that actually comes back.",
+    "description": "Colorado Boomerangs' Delicate Arch is a handmade, airbrushed wooden boomerang weighted for a 50-yard flight. Most guys have thrown a toy that never returns. This one does, every time once he gets the throw down.",
+    "specs": [
+      "Handmade in Colorado",
+      "About a 50-yard flight path",
+      "Tip weights add range",
+      "Right- and left-handed versions"
+    ],
+    "links": [
+      {
+        "retailer": "Colorado Boomerangs",
+        "url": "https://boomerangs.com/collections/usa/products/delicate-arch-boomerang",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The outdoorsy guy, the dad at the park, or anyone who loved throwing things as a kid.",
+    "buyingTip": "Choose right- or left-handed to match his throwing arm. He'll need an open field the size of a football field, with no people and not much wind.",
+    "added": "2026-12-08"
   }
 ]

@@ -274,6 +274,10 @@
           {
             "slug": "roman-coin-colosseum",
             "note": "A real Roman coin, about $27, with a certificate of authenticity."
+          },
+          {
+            "slug": "himitsu-bako-puzzle-box",
+            "note": "Hide a second gift inside a Japanese puzzle box."
           }
         ]
       },
@@ -414,6 +418,10 @@
           {
             "slug": "roman-coin-colosseum",
             "note": "A genuine Roman coin from a big dealer that keeps stock on hand."
+          },
+          {
+            "slug": "tinytv-2",
+            "note": "A 1-inch working TV from a small Ohio maker with plenty of stock."
           }
         ]
       },
@@ -505,6 +513,14 @@
           {
             "slug": "chili-pepper-mill",
             "note": "Fresh-ground chili heat, right over the plate."
+          },
+          {
+            "slug": "himitsu-bako-puzzle-box",
+            "note": "A handmade Japanese secret box that opens only with the right sequence of moves."
+          },
+          {
+            "slug": "tinytv-2",
+            "note": "A working TV with a 1-inch screen and real knobs."
           }
         ]
       },
@@ -550,6 +566,18 @@
           {
             "slug": "pressice-ice-ball-press",
             "note": "Perfect ice spheres from a heavy metal press, right around $200."
+          },
+          {
+            "slug": "tungsten-cube",
+            "note": "A one-inch cube that weighs like a brick. The desk fidget everyone picks up."
+          },
+          {
+            "slug": "walnut-gramophone-speaker",
+            "note": "A walnut gramophone horn that amplifies his phone with no power at all."
+          },
+          {
+            "slug": "thunderbird-atlatl",
+            "note": "A handmade prehistoric spear-thrower for the backyard."
           }
         ]
       }
@@ -700,6 +728,10 @@
           {
             "slug": "vaonis-vespera-ii",
             "note": "A smart telescope that photographs galaxies to his phone, with no star charts needed."
+          },
+          {
+            "slug": "tinytv-2",
+            "note": "A tiny working retro TV. Load it with his favorite show."
           }
         ]
       },
@@ -975,6 +1007,10 @@
           {
             "slug": "sweattent-sauna",
             "note": "A six-person wood-fired sauna that sets up in 15 minutes."
+          },
+          {
+            "slug": "colorado-boomerang",
+            "note": "A real returning boomerang for the park or the beach."
           }
         ]
       }
@@ -1064,6 +1100,10 @@
           {
             "slug": "new-west-knifeworks-g-fusion-chef",
             "note": "For the host who also runs the kitchen. Handmade in America, with a handle that looks like art."
+          },
+          {
+            "slug": "walnut-gramophone-speaker",
+            "note": "Music for the bar cart from a carved walnut horn, no Bluetooth needed."
           }
         ]
       }
@@ -1133,6 +1173,10 @@
           {
             "slug": "aged-and-ore-neat-traveler",
             "note": "A travel whiskey glass for the guy who's always on the road."
+          },
+          {
+            "slug": "colorado-boomerang",
+            "note": "A handmade Colorado boomerang that actually comes back."
           }
         ]
       }
@@ -1352,6 +1396,10 @@
           {
             "slug": "restored-vintage-typewriter",
             "note": "A restored manual typewriter, the most satisfying analog machine he will ever own."
+          },
+          {
+            "slug": "tungsten-cube",
+            "note": "A tiny cube of tungsten so dense it feels fake."
           }
         ]
       },
@@ -1428,6 +1476,10 @@
           {
             "slug": "restored-vintage-typewriter",
             "note": "A 1950s Olympia: hundreds of precision parts that still work perfectly."
+          },
+          {
+            "slug": "tungsten-cube",
+            "note": "Pure density on the desk: 0.66 lb in one cubic inch."
           }
         ]
       },
@@ -1491,6 +1543,10 @@
           {
             "slug": "centerpoint-crossbow",
             "note": "Crossbows for target practice and hunting season, at a range of prices."
+          },
+          {
+            "slug": "thunderbird-atlatl",
+            "note": "The spear-thrower that came before the bow. Handmade in New York."
           }
         ]
       },
