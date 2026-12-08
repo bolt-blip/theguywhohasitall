@@ -1179,5 +1179,27 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "slug": "artisan-root-beer-kit",
+    "name": "Make-your-own artisan root beer kit",
+    "brand": "Uncommon Goods",
+    "category": "bar-and-smoke",
+    "price": 35,
+    "why": "He brews his own small-batch root beer from real sarsaparilla, birch bark and ginger root.",
+    "description": "This Florida-made kit has everything he needs to make about four liters of old-fashioned root beer from botanicals like sarsaparilla, birch bark, ginger root and juniper. He can mix the syrup into seltzer for instant soda, or bottle it with yeast and let it carbonate naturally.\n\nA QR code links to a how-to video.",
+    "specs": [
+      "Makes about 4 liters",
+      "Bottling kit and yeast included",
+      "Made in the USA"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/make-your-own-artisan-root-beer-kit",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
