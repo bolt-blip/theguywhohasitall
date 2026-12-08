@@ -1067,5 +1067,28 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "slug": "pizza-axe",
+    "name": "Pizza Axe",
+    "brand": "Uncommon Goods",
+    "category": "oddities",
+    "price": 58,
+    "why": "A pizza cutter shaped like a battle axe, for the guy who wants to split his slices like firewood.",
+    "description": "The Pizza Axe has a stainless-steel blade on an acacia wood handle, and it rocks through a whole pie in one chop. It also works on quesadillas and vegetables.\n\nIt comes with a sheath, so it can hang on the wall next to the pizza oven between uses.",
+    "specs": [
+      "Stainless-steel blade, acacia wood handle",
+      "8.4 x 5.1 inches",
+      "Includes a faux-leather sheath",
+      "Hand wash"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/pizza-axe",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
