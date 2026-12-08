@@ -177,3 +177,4 @@ p{margin:0}
 .foot-guides{font-size:13px}
 @media (max-width:640px){.pick{grid-template-columns:1fr}.pick-media .art{min-height:160px}.pick .card-foot{flex-wrap:wrap}}
 @media (max-width:640px){.guide-intro p{font-size:17px}}
+.credit{margin-top:8px;font-size:12px;color:var(--dim)}

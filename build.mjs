@@ -40,6 +40,11 @@ const guidesFor = (p) => guides.filter((g) => guidePicks(g).includes(p));
 const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const latest = (...ds) => ds.filter(Boolean).sort().pop();
 
+// Press-kit photos downloaded by fetch-images.mjs
+for (const p of products) {
+  if (!p.image && fs.existsSync(path.join(root, 'public/img/products', `${p.slug}.webp`))) p.image = `/img/products/${p.slug}.webp`;
+}
+
 // ---------- helpers ----------
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const priceText = (p) => p.priceLabel || money(p.price);
@@ -343,7 +348,7 @@ for (const p of products) {
 <article class="wrap product">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="${catUrl(c)}">${esc(c.name)}</a> / <span>${esc(p.name)}</span></nav>
   <div class="product-grid">
-    <div class="product-media">${img}</div>
+    <div class="product-media">${img}${p.image && p.imageCredit ? `<p class="credit">Photo: ${esc(p.imageCredit)}</p>` : ''}</div>
     <div class="product-info">
       <a class="eyebrow" href="${catUrl(c)}">${esc(c.name)}</a>
       <h1>${esc(p.name)}</h1>
