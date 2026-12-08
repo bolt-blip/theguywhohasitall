@@ -15,7 +15,9 @@
       }
     ],
     "featured": true,
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The tinkerer, the IT guy or the one who reads hacker forums for fun. If he likes knowing how the invisible signals around him work, this will become his favorite toy.",
+    "buyingTip": "Buy from the official Flipper store or an authorized reseller; knockoffs exist. Add-on boards like the Wi-Fi dev board make a good second gift."
   },
   {
     "slug": "busy-bar",
@@ -33,7 +35,9 @@
       }
     ],
     "featured": true,
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The guy who works from home and keeps getting interrupted on calls, or anyone with a carefully styled desk setup.",
+    "buyingTip": "It's from a small team and ships in batches, so check the current shipping estimate before ordering for a date."
   },
   {
     "slug": "playdate",
@@ -54,7 +58,9 @@
     "added": "2026-12-07",
     "imageSrc": "https://assets.play.date/media/Playdate%20Media%20Kit%204.0.zip",
     "imageCredit": "Panic Playdate media kit",
-    "imageZipEntry": "Playdate photos/Playdate-1\\.png$"
+    "imageZipEntry": "Playdate photos/Playdate-1\\.png$",
+    "whoFor": "The gamer who's bored of big-budget games, the design nerd, or the dad who'll end up sharing it with the kids.",
+    "buyingTip": "It ships with a season of games that unlock weekly. The matching cover and stereo dock are good add-ons."
   },
   {
     "slug": "analogue-3d",
@@ -73,7 +79,9 @@
     ],
     "added": "2026-12-07",
     "imageSrc": "https://assets.analogue.co/press/1-Analogue%203D/3-Analogue%203D%20-Black%20black%20background.jpg",
-    "imageCredit": "Analogue press kit"
+    "imageCredit": "Analogue press kit",
+    "whoFor": "The guy who grew up on Mario 64 and GoldenEye and still has his cartridges in a box somewhere.",
+    "buyingTip": "It plays original cartridges only, so check that he still has them, or pair it with a couple of classics. Stock sells out often."
   },
   {
     "slug": "teenage-engineering-op-1-field",
@@ -93,7 +101,9 @@
     ],
     "added": "2026-12-07",
     "imageSrc": "https://assets.teenage.engineering/_img/6294d419c14df3000431f0c8_original.jpeg",
-    "imageCredit": "teenage engineering press images"
+    "imageCredit": "teenage engineering press images",
+    "whoFor": "The musician, the producer, or the design obsessive who appreciates beautiful hardware even if he never plays a note.",
+    "buyingTip": "It's a serious instrument with a learning curve. If he's new to music gear, the EP-133 is a cheaper way into the same world."
   },
   {
     "slug": "hak5-security-tools",
@@ -112,7 +122,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "Someone who works in IT, cybersecurity or penetration testing, or is studying to.",
+    "buyingTip": "These are for testing networks you own or have permission to test. The USB Rubber Ducky is the easiest starting point."
   },
   {
     "slug": "makera-z1-desktop-cnc",
@@ -132,7 +144,9 @@
     ],
     "featured": true,
     "added": "2026-12-07",
-    "heroPick": true
+    "heroPick": true,
+    "whoFor": "The maker who already has a 3D printer and wants to work in real wood and metal, or the woodworker who wants perfect signs and inlays.",
+    "buyingTip": "He'll need a little desk space and some patience to learn CAM software. Makera's tutorials make the first projects easy."
   },
   {
     "slug": "makera-carvera-air",
@@ -150,7 +164,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The maker who's ready for a more capable CNC and hates stopping jobs to change bits by hand.",
+    "buyingTip": "Factor in end mills and stock material. Buying a starter bit set with it saves a second order."
   },
   {
     "slug": "makera-carvera",
@@ -168,7 +184,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The serious hobbyist or small-shop owner who makes parts in aluminum, brass and hardwood.",
+    "buyingTip": "It's a big machine for a desk, so measure the space and check his power and dust setup first."
   },
   {
     "slug": "bambu-lab-h2d",
@@ -190,7 +208,9 @@
     "featured": true,
     "added": "2026-12-07",
     "imageSrc": "https://mma.prnewswire.com/media/2698650/image_5033398_13941377.jpg",
-    "imageCredit": "Bambu Lab press release (PR Newswire)"
+    "imageCredit": "Bambu Lab press release (PR Newswire)",
+    "whoFor": "The fixer, the gadget guy or the dad who wants to print replacement parts and toys on demand.",
+    "buyingTip": "Add a few spools of filament in his favorite colors. The laser module is an add-on, so check which bundle you're buying."
   },
   {
     "slug": "xtool-f2-ultra",
@@ -210,7 +230,9 @@
     ],
     "added": "2026-12-07",
     "imageSrc": "https://mma.prnewswire.com/media/2726530/xTool_F2_Ultra___The_Most_Powerful_Dual_Laser_Al.jpg",
-    "imageCredit": "xTool press release (PR Newswire)"
+    "imageCredit": "xTool press release (PR Newswire)",
+    "whoFor": "The guy who loves personalizing things: engraved tools, leather goods, cutting boards and gifts for everyone else.",
+    "buyingTip": "Lasers need ventilation and eye safety. Check what accessories come in the bundle before ordering."
   },
   {
     "slug": "montana-knife-co-speedgoat-2",
@@ -228,7 +250,9 @@
       }
     ],
     "featured": true,
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The hunter, backpacker or knife guy who appreciates something light, sharp and hard to get.",
+    "buyingTip": "MKC sells in timed drops that sell out fast. Follow their release schedule and be ready to check out quickly."
   },
   {
     "slug": "hinderer-xm-18",
@@ -245,7 +269,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The serious knife collector or the guy who wants one tough folder that lasts forever.",
+    "buyingTip": "Hinderer releases are limited. Authorized dealers get stock in waves, so check a few before paying collector prices."
   },
   {
     "slug": "buck-110-custom",
@@ -264,7 +290,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The traditionalist who loves classic American gear, or anyone you want to give something personal and engraved.",
+    "buyingTip": "Custom builds take time to make and ship, so order early. Upgrades like premium steels and handles add to the price."
   },
   {
     "slug": "crkt-folding-knives",
@@ -283,7 +311,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The guy who carries a knife every day, or a new collector who wants clever designs without spending much.",
+    "buyingTip": "Look at models designed with well-known custom makers; they're the most interesting. Check your local carry laws."
   },
   {
     "slug": "new-west-knifeworks-g-fusion-chef",
@@ -300,7 +330,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The guy who cooks for friends and family and takes his kitchen tools seriously.",
+    "buyingTip": "Pick the handle color he'd like on display. A good knife deserves a magnetic strip or block to protect the edge."
   },
   {
     "slug": "albion-the-dane-sword",
@@ -319,7 +351,9 @@
       }
     ],
     "featured": true,
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The history buff, the Viking enthusiast or the collector who wants a museum-grade piece, not a wall-hanger.",
+    "buyingTip": "It's made to order with a long wait. Print the order confirmation and give that as the gift."
   },
   {
     "slug": "pcp-air-rifle",
@@ -341,7 +375,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The backyard target shooter or the guy who wants quiet pest control on his property.",
+    "buyingTip": "PCP rifles need a fill source: a hand pump, a tank or a compressor. Check state and local rules before buying."
   },
   {
     "slug": "centerpoint-crossbow",
@@ -358,7 +394,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The hunter or target shooter who wants a powerful, accurate setup without a traditional bow's learning curve.",
+    "buyingTip": "Check your state's hunting rules for crossbows, and add a target and bolts so he can shoot on day one."
   },
   {
     "slug": "flaviar-membership",
@@ -375,7 +413,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The whiskey and spirits fan who's tried the usual bottles and wants to discover new ones. Recipients must be 21 or older.",
+    "buyingTip": "Gift memberships make a great last-minute gift because nothing has to ship before the holiday."
   },
   {
     "slug": "aged-and-ore-neat-traveler",
@@ -394,7 +434,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The whiskey guy who travels for work and refuses to drink from hotel plastic cups.",
+    "buyingTip": "Pair it with a bottle he hasn't tried, or a small flask, for a complete travel kit."
   },
   {
     "slug": "grovemade-desk-shelf",
@@ -413,7 +455,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The guy who's proud of his desk setup, or the remote worker who needs to tidy up.",
+    "buyingTip": "Measure his monitor stand and desk depth, and pick walnut or maple to match his desk."
   },
   {
     "slug": "tactile-turn-bolt-action-pen",
@@ -432,7 +476,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The guy who takes notes all day, fidgets in meetings or appreciates precision machining.",
+    "buyingTip": "It takes common refills, so pick his favorite ink. Engraving options make it even more personal."
   },
   {
     "slug": "onewheel-gt-s-series",
@@ -452,7 +498,9 @@
     "featured": true,
     "added": "2026-12-07",
     "imageSrc": "https://mma.prnewswire.com/media/2451152/Onewheel_Recurve.jpg",
-    "imageCredit": "Future Motion press release, GT S-Series Rally Edition (PR Newswire)"
+    "imageCredit": "Future Motion press release, GT S-Series Rally Edition (PR Newswire)",
+    "whoFor": "The snowboarder, surfer or skater who wants that feeling year-round on pavement and trails.",
+    "buyingTip": "Add a helmet and pads. The first rides take a little practice, so give him a quiet street or park to learn."
   },
   {
     "slug": "super73-r-adventure",
@@ -471,7 +519,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The guy who loves motorcycle style but wants something easier to ride around town and on dirt roads.",
+    "buyingTip": "Check local e-bike rules and classes, and ask the dealer about assembly and delivery."
   },
   {
     "slug": "fanatec-sim-racing-wheel",
@@ -490,7 +540,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The F1 or racing-game fan who's still using a controller or a cheap wheel.",
+    "buyingTip": "Make sure the wheel base supports his platform: PC, PlayStation or Xbox. A sturdy desk mount or cockpit is a must for direct drive."
   },
   {
     "slug": "ooni-karu-2-pro",
@@ -509,7 +561,9 @@
     ],
     "added": "2026-12-07",
     "imageSrc": "https://mma.prnewswire.com/media/2520794/Ooni_Pizza_Ovens.jpg",
-    "imageCredit": "Ooni press release (PR Newswire)"
+    "imageCredit": "Ooni press release (PR Newswire)",
+    "whoFor": "The backyard cook, the host, or the guy who's been talking about making Neapolitan pizza for years.",
+    "buyingTip": "Add a pizza peel, an infrared thermometer and a cover. The gas burner is a separate accessory."
   },
   {
     "slug": "snow-peak-takibi-fire-grill",
@@ -526,7 +580,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The camper or backyard fire lover who appreciates beautifully engineered gear.",
+    "buyingTip": "The grill bridge and grate are sold separately in some sizes, so check what's included."
   },
   {
     "slug": "biolite-firepit-plus",
@@ -545,7 +601,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The backyard host who loves a fire but hates smoky clothes.",
+    "buyingTip": "It burns wood or charcoal. Add a cover and a bag of hardwood to make it a complete gift."
   },
   {
     "slug": "solo-stove-bonfire",
@@ -566,7 +624,9 @@
     ],
     "added": "2026-12-07",
     "imageSrc": "https://mma.prnewswire.com/media/1869501/Solo_Stove_1.jpg",
-    "imageCredit": "Solo Stove press release (PR Newswire)"
+    "imageCredit": "Solo Stove press release (PR Newswire)",
+    "whoFor": "The backyard fire lover or camper who wants a cleaner-burning fire pit.",
+    "buyingTip": "A stand protects the deck or grass underneath, and a lid makes it easy to put out."
   },
   {
     "slug": "mysterious-package-company",
@@ -586,7 +646,9 @@
       }
     ],
     "featured": true,
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The puzzle lover, the horror and sci-fi fan, or anyone who seems impossible to surprise.",
+    "buyingTip": "Experiences arrive over days or weeks, so check the timeline if you want it to start on a specific date."
   },
   {
     "slug": "handmade-nixie-tube-clock",
@@ -603,7 +665,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The engineer, the retro-tech fan or the guy with a carefully curated desk.",
+    "buyingTip": "Each is handmade, so check the current lead time before ordering for a date."
   },
   {
     "slug": "meteorite-specimen",
@@ -622,7 +686,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "whoFor": "The space nerd, the collector or the guy who has a shelf of interesting objects.",
+    "buyingTip": "Buy from a dealer that offers a certificate of authenticity, and add a small display stand or case."
   },
   {
     "slug": "fossil-specimen",
@@ -641,7 +707,9 @@
     ],
     "added": "2026-12-07",
     "priceLabel": "~$50–$7,500",
-    "priceApprox": true
+    "priceApprox": true,
+    "whoFor": "The dinosaur-obsessed, the science teacher or the collector of curiosities.",
+    "buyingTip": "Look for pieces that list where they were found. Small shark teeth and trilobites are great entry points."
   },
   {
     "slug": "benchmade-folder",
@@ -661,7 +729,9 @@
       }
     ],
     "added": "2026-12-07",
-    "restricted": true
+    "restricted": true,
+    "whoFor": "The everyday-carry guy who wants a premium American-made knife he'll use daily.",
+    "buyingTip": "The customizer lets you pick colors and add engraving. Check your local carry laws."
   },
   {
     "slug": "modretro-chromatic",
@@ -679,7 +749,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The guy who grew up on Pokémon Red and Tetris and still has a box of Game Boy cartridges.",
+    "buyingTip": "It plays original Game Boy and Game Boy Color cartridges. If his are long gone, pair it with a couple of classics."
   },
   {
     "slug": "teenage-engineering-ep-133",
@@ -698,7 +770,9 @@
     ],
     "added": "2026-12-08",
     "imageSrc": "https://assets.teenage.engineering/_img/6978c79d886e6158d2be9dd4_original.jpeg",
-    "imageCredit": "teenage engineering press images"
+    "imageCredit": "teenage engineering press images",
+    "whoFor": "The aspiring producer, the music lover who's never made a beat, or the guy who loves beautiful little gadgets.",
+    "buyingTip": "It runs on AAA batteries, so throw in rechargeables. It's an easier start than the OP-1."
   },
   {
     "slug": "daylight-dc-1",
@@ -715,7 +789,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The heavy reader, the outdoor worker or the guy trying to cut back on screen glare and blue light at night.",
+    "buyingTip": "It often sells out, so check stock and shipping times before ordering for a date."
   },
   {
     "slug": "clockworkpi-uconsole",
@@ -733,7 +809,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The Linux tinkerer, the ham radio fan or the guy who's always wanted a cyberdeck.",
+    "buyingTip": "The kit doesn't always include the Raspberry Pi compute module, so check what's in the box before ordering."
   },
   {
     "slug": "chris-reeve-sebenza-31",
@@ -751,7 +829,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The knife collector or the everyday-carry guy who wants the one folder he'll keep for life.",
+    "buyingTip": "Pick between the small and large size based on his hands and carry habits. Check your local carry laws."
   },
   {
     "slug": "bear-super-kodiak",
@@ -769,7 +849,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The traditional archer, the bowhunter or the guy who wants a beautiful bow on the wall.",
+    "buyingTip": "Draw weight matters: ask a pro shop or pick a lighter weight if he's not used to traditional bows. Check state archery rules."
   },
   {
     "slug": "umarex-hammer",
@@ -787,7 +869,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The experienced air gunner or hunter who wants big-bore power on compressed air.",
+    "buyingTip": "It needs a high-pressure fill source. Some states and cities regulate big-bore air guns, so check local laws first."
   },
   {
     "slug": "shaper-origin",
@@ -804,7 +888,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The woodworker who wants CNC precision without a giant machine, or the maker who builds furniture and signs.",
+    "buyingTip": "It needs Shaper's tape on the workpiece and a dust extractor; check which bundle includes them."
   },
   {
     "slug": "lie-nielsen-no-4",
@@ -821,7 +907,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The hand-tool woodworker, or the power-tool guy who's curious about the quieter side of the craft.",
+    "buyingTip": "It arrives sharp and tuned. A honing guide and a sharpening stone keep it that way."
   },
   {
     "slug": "prusa-core-one",
@@ -842,7 +930,9 @@
     "added": "2026-12-08",
     "imageSrc": "https://prusa.io/prusa-core-one-mediakit",
     "imageCredit": "Prusa Research media kit",
-    "imageZipEntry": "Media Kit \\(1\\)\\.jpg$"
+    "imageZipEntry": "Media Kit \\(1\\)\\.jpg$",
+    "whoFor": "The maker who wants to understand and tweak his machine, and values open-source hardware and great support.",
+    "buyingTip": "The kit is cheaper and a fun build weekend; the assembled version is ready to print out of the box."
   },
   {
     "slug": "st-dupont-ligne-2",
@@ -859,7 +949,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The cigar smoker or the man who appreciates luxury objects he can use every day.",
+    "buyingTip": "Pair it with Dupont's matching gas refills. Engraving makes it a true heirloom."
   },
   {
     "slug": "pressice-ice-ball-press",
@@ -876,7 +968,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The whiskey and cocktail guy who loves a bit of theater behind the bar.",
+    "buyingTip": "Make clear ice blocks with a directional freezing mold for the best-looking spheres."
   },
   {
     "slug": "stundenglass-gravity-infuser",
@@ -893,7 +987,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The hookah fan or the host who wants a showpiece for the patio. For adults 21 and over.",
+    "buyingTip": "Check your local laws, and pick up the accessories kit for extra bowls and hoses."
   },
   {
     "slug": "norbauer-seneca",
@@ -912,7 +1008,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The keyboard enthusiast, the writer or the developer who's spent years chasing the perfect typing feel.",
+    "buyingTip": "Built in small batches with a waitlist, so this is a gift to order early and announce with a card."
   },
   {
     "slug": "ruroc-atlas-4",
@@ -930,7 +1028,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The motorcycle rider who wants a helmet that stands out as much as his bike does.",
+    "buyingTip": "Fit is everything with helmets. Check Ruroc's sizing guide or get his head measurement first."
   },
   {
     "slug": "sur-ron-light-bee-x",
@@ -949,7 +1049,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The dirt biker, mountain biker or guy with land and trails to explore.",
+    "buyingTip": "It's for off-road use in most states. Budget for gear and check local trail rules."
   },
   {
     "slug": "stark-varg-ex",
@@ -966,7 +1068,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The serious off-road rider who wants the most advanced electric enduro bike available.",
+    "buyingTip": "Work with a dealer on setup and registration, and check where it can be ridden in your area."
   },
   {
     "slug": "oru-bay-st",
@@ -983,7 +1087,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The paddler with no room for a kayak, or the outdoorsman who wants to explore lakes on a whim.",
+    "buyingTip": "Add a paddle and life jacket if he doesn't have them; they're sold separately."
   },
   {
     "slug": "gransfors-small-forest-axe",
@@ -1000,7 +1106,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The camper, the bushcrafter or the guy who appreciates traditional craftsmanship.",
+    "buyingTip": "It comes sharp and with a leather sheath. A small whetstone keeps the edge keen."
   },
   {
     "slug": "onetesla-ts",
@@ -1017,7 +1125,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The electronics hobbyist or engineer who wants a weekend project with a spectacular payoff.",
+    "buyingTip": "It's a soldering kit with real high voltage. Read oneTesla's safety guide, and make sure he's comfortable with electronics."
   },
   {
     "slug": "sisyphus-table",
@@ -1035,7 +1145,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The design lover, the guy with a modern living room, or anyone who stares at screensavers a little too long.",
+    "buyingTip": "Pick the size and wood finish to fit his space. Lead times vary, so order early."
   },
   {
     "slug": "curta-calculator",
@@ -1054,7 +1166,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The engineer, the math nerd or the collector of mechanical marvels.",
+    "buyingTip": "Genuine Curtas are vintage collector items. Buy from a reputable dealer and look for the original case."
   },
   {
     "slug": "portable-social-pong",
@@ -1076,7 +1190,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The host, the tailgater or the guy who'd love a classier version of a party classic.",
+    "buyingTip": "Add a set of reusable cups and balls, and it's ready for the first party."
   },
   {
     "slug": "pizza-axe",
@@ -1099,7 +1215,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The pizza night dad, the backyard oven owner or anyone with a love of medieval things.",
+    "buyingTip": "Pair it with the Ooni pizza oven for a gift he'll talk about all year."
   },
   {
     "slug": "purest-cup-pour-over",
@@ -1122,7 +1240,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The coffee snob who brews by hand every morning and hates the taste of paper filters.",
+    "buyingTip": "It's glass, so add a good bag of beans from a local roaster to round it out."
   },
   {
     "slug": "wooden-lawn-bowling-set",
@@ -1144,7 +1264,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The family guy, the tailgater or the host who wants a new backyard game.",
+    "buyingTip": "Works on grass, sand and smooth floors, which makes it a year-round game."
   },
   {
     "slug": "industrial-drink-dispenser",
@@ -1166,7 +1288,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The home bar owner who wants a statement piece, or the whiskey lover with a favorite bottle.",
+    "buyingTip": "Each is handmade, so check the delivery time, and pick a bottle to go with it."
   },
   {
     "slug": "nitro-cold-brew-machine",
@@ -1188,7 +1312,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The coffee lover who buys nitro cold brew every day, or the host who wants a fun new drinks gadget.",
+    "buyingTip": "It works with store-bought or homemade cold brew, so add a cold brew pitcher or a bag of coarse-ground beans."
   },
   {
     "slug": "artisan-root-beer-kit",
@@ -1210,7 +1336,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The home brewer, the cook, or the guy who loves old-fashioned sodas.",
+    "buyingTip": "Brewing takes a few days for natural carbonation, so give it with time to spare."
   },
   {
     "slug": "campfire-beer-caramelizer",
@@ -1233,7 +1361,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The camper, the craft beer fan or the guy who's always looking for a new fire-pit trick.",
+    "buyingTip": "Bocks, stouts and other dark beers work best, so add a six-pack."
   },
   {
     "slug": "celestial-tide-dial",
@@ -1257,7 +1387,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The sailor, the fisherman, the history buff or the guy who loves beautiful instruments.",
+    "buyingTip": "The larger version adds a star-dial for telling time at night, which makes it a better display piece."
   },
   {
     "slug": "stone-drink-dispenser",
@@ -1279,7 +1411,9 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The whiskey or wine lover who wants a one-of-a-kind centerpiece for his bar.",
+    "buyingTip": "It's handmade from heavy granite, so allow time for making and shipping."
   },
   {
     "slug": "chili-pepper-mill",
@@ -1301,6 +1435,8 @@
         "affiliate": false
       }
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "whoFor": "The hot sauce fan, the cook or the guy who puts chili flakes on everything.",
+    "buyingTip": "Add a bag of good dried chilies, like Calabrian or chipotle, so he can use it right away."
   }
 ]

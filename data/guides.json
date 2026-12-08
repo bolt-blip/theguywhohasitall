@@ -188,6 +188,24 @@
         "heading": "How to shop for the man who has everything",
         "text": "Start with his obsession, not his age or job. A guy who already owns the mainstream version of everything still gets excited about the niche version of the thing he loves.\n\nLook for scarcity. Waiting lists, small-batch drops and made-to-order items are hard to buy on impulse, which is exactly why he won't already have them.\n\nWhen in doubt, give an experience in a box. A mystery story, a spirits membership or a fossil with a story behind it beats another gadget that will end up in a drawer."
       }
+    ],
+    "faq": [
+      {
+        "q": "What do you get a man who has everything?",
+        "a": "Skip the mainstream and go niche: cult gadgets, small-batch knives, maker tools, rare spirits or a one-of-a-kind object like a meteorite or a Nixie clock. Start with his main hobby and find the enthusiast version of it."
+      },
+      {
+        "q": "What is a good gift for a man who doesn't want anything?",
+        "a": "An experience or something consumable: a spirits membership, a mailed mystery story, or a kit he builds himself. They don't add clutter, and he'll remember them."
+      },
+      {
+        "q": "How much should I spend on a man who has everything?",
+        "a": "Thoughtful beats expensive. We have great picks under $50 and under $200, and big-ticket ideas if you want to go all in."
+      },
+      {
+        "q": "Where do you find unique gifts for men?",
+        "a": "Small makers, enthusiast brands and specialist shops rather than big-box stores. Every product on this site links straight to the brand or a specialist seller."
+      }
     ]
   },
   {
@@ -267,7 +285,7 @@
       },
       {
         "heading": "Gifts that keep arriving after Christmas",
-        "text": "Perfect if you're late, or if you want the surprise to last into the new year.",
+        "text": "Perfect if you're late, or if you want the surprise to last into the new year. More ideas in our last-minute Christmas gifts guide.",
         "picks": [
           {
             "slug": "mysterious-package-company",
@@ -288,6 +306,134 @@
       {
         "heading": "Don't miss the shipping cutoffs",
         "text": "Small makers often stop guaranteeing Christmas delivery in mid-December, and popular items like the Analogue 3D and Montana Knife Company drops can sell out without warning. If you see something you love on this list, order it now and check the seller's holiday shipping page.\n\nRunning late? Memberships, made-to-order items and mailed experiences make great gifts even if they arrive after the 25th. Print the confirmation, put it in a card and let the surprise continue."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a good Christmas gift for a man who has everything?",
+        "a": "Something he has never seen before: a cult gadget like Playdate or Flipper Zero, a made-to-order knife or sword, a backyard pizza oven, or a mystery that arrives by mail."
+      },
+      {
+        "q": "What can I give him if I'm running out of time?",
+        "a": "Memberships and made-to-order gifts work even if they arrive after Christmas. See our last-minute Christmas gifts guide for picks that don't need to ship."
+      },
+      {
+        "q": "What are good Christmas stocking stuffers for men?",
+        "a": "A titanium pen, a travel whiskey glass, a small meteorite fragment or a clever pocketknife all fit in a stocking and feel special."
+      }
+    ]
+  },
+  {
+    "slug": "last-minute-christmas-gifts-for-men",
+    "title": "Last-minute Christmas gifts for men who have everything",
+    "seoTitle": "Last-Minute Christmas Gifts for Men Who Have Everything",
+    "description": "Running out of time? Last-minute Christmas gifts for the man who has everything: memberships and experiences that don't need to ship, small finds that ship fast, and big gifts to announce with a card.",
+    "kicker": "Holiday 2026",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "intro": "It's December, the shipping cutoffs are coming, and you still have nothing for the guy who has everything. Don't panic, and don't grab a gift card.\n\nThere are three ways to win at the last minute: give something that doesn't need to ship at all, pick a small find from a seller that still has time, or order something big and announce it with a card on Christmas morning. Here are our favorites for each. Always check the seller's delivery estimate at checkout before you count on a date.",
+    "sections": [
+      {
+        "heading": "Gifts that don't need to arrive by Christmas",
+        "text": "Memberships, experiences and made-to-order pieces make perfect last-minute gifts. Print the confirmation, put it in a card, and the surprise keeps going after the holidays.",
+        "picks": [
+          {
+            "slug": "flaviar-membership",
+            "note": "A rare-spirits membership he can start right away. Nothing has to ship before the 25th. For adults 21+."
+          },
+          {
+            "slug": "mysterious-package-company",
+            "note": "A story that unfolds through his mailbox over days or weeks. Tell him to watch the mail in January."
+          },
+          {
+            "slug": "buck-110-custom",
+            "note": "Design his custom Buck 110 together. Print the design and put it under the tree."
+          },
+          {
+            "slug": "albion-the-dane-sword",
+            "note": "A made-to-order Viking sword with a long wait. Wrap the order confirmation in a long box for maximum effect."
+          },
+          {
+            "slug": "norbauer-seneca",
+            "note": "A small-batch keyboard with a waitlist. The card that says it's coming is half the fun."
+          }
+        ]
+      },
+      {
+        "heading": "Small finds that are easy to get in time",
+        "text": "Smaller items from sellers with stock on hand are the safest bet this late. Check the delivery estimate at checkout.",
+        "picks": [
+          {
+            "slug": "pizza-axe",
+            "note": "A battle-axe pizza cutter. Instant laugh, actually useful."
+          },
+          {
+            "slug": "campfire-beer-caramelizer",
+            "note": "The hot-poker beer trick for the fire pit or fireplace."
+          },
+          {
+            "slug": "chili-pepper-mill",
+            "note": "Fresh-ground chili heat for the guy who puts it on everything."
+          },
+          {
+            "slug": "artisan-root-beer-kit",
+            "note": "A fun project for the slow week between Christmas and New Year's."
+          },
+          {
+            "slug": "tactile-turn-bolt-action-pen",
+            "note": "Machined titanium that fits in a stocking."
+          },
+          {
+            "slug": "aged-and-ore-neat-traveler",
+            "note": "A travel whiskey glass for the guy flying home for the holidays."
+          },
+          {
+            "slug": "meteorite-specimen",
+            "note": "A small authenticated meteorite. A stocking stuffer he'll never forget."
+          }
+        ]
+      },
+      {
+        "heading": "Big gifts to announce with a card",
+        "text": "If the big one won't arrive in time, wrap a photo of it with a note. Plenty of guys love the anticipation.",
+        "picks": [
+          {
+            "slug": "onewheel-gt-s-series",
+            "note": "He'll be riding it the moment the weather breaks."
+          },
+          {
+            "slug": "ooni-karu-2-pro",
+            "note": "Announce it on Christmas Eve and plan the first pizza night together."
+          },
+          {
+            "slug": "makera-z1-desktop-cnc",
+            "note": "A desktop CNC mill. Promise him a garage project to start the new year."
+          },
+          {
+            "slug": "sisyphus-table",
+            "note": "Kinetic sand-art furniture. A gorgeous photo to wrap while it's made."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "heading": "Last-minute shopping tips",
+        "text": "Check the delivery estimate at checkout, not the product page; it's the one sellers actually stand behind. Many small makers stop guaranteeing Christmas delivery in mid-December.\n\nIf something won't arrive in time, print a photo or the order confirmation and put it in a card. It's still a great gift, and he gets a second surprise when it shows up."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What can I get a man who has everything at the last minute?",
+        "a": "Give something that doesn't need to ship, like a spirits membership or a mail-based mystery experience, or order a made-to-order piece and wrap the confirmation. Small items from sellers with stock on hand are also safe if the checkout delivery date works."
+      },
+      {
+        "q": "Is it OK to give a gift that arrives after Christmas?",
+        "a": "Yes. Wrap a photo or the order confirmation with a note. For memberships and made-to-order gifts, that's normal, and the anticipation is part of the fun."
+      },
+      {
+        "q": "When do I need to order to get gifts by Christmas?",
+        "a": "It depends on the seller and shipping method. Check the delivery estimate at checkout, and order as early as you can. Small makers often stop guaranteeing Christmas delivery in mid-December."
       }
     ]
   },
