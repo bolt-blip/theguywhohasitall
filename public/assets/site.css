@@ -218,3 +218,5 @@ p{margin:0}
 .reg-mark .reg-err{width:100%;margin:0;font-size:14px}
 .reg-own{margin-top:24px}.reg-own .btn-outline{background:none;color:var(--brass);cursor:pointer;font:inherit}
 .linkish{background:none;border:0;padding:0;color:var(--brass);font:inherit;text-decoration:underline;cursor:pointer}
+.reg-item button.on[data-v=nope],.reg-mark button.on[data-v=nope]{border-color:#9A6B6B;color:#D19A9A}
+.reg-item{flex-wrap:wrap}
