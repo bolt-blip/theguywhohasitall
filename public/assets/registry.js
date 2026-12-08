@@ -104,7 +104,7 @@
     $('.reg-who').textContent = `${mine.name || 'Your list'} · ${fmt(me)}`;
     $('.reg-count').textContent = `${vals.filter((v) => v === 'want').length} wanted, ${vals.filter((v) => v === 'have').length} owned`;
     const shown = items.filter((it) => filter === 'all' || marks[it.s] === filter);
-    $('.reg-items').innerHTML = shown.map((it) => `<li class="reg-item">${thumb(it)}<div><a href="/p/${it.s}/">${esc(it.n)}</a><small>${esc(it.c)}</small></div>
+    $('[data-step=list] .reg-items').innerHTML = shown.map((it) => `<li class="reg-item">${thumb(it)}<div><a href="/p/${it.s}/">${esc(it.n)}</a><small>${esc(it.c)}</small></div>
       <button data-s="${it.s}" data-v="have" class="${marks[it.s] === 'have' ? 'on' : ''}" aria-pressed="${marks[it.s] === 'have'}">Has it</button>
       <button data-s="${it.s}" data-v="want" class="${marks[it.s] === 'want' ? 'on' : ''}" aria-pressed="${marks[it.s] === 'want'}">Want it</button></li>`).join('') || '<li class="muted">Nothing here yet.</li>';
   }
@@ -130,7 +130,7 @@
     if (!valid(d)) return err(f, 'Enter a 10-digit US or Canada number.');
     err(f, ''); openMine(d, f.first.value.trim());
   });
-  $('.reg-items').addEventListener('click', (e) => {
+  $('[data-step=list] .reg-items').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-s]'); if (!b) return;
     const m = mine.marks;
     if (m[b.dataset.s] === b.dataset.v) delete m[b.dataset.s]; else m[b.dataset.s] = b.dataset.v;
@@ -154,8 +154,8 @@
     out.innerHTML = '<p class="muted">Looking…</p>';
     let l;
     try { l = await load(d); } catch { out.innerHTML = '<p class="note">Couldn\'t reach the lists right now. Try again in a minute.</p>'; return; }
-    out.innerHTML = l && Object.keys(l.marks).length ? listHtml(l)
-      : `<p class="note">No list for ${fmt(d)} yet. Send him <a href="/list/">this page</a> so he can make one. Until then, <a href="/gifts/">browse every find</a>.</p>`;
+    out.innerHTML = l && Object.keys(l.marks).length ? listHtml(l) + `<p class="reg-own"><button class="btn-outline" data-edit>This is my list: edit it</button></p>`
+      : `<p class="note">No list for ${fmt(d)} yet. If it's your number, <button class="linkish" data-edit>start your list</button>.<br>Otherwise, send him <a href="/list/">this page</a> so he can make one. Until then, <a href="/gifts/">browse every find</a>.</p>`;
   }
   $('[data-step=lookup]').addEventListener('submit', (e) => {
     e.preventDefault();
@@ -164,6 +164,13 @@
     err(e.target, ''); lookup(d);
   });
 
-  if (params.get('add')) { switchTab('mine'); const d = myNumber(); if (d) openMine(d); }
-  else if (myNumber()) openMine(myNumber());
+  $('.reg-result').addEventListener('click', (e) => {
+    if (!e.target.closest('[data-edit]')) return;
+    const d = digits($('[data-step=lookup] [name=phone]').value);
+    switchTab('mine'); openMine(d); window.scrollTo({ top: $('.reg-tabs').offsetTop - 20, behavior: 'smooth' });
+  });
+
+  // Returning visitors (number saved in this browser) land straight on their editable list.
+  if (params.get('add') || params.get('edit') !== null || myNumber()) switchTab('mine');
+  if (myNumber()) openMine(myNumber());
 })();

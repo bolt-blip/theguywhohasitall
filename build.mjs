@@ -593,7 +593,7 @@ write('list/index.html', layout({
   <p class="lede">He marks what he already owns and what he wants. You look him up by phone number before you buy.</p>
   <div class="chips reg-tabs" role="tablist">
     <button class="chip on" data-tab="find" role="tab" aria-selected="true">Look someone up</button>
-    <button class="chip" data-tab="mine" role="tab" aria-selected="false">Make my list</button>
+    <button class="chip" data-tab="mine" role="tab" aria-selected="false">Make or edit my list</button>
   </div>
   <div class="reg-panel" data-panel="find">
     <form class="reg-step" data-step="lookup">
@@ -605,13 +605,13 @@ write('list/index.html', layout({
   </div>
   <div class="reg-panel" data-panel="mine" hidden>
     <form class="reg-step" data-step="phone">
-      <h2>Make your list</h2>
-      <p class="muted">Your number is how people find your list. We don't text you, call you or share it. Anyone who knows your number can see the list.</p>
+      <h2>Make or edit your list</h2>
+      <p class="muted"><strong>Already made one?</strong> Enter the same number to open it and change it. Your number is how people find your list. We don't text you, call you or share it. Anyone who knows your number can see the list.</p>
       <div class="reg-row"><input name="first" placeholder="First name" maxlength="30" autocomplete="given-name"><input name="phone" type="tel" placeholder="(555) 555-0123" required autocomplete="tel"><button class="btn">Open my list</button></div>
     </form>
     <div class="reg-step" data-step="list" hidden>
       <div class="reg-bar">
-        <p><strong class="reg-who"></strong> · <span class="reg-count"></span></p>
+        <p><strong class="reg-who"></strong> · <span class="reg-count"></span><br><span class="muted small">Tap Has it or Want it to change your list. Changes save automatically.</span></p>
         <button class="btn-ghost" data-switch>Use a different number</button>
       </div>
       <p class="reg-err reg-save-msg" hidden>Some changes didn't save. Reload the page and try again.</p>

@@ -216,3 +216,5 @@ p{margin:0}
 .reg-mark button.on[data-v=want]{border-color:var(--brass);color:var(--brass)}
 .reg-mark button.on[data-v=have]{border-color:#6FA77A;color:#8CC497}
 .reg-mark .reg-err{width:100%;margin:0;font-size:14px}
+.reg-own{margin-top:24px}.reg-own .btn-outline{background:none;color:var(--brass);cursor:pointer;font:inherit}
+.linkish{background:none;border:0;padding:0;color:var(--brass);font:inherit;text-decoration:underline;cursor:pointer}
