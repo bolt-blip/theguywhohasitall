@@ -1270,5 +1270,27 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "slug": "chili-pepper-mill",
+    "name": "Chili pepper mill",
+    "brand": "Uncommon Goods",
+    "category": "bar-and-smoke",
+    "price": 40,
+    "why": "A spice mill built for whole dried chilies, so he can grind fresh heat right over the plate.",
+    "description": "Regular pepper mills choke on dried chilies. This one uses etched stainless-steel blades that slice them instead of crushing, which keeps the flavor and texture. It also handles ginger, pink peppercorns and coriander.\n\nThe glass body shows what's inside, and the handle is acacia wood.",
+    "specs": [
+      "Etched stainless-steel blades",
+      "Borosilicate glass and acacia wood",
+      "About 8.7 inches tall"
+    ],
+    "links": [
+      {
+        "retailer": "Uncommon Goods",
+        "url": "https://www.uncommongoods.com/product/chili-pepper-mill",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
