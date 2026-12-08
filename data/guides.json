@@ -52,7 +52,6 @@
         "heading": "For his bar and smoke time",
         "picks": [
           { "slug": "flaviar-membership", "note": "Rare and small-batch spirits he's never tried, delivered all year. For adults 21+." },
-          { "slug": "humboldt-humidor", "note": "A handsome humidor that keeps his cigars perfect for years." },
           { "slug": "aged-and-ore-neat-traveler", "note": "A packable tasting glass so he never drinks good whiskey from a hotel cup again." },
           { "slug": "new-west-knifeworks-g-fusion-chef", "note": "A handmade chef's knife with a handle that looks like art. For the guy who cooks for the crowd." }
         ]
@@ -167,7 +166,6 @@
           { "slug": "flipper-zero", "note": "The most fun gadget you can buy for under $200, full stop." },
           { "slug": "hak5-security-tools", "note": "Real pro gear for the guy in IT or cybersecurity. He'll know exactly what it is." },
           { "slug": "benchmade-folder", "note": "A premium American-made pocketknife. Entry models sit right around this budget." },
-          { "slug": "humboldt-humidor", "note": "Handsome desktop humidors start in this range." },
           { "slug": "mysterious-package-company", "note": "Many of their mailed story experiences start around $100." }
         ]
       }
