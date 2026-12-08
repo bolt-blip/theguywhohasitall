@@ -75,6 +75,9 @@ const makeTitle = (title) => {
 };
 const absUrl = (u) => (!u ? null : u.startsWith('http') ? u : site.url + u);
 
+// Raw verification snippets (affiliate networks etc.) placed on the homepage only; delete the file once verified.
+const homeVerify = fs.existsSync(path.join(root, 'data/verify/homepage.html')) ? fs.readFileSync(path.join(root, 'data/verify/homepage.html'), 'utf8') : '';
+
 function layout({ title, description, canonical, body, noindex = false, jsonld = [], ogType = 'website', image, article }) {
   const fullTitle = makeTitle(title);
   const url = site.url + canonical;
@@ -89,6 +92,7 @@ function layout({ title, description, canonical, body, noindex = false, jsonld =
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
 <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}">
+${canonical === '/' ? homeVerify : ''}
 ${site.googleVerification ? `<meta name="google-site-verification" content="${esc(site.googleVerification)}">` : ''}
 ${site.bingVerification ? `<meta name="msvalidate.01" content="${esc(site.bingVerification)}">` : ''}
 <meta property="og:type" content="${ogType}">
