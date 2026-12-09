@@ -1826,7 +1826,10 @@
     ],
     "added": "2026-12-08",
     "whoFor": "The camper or overlander who has done every kind of tent except one in the trees.",
-    "buyingTip": "He needs three healthy trees spaced the right distance apart. Check Tentsile's tree-spacing guide before a trip."
+    "buyingTip": "He needs three healthy trees spaced the right distance apart. Check Tentsile's tree-spacing guide before a trip.",
+    "imageSrc": "https://www.tentsile.com/cdn/shop/products/StingrayPerspectiveTailOpen.jpg",
+    "imageCredit": "Image: Tentsile",
+    "imageCreditUrl": "https://www.tentsile.com/products/stingray-3-person-tree-tent-3-1"
   },
   {
     "slug": "lift5-efoil",
