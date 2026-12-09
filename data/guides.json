@@ -1198,6 +1198,10 @@
           {
             "slug": "streetwise-heat-pepper-launcher",
             "note": "A CO2 pepper-round launcher for less-lethal home defense. Check your local laws."
+          },
+          {
+            "slug": "lesmart-floating-golf-green",
+            "note": "A floating golf green for pool parties."
           }
         ]
       }
@@ -1683,6 +1687,10 @@
           {
             "slug": "big-sky-golf-pong",
             "note": "A pong-style putting game for the lawn."
+          },
+          {
+            "slug": "lesmart-floating-golf-green",
+            "note": "A floating putting green for the pool. Chip from the deck."
           }
         ]
       }
