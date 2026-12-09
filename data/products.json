@@ -2390,5 +2390,31 @@
     "added": "2026-12-09",
     "whoFor": "The golfer who practices putting in the office, or the host who always has a yard game going.",
     "buyingTip": "Putters and balls aren't included, so bring two putters for head-to-head play. Use it on a flat surface, because a bumpy lawn throws off the roll."
+  },
+  {
+    "slug": "lesmart-floating-golf-green",
+    "name": "Lesmart floating golf green for the pool",
+    "brand": "Lesmart",
+    "category": "outdoor",
+    "price": 129.99,
+    "priceLabel": "$129.99+",
+    "why": "A putting green that floats in the pool. Chip from the deck and try to stick it on the island.",
+    "description": "Lesmart's floating green is a foam island topped with real-feel turf, with a cup and flags, that floats in the pool. A separate tee mat sits on the deck. Chip foam or floating balls onto the green and try to hole out without getting wet.\n\nIt's a pool party and a short-game practice session in one.",
+    "specs": [
+      "Floating green 24×35 in (35×47 in also available)",
+      "Includes tee mat, 2 flags, cup and 5 balls",
+      "Non-slip EVA turf",
+      "Floats in a pool or pond"
+    ],
+    "links": [
+      {
+        "retailer": "Lesmart",
+        "url": "https://lesmartgolf.com/products/lesmart-floating-golf-green-for-poolperfect-golf-gifts",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-09",
+    "whoFor": "The golfer with a pool, and anyone who hosts the summer cookouts.",
+    "buyingTip": "Use floating or foam balls, because regular golf balls sink. The larger 35×47 in green is easier to hit for casual players."
   }
 ]
