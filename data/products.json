@@ -2390,5 +2390,32 @@
     "added": "2026-12-09",
     "whoFor": "The golfer who practices putting in the office, or the host who always has a yard game going.",
     "buyingTip": "Putters and balls aren't included, so bring two putters for head-to-head play. Use it on a flat surface, because a bumpy lawn throws off the roll."
+  },
+  {
+    "slug": "miniot-wheel-3",
+    "name": "Miniot Wheel 3 vertical turntable",
+    "brand": "Miniot",
+    "category": "nerd",
+    "price": 3443,
+    "priceLabel": "~$3,443",
+    "priceApprox": true,
+    "why": "A record player that hangs on the wall and plays vinyl from behind, read by light instead of a needle.",
+    "description": "The Wheel 3 from Dutch maker Miniot plays the record upright, from the back. The tonearm is hidden inside, so from the front you only see the album spinning. An optical sensor reads the groove instead of a conventional cartridge, and there's a built-in preamp and a side slider for volume.\n\nIt can stand on a shelf, lie flat or mount on the wall like a piece of art. It's the turntable people stop and stare at.",
+    "specs": [
+      "Plays upright, flat or wall-mounted",
+      "Optical pickup with the tonearm hidden inside",
+      "Built-in preamp, line and headphone outputs",
+      "33⅓ and 45 rpm, LPs, singles and 10-inch records"
+    ],
+    "links": [
+      {
+        "retailer": "Miniot",
+        "url": "https://miniot.com/products/wheel-3-preorder",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-09",
+    "whoFor": "The vinyl collector who has the classic turntables, or the design lover who wants the record itself to be the art.",
+    "buyingTip": "It's priced in euros (€3,400) and ships from the Netherlands, so the US price depends on the exchange rate plus any import fees. Check the current shipping estimate before ordering for a date."
   }
 ]
