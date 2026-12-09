@@ -453,11 +453,15 @@ ${regLive ? regScripts(false) : ''}`;
   if (p.price != null && !p.priceApprox && !p.priceLabel?.includes('–') && links[0]) {
     productLd.offers = { '@type': 'Offer', price: Number(p.price).toFixed(2), priceCurrency: 'USD', url: links[0].url, seller: { '@type': 'Organization', name: links[0].retailer } };
   }
+  // Google's Product snippet and Merchant listing reports need both an offer and an image.
+  // We are a guide, not the seller, so only emit Product markup when we can supply both;
+  // otherwise the page keeps its breadcrumb and FAQ markup only.
+  const emitProduct = !!(productLd.offers && productLd.image);
   const pTitle = `${p.name}: gift idea for the man who has everything`;
   write(`p/${p.slug}/index.html`, layout({
     title: pTitle.length <= 65 ? pTitle : `${p.name} gift idea`,
     description: `${p.why}${priceText(p) ? ` ${priceText(p)}.` : ''}`, canonical: prodUrl(p), body, noindex: !!p.placeholder, image: p.image,
-    jsonld: [crumbs([['Home', '/'], [c.name, catUrl(c)], [p.name, prodUrl(p)]]), productLd, ...(faqs.length ? [faqLd(faqs)] : [])],
+    jsonld: [crumbs([['Home', '/'], [c.name, catUrl(c)], [p.name, prodUrl(p)]]), ...(emitProduct ? [productLd] : []), ...(faqs.length ? [faqLd(faqs)] : [])],
   }));
   if (!p.placeholder) urls.push([prodUrl(p), p.updated || p.added]);
 }
