@@ -1329,8 +1329,8 @@
             "note": "A waterproof jacket woven with real copper. Nobody else at the party has one."
           },
           {
-            "slug": "miniot-wheel-3",
-            "note": "A wall-hung turntable that plays vinyl from behind. Hi-fi as art."
+            "slug": "gramovox-floating-record",
+            "note": "A turntable that plays the record standing up, speakers built in. Hi-fi as art."
           }
         ]
       }
@@ -1436,8 +1436,8 @@
             "note": "The first new film camera from a big brand in decades. Analog, on purpose."
           },
           {
-            "slug": "miniot-wheel-3",
-            "note": "A record player with an optical pickup and a hidden tonearm."
+            "slug": "gramovox-floating-record",
+            "note": "A vertical record player with a carbon-fiber tonearm and built-in speakers."
           }
         ]
       }
