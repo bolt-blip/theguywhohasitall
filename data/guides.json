@@ -1327,6 +1327,10 @@
           {
             "slug": "vollebak-full-metal-jacket-copper",
             "note": "A waterproof jacket woven with real copper. Nobody else at the party has one."
+          },
+          {
+            "slug": "miniot-wheel-3",
+            "note": "A wall-hung turntable that plays vinyl from behind. Hi-fi as art."
           }
         ]
       }
@@ -1430,6 +1434,10 @@
           {
             "slug": "pentax-17-film-camera",
             "note": "The first new film camera from a big brand in decades. Analog, on purpose."
+          },
+          {
+            "slug": "miniot-wheel-3",
+            "note": "A record player with an optical pickup and a hidden tonearm."
           }
         ]
       }
