@@ -1129,6 +1129,10 @@
           {
             "slug": "tinytv-2",
             "note": "A working TV with a 1-inch screen and real knobs."
+          },
+          {
+            "slug": "big-sky-golf-pong",
+            "note": "A putting-green take on pong for the backyard or the office."
           }
         ]
       },
@@ -1667,6 +1671,10 @@
           {
             "slug": "perimeter-trip-alarm-6-pack",
             "note": "Tripwire alarms that fire a blank when something walks into camp."
+          },
+          {
+            "slug": "big-sky-golf-pong",
+            "note": "A pong-style putting game for the lawn."
           }
         ]
       }
@@ -1768,6 +1776,10 @@
           {
             "slug": "walnut-gramophone-speaker",
             "note": "Music for the bar cart from a carved walnut horn, no Bluetooth needed."
+          },
+          {
+            "slug": "big-sky-golf-pong",
+            "note": "Beer pong on a putting green. Sink a putt to close a cup."
           }
         ]
       }

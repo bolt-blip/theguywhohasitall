@@ -2364,5 +2364,31 @@
     "added": "2026-12-08",
     "whoFor": "The homeowner, rural property owner or camper who wants a less-lethal option without buying a firearm.",
     "buyingTip": "Pepper launchers are restricted in some states and cities, and California needs a compliant version with no pepper rounds. Check local laws before buying, and practice with the rubber rounds."
+  },
+  {
+    "slug": "big-sky-golf-pong",
+    "name": "Big Sky Golf Pong (Green)",
+    "brand": "Big Sky Company",
+    "category": "outdoor",
+    "price": 69.99,
+    "priceLabel": "$69.99",
+    "why": "Beer pong meets the putting green: sink a putt to knock out your opponent's cup.",
+    "description": "Golf Pong is an 8-foot putting mat with six holes at each end. Players take turns putting at the other side's holes, and every putt that drops covers a cup. The first to sink all six wins.\n\nIt rolls out on the lawn, the patio or the living room floor, and it turns any party into a golf tournament.",
+    "specs": [
+      "About 100 × 19 in putting mat",
+      "12 holes, 6 per side, with cup covers",
+      "Indoor or outdoor",
+      "Putters and balls not included"
+    ],
+    "links": [
+      {
+        "retailer": "Target",
+        "url": "https://www.target.com/p/big-sky-company-golf-pong-green/-/A-92869944",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-09",
+    "whoFor": "The golfer who practices putting in the office, or the host who always has a yard game going.",
+    "buyingTip": "Putters and balls aren't included, so bring two putters for head-to-head play. Use it on a flat surface, because a bumpy lawn throws off the roll."
   }
 ]
