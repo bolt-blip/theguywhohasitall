@@ -30,7 +30,7 @@ for (const p of products) {
   const out = path.join(dir, `${p.slug}.webp`);
   // A sidecar .src file records which source and fit made the cached image, so
   // changing imageSrc or imageFit regenerates it.
-  const stamp = out + '.src', want = `${p.imageSrc} ${p.imageFit || 'cover'}`;
+  const stamp = out + '.src', want = `${p.imageSrc} ${p.imageFit || 'cover'} ${p.imageCrop ? JSON.stringify(p.imageCrop) : ''}`;
   if (fs.existsSync(out) && fs.existsSync(stamp) && fs.readFileSync(stamp, 'utf8') === want) { ok++; continue; }
   try {
     const res = await get(p.imageSrc);
@@ -50,7 +50,10 @@ for (const p of products) {
     const fit = p.imageFit === 'contain'
       ? { width: 1200, height: 900, fit: 'contain', background: '#ffffff' }
       : { width: 1200, height: 900, fit: 'cover', position: 'attention' };
-    await sharp(buf).flatten({ background: '#ffffff' }).resize(fit).webp({ quality: 78 }).toFile(out);
+    // imageCrop {left, top, width, height} cuts a region (e.g. a caption bar) before resizing.
+    let img = sharp(buf);
+    if (p.imageCrop) img = sharp(await img.extract(p.imageCrop).toBuffer());
+    await img.flatten({ background: '#ffffff' }).resize(fit).webp({ quality: 78 }).toFile(out);
     fs.writeFileSync(stamp, want);
     ok++; console.log(`ok   ${p.slug}`);
   } catch (e) { fail++; console.log(`FAIL ${p.slug}: ${e.message}`); }
