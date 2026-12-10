@@ -137,7 +137,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
       ${regLive ? '<a href="/list/">His list</a>' : ''}
       <a href="/#categories">Categories</a>
       <a href="/#finds">This week's finds</a>
-      <a href="/#finder">Gift finder</a>
+      <a href="/gift-finder/">Gift finder</a>
       <a href="/#list">Newsletter</a>
     </nav>
   </div>
@@ -175,7 +175,7 @@ function card(p) {
     ? `<img src="${esc(p.image)}" alt="${esc(altFor(p))}" loading="lazy" width="680" height="440">`
     : art(p);
   const main = (p.links || [])[0];
-  return `<article class="card" data-cat="${c.slug}" data-price="${p.price ?? ''}">
+  return `<article class="card" data-cat="${c.slug}" data-price="${p.price ?? ''}" data-photo="${p.image ? 1 : 0}" data-featured="${p.featured ? 1 : 0}">
   <a class="card-img" href="${prodUrl(p)}" tabindex="-1" aria-hidden="true">${img}</a>
   <div class="card-body">
     <a class="eyebrow" href="${catUrl(c)}">${esc(c.name)}</a>
@@ -184,7 +184,7 @@ function card(p) {
     <div class="card-foot">
       ${priceText(p) ? `<span class="price">${esc(priceText(p))}</span>` : '<span class="price muted">See price</span>'}
       ${main
-        ? `<a class="btn-outline" href="${esc(main.url)}" rel="${buyRel(main)}" target="_blank">Check price →</a>`
+        ? `<a class="btn-outline" href="${esc(main.url)}" rel="${buyRel(main)}" target="_blank" data-out="${p.slug}">Check price →</a>`
         : `<a class="btn-outline" href="${prodUrl(p)}">See why →</a>`}
     </div>
   </div>
@@ -304,7 +304,7 @@ const urls = [];
       <p class="lede">${esc(site.description)}</p>
       <div class="actions">
         <a class="btn" href="#categories">Browse categories</a>
-        <a class="btn-ghost" href="#finder">Find a gift by budget</a>
+        <a class="btn-ghost" href="/gift-finder/">Find his gift in 4 questions</a>
       </div>
       <ul class="proof">
         <li><strong>${products.length}</strong> hand-picked finds</li>
@@ -351,7 +351,7 @@ ${guides.length ? `<section id="guides" class="wrap section">
 
 <section id="finder" class="band"><div class="wrap section">
   <h2>What are you spending?</h2>
-  <p class="muted big">Every pick is something he probably doesn't already own.</p>
+  <p class="muted big">Every pick is something he probably doesn't already own. Or <a href="/gift-finder/">answer 4 quick questions</a> and we'll pick for you.</p>
   ${budgetChips()}
 </div></section>
 ${newsletter()}`;
@@ -423,7 +423,7 @@ for (const p of products) {
       ${priceText(p) ? `<p class="price-lg">${esc(priceText(p))} <span class="muted small">${p.priceApprox ? 'approximate price' : 'list price'} as of ${esc(p.added ? new Date(p.added + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : 'our last check')}. Check the seller for today's price.</span></p>` : ''}
       <div class="buy">
         ${links.length
-          ? links.map((l, i) => `<a class="${i ? 'btn-ghost' : 'btn'}" href="${esc(l.url)}" rel="${buyRel(l)}" target="_blank">${i ? 'Also at' : 'Check price at'} ${esc(l.retailer)} →</a>`).join('\n        ')
+          ? links.map((l, i) => `<a class="${i ? 'btn-ghost' : 'btn'}" href="${esc(l.url)}" rel="${buyRel(l)}" target="_blank" data-out="${p.slug}">${i ? 'Also at' : 'Check price at'} ${esc(l.retailer)} →</a>`).join('\n        ')
           : `<p class="note">Buy link coming soon.</p>`}
       </div>
       ${links.some((l) => l.affiliate !== false) ? `<p class="muted small">We may earn a commission if you buy through these links. <a href="/disclosure/">How this works</a></p>` : ''}
@@ -440,7 +440,7 @@ for (const p of products) {
     ${p.buyingTip ? `<h2>Before you buy</h2>${paras(p.buyingTip)}` : ''}
     ${faqs.length ? `<h2>Questions</h2><div class="faq">${faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>` : ''}
     ${guidesFor(p).length ? `<h2>Featured in</h2><ul class="featured-in">${guidesFor(p).map((g) => `<li><a href="/guides/${g.slug}/">${esc(g.title)}</a></li>`).join('')}</ul>` : ''}
-    <p class="more-links">More ideas: <a href="${catUrl(c)}">all ${esc(c.name)} gifts</a>${budget ? ` · <a href="/budget/${budget.slug}/">${esc(budget.label.toLowerCase().startsWith('go big') ? 'gifts over $2,000' : 'gifts ' + budget.label.replace(/^Under/, 'under'))}</a>` : ''} · <a href="/gifts/">every gift</a></p>
+    <p class="more-links">More ideas: <a href="${catUrl(c)}">all ${esc(c.name)} gifts</a>${budget ? ` · <a href="/budget/${budget.slug}/">${esc(budget.label.toLowerCase().startsWith('go big') ? 'gifts over $2,000' : 'gifts ' + budget.label.replace(/^Under/, 'under'))}</a>` : ''} · <a href="/gifts/">every gift</a> · <a href="/gift-finder/">gift finder quiz</a></p>
     ${pinLink(prodUrl(p), p.image, `${p.name}: gift idea for the man who has everything`)}
   </div>
 </article>
@@ -524,7 +524,7 @@ const pickRow = (p, note, n) => {
       ${priceText(p) ? `<span class="price">${esc(priceText(p))}</span>` : '<span class="price muted">See price</span>'}
       <span class="pick-actions">
         <a href="${prodUrl(p)}">Details</a>
-        ${main ? `<a class="btn-outline" href="${esc(main.url)}" rel="${buyRel(main)}" target="_blank">Check price at ${esc(main.retailer)} →</a>` : ''}
+        ${main ? `<a class="btn-outline" href="${esc(main.url)}" rel="${buyRel(main)}" target="_blank" data-out="${p.slug}">Check price at ${esc(main.retailer)} →</a>` : ''}
       </span>
     </div>
   </div>
@@ -563,7 +563,7 @@ for (const g of guides) {
     </section>`).join('\n')}
     ${(g.tips || []).map((t, i) => `<section class="guide-section prose" id="t${i + 1}"><h2>${esc(t.heading)}</h2>${paras(t.text)}</section>`).join('\n')}
     ${g.faq?.length ? `<section class="guide-section" id="faq"><h2>Questions</h2><div class="faq">${g.faq.map((x) => `<details><summary>${esc(x.q)}</summary><p>${esc(x.a)}</p></details>`).join('')}</div></section>` : ''}
-    <section class="guide-section"><h2 class="h3">Keep browsing</h2><div class="chips">${cats.map((c) => `<a class="chip" href="${catUrl(c)}">${esc(c.name)} gifts</a>`).join('')}${site.budgets.map((b) => `<a class="chip" href="/budget/${b.slug}/">${esc(b.label)}</a>`).join('')}</div></section>
+    <section class="guide-section"><h2 class="h3">Keep browsing</h2><p class="muted">Not sure yet? <a href="/gift-finder/">Answer 4 quick questions</a> and we'll pick for you.</p><div class="chips">${cats.map((c) => `<a class="chip" href="${catUrl(c)}">${esc(c.name)} gifts</a>`).join('')}${site.budgets.map((b) => `<a class="chip" href="/budget/${b.slug}/">${esc(b.label)}</a>`).join('')}</div></section>
   </div>
 </article>
 ${others.length ? `<section class="band"><div class="wrap section"><h2>More gift guides</h2><div class="grid-guides">${others.map(guideCard).join('')}</div></div></section>` : ''}
@@ -603,6 +603,66 @@ ${newsletter()}`;
     }],
   }));
   urls.push(['/guides/', latest(...guides.map((g) => g.updated || g.published))]);
+}
+
+// Gift finder quiz (logic in public/assets/site.js, [data-quiz])
+{
+  const who = [
+    ['dad', 'Dad', 'gifts-for-dad-who-has-everything'], ['husband', 'Husband', 'gifts-for-husband-who-has-everything'],
+    ['boyfriend', 'Boyfriend', 'gifts-for-boyfriend-who-has-everything'], ['brother', 'Brother', 'gifts-for-brother-who-has-everything'],
+    ['grandpa', 'Grandpa', 'gifts-for-grandpa-who-has-everything'], ['friend', 'Friend or coworker', 'gifts-for-the-man-who-has-everything'],
+  ].filter(([, , g]) => guides.some((x) => x.slug === g));
+  const vibes = [
+    ['useful', 'Something he will use every week', 'workshop desk-and-edc garage-and-ride outdoor'],
+    ['fun', 'Something fun to play with', 'nerd bar-and-smoke garage-and-ride'],
+    ['weird', 'Something weird he will talk about', 'oddities nerd weapons'],
+    ['any', 'Surprise me', ''],
+  ];
+  const opt = (name, value, label, type = 'radio') => `<label class="quiz-opt"><input type="${type}" name="${name}" value="${esc(value)}"><span>${esc(label)}</span></label>`;
+  const body = `
+<section class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Gift finder</span></nav>
+  <h1>Find his gift in 4 questions</h1>
+  <p class="lede">Tell us a little about him and we'll pull the best matches from all ${products.length} finds. Takes about 20 seconds.</p>
+</section>
+<section class="wrap section-tight">
+  <form class="quiz" data-quiz>
+    <fieldset class="quiz-step" data-step="1">
+      <legend><span class="quiz-n">1 of 4</span> Who's it for?</legend>
+      <div class="quiz-opts">${who.map(([v, l, g]) => opt('who', v, l).replace('<input', `<input data-guide="/guides/${g}/" data-label="${esc(l)}"`)).join('')}</div>
+    </fieldset>
+    <fieldset class="quiz-step" data-step="2" hidden>
+      <legend><span class="quiz-n">2 of 4</span> What's he into? <span class="muted small">Pick any that fit</span></legend>
+      <div class="quiz-opts">${categories.map((c) => opt('cat', c.slug, c.name, 'checkbox')).join('')}</div>
+      <div class="quiz-nav"><button type="button" class="btn-ghost" data-back>Back</button><button type="button" class="btn" data-next>Next</button></div>
+    </fieldset>
+    <fieldset class="quiz-step" data-step="3" hidden>
+      <legend><span class="quiz-n">3 of 4</span> What are you spending?</legend>
+      <div class="quiz-opts">${site.budgets.map((b) => opt('budget', `${b.min}-${b.max ?? ''}`, b.label)).join('')}${opt('budget', 'any', 'Not sure yet')}</div>
+      <div class="quiz-nav"><button type="button" class="btn-ghost" data-back>Back</button></div>
+    </fieldset>
+    <fieldset class="quiz-step" data-step="4" hidden>
+      <legend><span class="quiz-n">4 of 4</span> What kind of gift?</legend>
+      <div class="quiz-opts">${vibes.map(([v, l, cats]) => opt('vibe', v, l).replace('<input', `<input data-cats="${cats}"`)).join('')}</div>
+      <div class="quiz-nav"><button type="button" class="btn-ghost" data-back>Back</button></div>
+    </fieldset>
+    <div class="quiz-result" data-result hidden>
+      <h2 data-result-title>Our picks for him</h2>
+      <p class="muted" data-result-sub></p>
+      <p class="quiz-actions"><button type="button" class="btn-ghost" data-restart>Start over</button> <a class="btn-ghost" data-guide-link href="/guides/">Read the full guide →</a></p>
+    </div>
+  </form>
+  <div class="grid-finds quiz-grid" data-quiz-grid hidden>${products.map(card).join('\n')}</div>
+  <p class="see-all" data-quiz-more hidden><button type="button" class="btn">Show more matches</button></p>
+</section>
+${newsletter()}`;
+  write('gift-finder/index.html', layout({
+    title: 'Gift finder: find a gift for the man who has everything',
+    description: `Answer 4 quick questions about him and get hand-picked gift ideas from ${products.length} rare, niche finds. For dads, husbands, brothers and the guy who has it all.`,
+    canonical: '/gift-finder/', body,
+    jsonld: [crumbs([['Home', '/'], ['Gift finder', '/gift-finder/']])],
+  }));
+  urls.push(['/gift-finder/', latest(...products.map((p) => p.added))]);
 }
 
 // Static pages
