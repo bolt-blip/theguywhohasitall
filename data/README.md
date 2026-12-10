@@ -58,3 +58,8 @@ Everything on the site is generated from these files. Add a product by adding an
 - `buyingTip`: 1–2 sentences of practical buying advice (stock, sizing, add-ons, laws); shown as "Before you buy".
 - Guides can also have `faq: [{ q, a }]`, shown as a Questions section with FAQPage schema.
 - Guide share images: run `node tools/guide-images.cjs` (needs Playwright) after adding or renaming a guide, and commit `public/og/guides/*.jpg` (1200x630 share previews) and `public/pins/*.jpg` (1000x1500 Pinterest pins). Pages fall back to the default image if a file is missing.
+
+## Gift finder and click tracking
+
+- `/gift-finder/` is a 4-question quiz built from all products (logic in `public/assets/site.js`, `[data-quiz]`). Recipient answers link to the matching recipient guide; add a row to `who` in `build.mjs` if you add a new recipient guide.
+- Store links carry `data-out="<product slug>"`. site.js sends a GA4 `store_click` event (params: product, store, page_type) for those and `outbound_link` for other external links. The quiz sends `quiz_start` and `quiz_complete`.
