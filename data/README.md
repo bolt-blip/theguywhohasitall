@@ -16,6 +16,7 @@ Everything on the site is generated from these files. Add a product by adding an
 | specs | no | list of short strings |
 | image | no | path under /public, e.g. "/img/products/flipper-zero.jpg", or full https URL |
 | imageAlt | no | |
+| brandNote | no | short line shown under the photo, e.g. a no-affiliation note a brand asked for |
 | imageFit | no | "contain" fits the whole photo on white (for very wide shots) instead of the default crop |
 | imageSrc | no | press-kit photo URL; CI downloads it to /img/products/<slug>.webp (only sources whose terms allow it) |
 | imageCredit | no | shown under the product photo |
