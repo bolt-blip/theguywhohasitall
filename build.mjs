@@ -340,6 +340,7 @@ const urls = [];
     </div>
     ${filterBar(finds)}
     ${grid(finds)}
+    <div class="see-all"><a class="btn" href="/gifts/">See all ${products.length} gifts →</a><p class="muted">You're looking at ${finds.length} of ${products.length}. Browse the full list by category, price or newest.</p></div>
   </div>
 </section>
 
