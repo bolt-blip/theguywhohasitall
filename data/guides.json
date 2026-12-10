@@ -1234,6 +1234,10 @@
           {
             "slug": "portable-social-pong",
             "note": "Upscale cup pong for the next family gathering."
+          },
+          {
+            "slug": "jazzminton-sport",
+            "note": "A new paddle sport that fits in the garage. Instant rivalry."
           }
         ]
       },
@@ -1408,6 +1412,10 @@
           {
             "slug": "lesmart-floating-golf-green",
             "note": "A floating golf green for pool parties."
+          },
+          {
+            "slug": "jazzminton-sport",
+            "note": "Badminton meets pickleball through a window in a low net."
           }
         ]
       }

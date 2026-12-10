@@ -2471,5 +2471,33 @@
     "imageCredit": "Image: Gramovox",
     "imageCreditUrl": "https://www.verticalgrooves.com/products/floating-record-classic-vertical-turntable",
     "imageFit": "contain"
+  },
+  {
+    "slug": "jazzminton-sport",
+    "name": "Jazzminton Sport paddle game set",
+    "brand": "Funsparks",
+    "category": "outdoor",
+    "price": 149.99,
+    "priceLabel": "$149.99",
+    "priceApprox": false,
+    "why": "A new racket sport that mixes badminton, pickleball and table tennis, played through a window in a low net, and it fits in a living room.",
+    "description": "Jazzminton is a paddle sport most people have never heard of. Two players hit a birdie back and forth through a window in a compact net. The birdies slow down mid-flight, so rallies last longer than in badminton, and the court is only about 15 by 7 feet. That means it works in a garage, a basement, a driveway or the backyard.\n\nThe set comes with the steel-frame net, two paddles, eight birdies in four flight styles, four balls, court rope and a padded carry bag. It sets up in a couple of minutes, and it's the kind of game that turns into a family tournament by the second round.",
+    "specs": [
+      "Court about 15 x 7 ft, fits under an 8 ft ceiling",
+      "Steel-frame net with quick-connect poles",
+      "2 paddles, 8 birdies (4 types), 4 balls",
+      "Sets up in 1 to 3 minutes, about 12 lb with the carry bag",
+      "Ages 10 and up"
+    ],
+    "links": [
+      {
+        "retailer": "Funsparks",
+        "url": "https://funsparks.com/products/jazzminton-sport",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-10",
+    "whoFor": "The competitive guy who already owns the cornhole boards and the pickleball paddles, or a family that needs a new indoor game for winter.",
+    "buyingTip": "Funsparks is running a holiday sale ($149.99, down from $199.99), and the 3-year warranty only applies when you buy direct from funsparks.com."
   }
 ]
