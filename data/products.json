@@ -390,8 +390,8 @@
     "links": [
       {
         "retailer": "Pyramyd AIR",
-        "url": "https://www.pyramydair.com/best-pcp-rifles",
-        "affiliate": false
+        "url": "https://www.awin1.com/cread.php?awinmid=105285&awinaffid=3180597&ued=https%3A%2F%2Fwww.pyramydair.com%2Fbest-pcp-rifles",
+        "affiliate": true
       },
       {
         "retailer": "Air Gun Depot",
@@ -909,8 +909,8 @@
     "links": [
       {
         "retailer": "Pyramyd AIR",
-        "url": "https://www.pyramydair.com/product/umarex-hammer-50-pcp-air-rifle?m=4336",
-        "affiliate": false
+        "url": "https://www.awin1.com/cread.php?awinmid=105285&awinaffid=3180597&ued=https%3A%2F%2Fwww.pyramydair.com%2Fproduct%2Fumarex-hammer-50-pcp-air-rifle%3Fm%3D4336",
+        "affiliate": true
       }
     ],
     "added": "2026-12-08",
