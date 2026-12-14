@@ -33,9 +33,14 @@ for (const p of products) {
   const stamp = out + '.src', want = `${p.imageSrc} ${p.imageFit || 'cover'} ${p.imageCrop ? JSON.stringify(p.imageCrop) : ''}`;
   if (fs.existsSync(out) && fs.existsSync(stamp) && fs.readFileSync(stamp, 'utf8') === want) { ok++; continue; }
   try {
-    const res = await get(p.imageSrc);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    let buf = Buffer.from(await res.arrayBuffer());
+    // imageSrc may also be a repo path (e.g. data/photos/x.jpg) for photos a brand emailed us.
+    let buf;
+    if (!/^https?:/i.test(p.imageSrc)) buf = fs.readFileSync(path.join(root, p.imageSrc));
+    else {
+      const res = await get(p.imageSrc);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      buf = Buffer.from(await res.arrayBuffer());
+    }
     // Press kits shipped as .zip: imageZipEntry is a regex picking the file inside.
     if (buf[0] === 0x50 && buf[1] === 0x4b) { // 'PK' = zip archive
       const zf = path.join(os.tmpdir(), `${p.slug}.zip`);

@@ -2244,13 +2244,17 @@
     "links": [
       {
         "retailer": "Thunderbird Atlatl",
-        "url": "https://www.thunderbirdatlatl.com/shop",
+        "url": "https://www.thunderbirdatlatl.com/shop/starter-sets/",
         "affiliate": false
       }
     ],
     "whoFor": "The archer, the history buff, or the guy with a big backyard who has already tried everything else.",
     "buyingTip": "The Kanakadea is the easiest model to learn on, and the Catatonk is the all-around pick. Throw in a big open field with a safe backstop, and check local rules for hunting.",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "imageSrc": "data/photos/thunderbird-catatonk-starter-set.jpg",
+    "imageCredit": "Photo: Thunderbird Atlatl",
+    "imageCreditUrl": "https://www.thunderbirdatlatl.com/",
+    "imageFit": "contain"
   },
   {
     "slug": "colorado-boomerang",
