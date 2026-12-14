@@ -28,7 +28,7 @@
     "name": "BUSY Bar",
     "brand": "BUSY (by the Flipper team)",
     "category": "desk-and-edc",
-    "price": 249,
+    "price": 179,
     "why": "A glowing desk status light that tells everyone when he is in the zone, from the people who made Flipper Zero.",
     "description": "BUSY Bar is a pixel-display productivity timer and status sign for his desk. It shows when he is focused, on a call or free, and can be set up to work with his computer and apps.\n\nIt is a niche, design-forward gadget most people have never seen.",
     "links": [
@@ -449,9 +449,7 @@
     "name": "Aged & Ore Neat Traveler",
     "brand": "Aged & Ore",
     "category": "bar-and-smoke",
-    "price": 50,
-    "priceLabel": "~$50",
-    "priceApprox": true,
+    "price": 44,
     "why": "A rugged travel whiskey glass that packs flat, so he never drinks from a hotel cup again.",
     "description": "The Neat Traveler is a travel-friendly tasting glass set designed to protect the glass in a bag. A small, thoughtful gift for the whiskey guy who travels.",
     "links": [
@@ -470,9 +468,7 @@
     "name": "Grovemade Desk Shelf",
     "brand": "Grovemade",
     "category": "desk-and-edc",
-    "price": 200,
-    "priceLabel": "~$200+",
-    "priceApprox": true,
+    "price": 220,
     "why": "A solid wood desk shelf that makes his setup look like it belongs in a design magazine.",
     "description": "Grovemade makes beautiful desk accessories in Portland, Oregon. The Desk Shelf lifts his monitor and creates tidy storage underneath, in walnut or maple.",
     "links": [
@@ -492,14 +488,12 @@
     "brand": "Tactile Turn",
     "category": "desk-and-edc",
     "price": 99,
-    "priceLabel": "~$99",
-    "priceApprox": true,
     "why": "A machined titanium bolt-action pen. Satisfying to click, built to last forever.",
     "description": "Tactile Turn machines pens in Texas. The Bolt Action pen uses a rifle-style bolt to extend the tip and takes common refills. It is the EDC upgrade he will use every day.",
     "links": [
       {
-        "retailer": "Blade HQ",
-        "url": "https://www.bladehq.com/item--Tactile-Turn-Bolt-Action-Pen-Titanium-Standard--222164",
+        "retailer": "Tactile Turn",
+        "url": "https://tactileturn.com/products/bolt-action-pen",
         "affiliate": false
       }
     ],
@@ -534,9 +528,7 @@
     "name": "SUPER73-R Adventure",
     "brand": "SUPER73",
     "category": "garage-and-ride",
-    "price": 3000,
-    "priceLabel": "~$3,000+",
-    "priceApprox": true,
+    "price": 3895,
     "why": "A moto-style e-bike that looks like a vintage motorcycle and rides like a blast.",
     "description": "SUPER73 e-bikes have a retro motorcycle look with modern electric power and suspension. The R Adventure is set up for longer rides and rougher roads.",
     "links": [
@@ -558,9 +550,7 @@
     "name": "Fanatec sim-racing wheel base",
     "brand": "Fanatec",
     "category": "garage-and-ride",
-    "price": 500,
-    "priceLabel": "~$500+",
-    "priceApprox": true,
+    "price": 549.99,
     "why": "A direct-drive racing wheel that turns his gaming setup into a real cockpit.",
     "description": "Fanatec makes high-end sim racing wheels, pedals and cockpits for PC and consoles. A direct-drive wheel base gives realistic force feedback that cheap wheels can't match.",
     "links": [
@@ -619,9 +609,7 @@
     "name": "BioLite FirePit+",
     "brand": "BioLite",
     "category": "outdoor",
-    "price": 300,
-    "priceLabel": "~$300",
-    "priceApprox": true,
+    "price": 599.95,
     "why": "A smart fire pit with fans that cut the smoke, controlled from his phone.",
     "description": "The BioLite FirePit+ uses a battery-powered fan to feed the flames, so the fire burns hotter with less smoke. It also works as a grill.",
     "links": [
@@ -640,9 +628,7 @@
     "name": "Solo Stove Bonfire",
     "brand": "Solo Stove",
     "category": "outdoor",
-    "price": 300,
-    "priceLabel": "~$300",
-    "priceApprox": true,
+    "price": 254.99,
     "why": "The famously low-smoke fire pit that made backyard fires cool again.",
     "description": "Solo Stove's Bonfire uses a double-wall design to burn wood more completely, which means much less smoke. It is portable enough for camping too.",
     "links": [
@@ -799,7 +785,7 @@
     "name": "Teenage Engineering EP-133 K.O. II",
     "brand": "Teenage Engineering",
     "category": "nerd",
-    "price": 299,
+    "price": 329,
     "why": "A calculator-sized sampler and drum machine that turns any sound into a beat.",
     "description": "The K.O. II is a sampler, sequencer and composer from the Swedish design studio behind the OP-1. He can sample from its built-in mic or a cable, chop the sounds onto its 12 pads and build full tracks without a computer.\n\nIt runs on AAA batteries and has a built-in speaker, so it goes anywhere.",
     "links": [
@@ -922,7 +908,7 @@
     "name": "Shaper Origin",
     "brand": "Shaper Tools",
     "category": "workshop",
-    "price": 2899,
+    "price": 4873,
     "why": "A handheld CNC router that sees the wood and corrects his hand as he cuts.",
     "description": "Origin is a router he holds and guides by hand while a camera tracks its position and the machine makes tiny corrections to stay on the line. It cuts precise joinery, inlays and signs on workpieces of any size.\n\nHe can design on the tool itself or import a file.",
     "links": [
@@ -1005,13 +991,13 @@
     "name": "Pressice ice ball press",
     "brand": "Pressice Barware",
     "category": "bar-and-smoke",
-    "price": 199.99,
+    "price": 159.99,
     "why": "A heavy metal press that melts a block of ice into a perfect sphere in under a minute.",
     "description": "He drops a block of ice into the press, and the weight and heat of the machined aluminum melt it into a perfect 58 mm sphere. It's mesmerizing to watch and makes a big, clear ice ball that melts slowly in whiskey.\n\nIt comes with a silicone mold for the ice blocks.",
     "links": [
       {
-        "retailer": "Walmart (sold by Pressice)",
-        "url": "https://www.walmart.com/ip/Pressice-Barware-Ice-Ball-Press-Perfect-Spheres-Less-Minute-Includes-Anodized-Aluminum-Ice-Press-Drip-Tray-Ice-Mold-Made-US-Ice-Press-Silver/1355422151",
+        "retailer": "Pressice Barware",
+        "url": "https://pressicebarware.com/products/ice-ball-press-kit",
         "affiliate": false
       }
     ],
@@ -1069,8 +1055,8 @@
     "name": "Ruroc Atlas 4.0 helmet",
     "brand": "Ruroc",
     "category": "garage-and-ride",
-    "price": 279,
-    "priceLabel": "From $279",
+    "price": 499,
+    "priceLabel": "From $499",
     "why": "A full-face motorcycle helmet that looks like it came off a movie set.",
     "description": "Ruroc helmets are known for their aggressive styling and bold graphics. The Atlas 4.0 is a full-face road helmet with a carbon or composite shell, a magnetic chin strap and space for Ruroc's Bluetooth system.\n\nIt's safety-rated for road use.",
     "links": [
@@ -1131,7 +1117,7 @@
     "name": "Oru Bay ST folding kayak",
     "brand": "Oru Kayak",
     "category": "outdoor",
-    "price": 1499,
+    "price": 1199,
     "why": "A full-size kayak that folds into a box he can keep in the trunk.",
     "description": "Oru kayaks fold out of a single sheet of tough polypropylene, like origami. The Bay ST unfolds into a 12-foot touring kayak in minutes and packs back into a box that fits in a car trunk or closet.\n\nIt handles choppy water and long days on the lake.",
     "links": [
@@ -1443,7 +1429,7 @@
     "links": [
       {
         "retailer": "Uncommon Goods",
-        "url": "https://www.uncommongoods.com/product/desktop-celestial-tide-dial",
+        "url": "https://www.uncommongoods.com/product/desktop-celestial-tide-dial/563450000001",
         "affiliate": false
       }
     ],
@@ -1611,7 +1597,7 @@
     "name": "Radiacode 103 radiation detector",
     "brand": "Radiacode",
     "category": "nerd",
-    "price": 319,
+    "price": 269,
     "why": "A pocket gamma spectrometer that tells him which radioactive isotope he's looking at.",
     "description": "It's more than a Geiger counter: the Radiacode 103 uses a scintillation crystal to measure the energy spectrum of gamma radiation, so it can identify the isotope behind it. Point it at a granite countertop, an old radium watch dial, uranium glass or a banana and watch the spectrum build on his phone.\n\nIt pairs with an app over Bluetooth and maps readings as he walks.",
     "specs": [
@@ -1817,7 +1803,7 @@
     "name": "Tentsile Stingray tree tent",
     "brand": "Tentsile",
     "category": "outdoor",
-    "price": 729,
+    "price": 599,
     "why": "A three-person tent that hangs between three trees, so he camps in the air.",
     "description": "The Stingray stretches between three trees with ratchet straps to make a taut, floating floor above the ground, away from rocks, roots, water and bugs. A rainfly and a mesh insect net go on top, and the space underneath is for gear.\n\nIt's camping that looks like a treehouse.",
     "specs": [
@@ -1868,8 +1854,7 @@
     "name": "Authentic piece of the Berlin Wall",
     "brand": "Napoleon Exhibit",
     "category": "oddities",
-    "price": 22.95,
-    "priceLabel": "$23–$160",
+    "price": 44.99,
     "why": "A real painted fragment of the Berlin Wall, mounted, with a certificate of authenticity.",
     "description": "The Berlin Wall divided the city from 1961 until it fell in 1989. This is a genuine piece of it, set in acrylic with a certificate of authenticity. Sizes range from a small chip to an extra-large display piece, and many still carry graffiti paint.\n\nIt's a piece of 20th-century history for his shelf.",
     "specs": [
@@ -1879,8 +1864,8 @@
     ],
     "links": [
       {
-        "retailer": "Napoleon Exhibit",
-        "url": "https://napoleonexhibit.com/store/Authentic-Piece-of-The-Berlin-Wall-with-Certificate-of-Authenticity_194023724069.html",
+        "retailer": "Black Mountain Coins",
+        "url": "https://www.blackmountaincoins.com/product/other/authentic-piece-of-the-berlin-wall-acrylic-stand-certificate-of-authenticity-7-sq-inches/",
         "affiliate": false
       }
     ],
@@ -2148,7 +2133,7 @@
     "name": "Japanese himitsu-bako puzzle box",
     "brand": "Art of Play",
     "category": "desk-and-edc",
-    "price": 75,
+    "price": 95,
     "why": "A handmade Japanese box with no lid that only opens after a secret sequence of moves.",
     "description": "Himitsu-bako are secret boxes from Hakone, Japan, covered in yosegi wood marquetry. There's no visible lid or latch. It opens only after the right sequence of sliding panels, from 10 to 18 moves depending on the version.\n\nIt makes a great gift box for a second gift, a note or a key.",
     "specs": [
@@ -2166,8 +2151,7 @@
     ],
     "whoFor": "The puzzle lover, and anyone who enjoys a beautiful handmade object with a secret.",
     "buyingTip": "Hide something small inside before you wrap it, like a note, cash or a key to the real gift. The 14-move version is a good middle ground.",
-    "added": "2026-12-08",
-    "priceLabel": "$75"
+    "added": "2026-12-08"
   },
   {
     "slug": "tinytv-2",
@@ -2503,5 +2487,155 @@
     "added": "2026-12-10",
     "whoFor": "The competitive guy who already owns the cornhole boards and the pickleball paddles, or a family that needs a new indoor game for winter.",
     "buyingTip": "Funsparks is running a holiday sale ($149.99, down from $199.99), and the 3-year warranty only applies when you buy direct from funsparks.com."
+  },
+  {
+    "slug": "vestaboard-note",
+    "name": "Vestaboard Note split-flap display",
+    "brand": "Vestaboard",
+    "category": "desk-and-edc",
+    "price": 1099,
+    "why": "A real mechanical split-flap board, like an old train station sign, that clacks out messages he sends from his phone.",
+    "description": "Vestaboard brings back the split-flap display from airports and train stations. Every character is a physical flap that spins into place with that satisfying clatter, and he controls it from an app: messages, the weather, sports scores, a countdown, or a note from you.\n\nThe Note is the compact version that fits on a desk, shelf or wall. It's the rare smart-home gadget that looks like an antique and gets used every day.",
+    "specs": [
+      "Mechanical split-flap characters",
+      "Controlled from a phone app, with integrations",
+      "Desk, shelf or wall mount",
+      "Frameless ($1,099) or framed ($1,269)"
+    ],
+    "links": [
+      {
+        "retailer": "Vestaboard",
+        "url": "https://www.vestaboard.com/products/note",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The guy who loved the flipping departure boards at the airport, or anyone with a home office worth showing off.",
+    "buyingTip": "The framed version costs $170 more and looks more finished on a wall. Set it up with a few messages before you wrap it so it's talking on day one.",
+    "added": "2026-12-14"
+  },
+  {
+    "slug": "travel-dice-poker-double-fives",
+    "name": "Travel Dice Poker & Double Fives board",
+    "brand": "Lee Valley",
+    "category": "oddities",
+    "price": 65,
+    "why": "A folding hard-maple game board with dice poker on one side and double fives on the other, made by a small family shop.",
+    "description": "Two old-school games on one handmade board. One side plays dice poker, the other double fives, and the lines and numbers are branded into Canadian hard maple instead of printed, so they won't wear off.\n\nThe two halves fold and clip together with metal rings, and everything (dice, two decks of cards, three sets of tokens) packs into a zippered case. It's the kind of game that comes out at the cabin and stays out all weekend.",
+    "specs": [
+      "Hard maple board, hand made by a small family company",
+      "Dice poker on one side, double fives on the other",
+      "6 dice, 2 decks of cards, 3 sets of tokens",
+      "Folds into a zippered case"
+    ],
+    "links": [
+      {
+        "retailer": "Lee Valley",
+        "url": "https://www.leevalley.com/en-us/shop/home/toys-and-games/games/119294-travel-dice-poker-and-double-fives",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The card-table and campfire guy, or a grandpa who'd rather play a real game than look at a screen.",
+    "buyingTip": "Lee Valley ships free on orders of $70 or more, so adding a small extra can cover shipping.",
+    "added": "2026-12-14"
+  },
+  {
+    "slug": "igulu-f1-pro-beer-brewer",
+    "name": "iGulu F1 Pro smart beer brewer",
+    "brand": "iGulu",
+    "category": "bar-and-smoke",
+    "price": 599.2,
+    "why": "A countertop machine that brews real beer in about a week, then keeps it cold and pours it like a tap.",
+    "description": "The iGulu F1 Pro is a home brewery the size of a coffee maker. Pop in a recipe pack, add water, and it handles the fermenting, carbonation and temperature control on its own, then serves the beer from its own tap.\n\nHe gets fresh IPAs, lagers and stouts without the buckets, hoses and cleanup of traditional home brewing. It's a conversation piece that also refills itself.",
+    "specs": [
+      "Brews in about 7 days, start to tap",
+      "Fermenting, carbonation and chilling built in",
+      "Recipe packs for many beer styles",
+      "Countertop size, app connected"
+    ],
+    "links": [
+      {
+        "retailer": "iGulu",
+        "url": "https://igulu.com/products/igulu-f1",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The beer guy who's always wanted to home brew but never wanted the mess.",
+    "buyingTip": "It's $599.20 on sale (regular $749). Matte black is in stock, and mint green is sold out. Add a few recipe packs so he can start brewing right away.",
+    "added": "2026-12-14"
+  },
+  {
+    "slug": "segway-gokart-pro-2",
+    "name": "Segway GoKart Pro 2",
+    "brand": "Segway",
+    "category": "garage-and-ride",
+    "price": 2299.99,
+    "why": "A real electric go-kart for grown-ups that tops out at 26.7 mph, with sound effects and drift-ready handling.",
+    "description": "The GoKart Pro 2 is a full-size electric kart built for adults. It hits 26.7 mph, runs about 15.5 miles on a charge, and has an adjustable frame so it fits him and the kids.\n\nIt's quiet enough for a driveway or an empty parking lot and fast enough to feel like a real track day. Few gifts get the whole family outside faster.",
+    "specs": [
+      "26.7 mph top speed",
+      "About 15.5 miles of range per charge",
+      "Adjustable frame for adults and teens",
+      "Electric, charges from a wall outlet"
+    ],
+    "links": [
+      {
+        "retailer": "Segway",
+        "url": "https://store.segway.com/segway-gokart-pro-2",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The guy with a big driveway, a cul-de-sac or kids old enough to race him.",
+    "buyingTip": "It's $2,299.99 on sale at Segway (regular $2,699.99). Check that he has a smooth, private space to drive it; it isn't street legal.",
+    "added": "2026-12-14"
+  },
+  {
+    "slug": "sublue-navbow-plus",
+    "name": "Sublue Navbow+ underwater scooter",
+    "brand": "Sublue",
+    "category": "outdoor",
+    "price": 1299,
+    "why": "A handheld underwater scooter that pulls him through the water at 4.5 mph, rated to 131 feet deep.",
+    "description": "Hold on to the Navbow+, squeeze the triggers and it tows him through the water, snorkeling or diving. Dual motors push it to 4.5 mph, it's rated to 131 feet, and a battery lasts up to an hour.\n\nIt turns a regular beach day, a lake house weekend or a dive trip into something he'll talk about for years.",
+    "specs": [
+      "Up to 4.47 mph",
+      "Rated to 131 ft deep",
+      "Up to 60 minutes per charge",
+      "Dual motors, handheld"
+    ],
+    "links": [
+      {
+        "retailer": "B&H",
+        "url": "https://www.bhphotovideo.com/c/product/1651772-REG/sublue_us_navplusgy01_navbow_underwater_scooter_phantom.html",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The diver, snorkeler or lake-house guy who already owns the paddleboard.",
+    "buyingTip": "B&H has it as a special order (2 to 4 weeks), so order early if it's for a trip. Check airline battery rules before flying with it.",
+    "added": "2026-12-14"
+  },
+  {
+    "slug": "vevor-propane-melting-furnace",
+    "name": "VEVOR 2 kg propane melting furnace",
+    "brand": "VEVOR",
+    "category": "workshop",
+    "price": 140.99,
+    "why": "A backyard foundry kit for melting scrap aluminum, brass and copper and casting it into ingots or his own parts.",
+    "description": "This is a small propane furnace that reaches about 2,400 °F, hot enough to melt aluminum, brass and copper. The kit comes with the burner, a 2 kg graphite crucible, an ingot mold, tongs, a regulator and gloves.\n\nHe can melt down old cans into ingots, cast belt buckles and paperweights, or start making his own parts. It's the gateway to a whole new hobby.",
+    "specs": [
+      "Reaches about 1,350 °C (2,462 °F)",
+      "2 kg graphite crucible and ingot mold",
+      "Burner, regulator, hose, tongs and gloves included",
+      "Runs on a standard propane tank"
+    ],
+    "links": [
+      {
+        "retailer": "VEVOR",
+        "url": "https://vevor.com/melting-furnace-c_11137/vevor-propane-melting-furnace-metal-forge-w-2kg-graphite-crucible-casting-tool-p_010505668169",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The guy with a workshop who's watched one too many metal casting videos.",
+    "buyingTip": "VEVOR listed it as 'expected to be in stock soon' on Dec 14, so check stock before ordering. He'll need a propane tank, a full face shield and a safe outdoor spot.",
+    "added": "2026-12-14"
   }
 ]
