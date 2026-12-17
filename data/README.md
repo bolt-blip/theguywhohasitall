@@ -65,3 +65,4 @@ Everything on the site is generated from these files. Add a product by adding an
 
 - `/gift-finder/` is a 4-question quiz built from all products (logic in `public/assets/site.js`, `[data-quiz]`). Recipient answers link to the matching recipient guide; add a row to `who` in `build.mjs` if you add a new recipient guide.
 - Store links carry `data-out="<product slug>"`. site.js sends a GA4 `store_click` event (params: product, store, page_type) for those and `outbound_link` for other external links. The quiz sends `quiz_start` and `quiz_complete`.
+- `site.json` `redirects`: map of old path to new path. When you remove or rename a product, add its old `/p/<slug>/` here so search engines and old links land somewhere useful.
