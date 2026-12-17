@@ -726,6 +726,12 @@ ${regScripts(true)}`,
 }));
 if (regLive) urls.push(['/list/']);
 
+// Old URLs (removed or renamed products): instant meta-refresh + canonical, which Google treats as a redirect.
+for (const [from, to] of Object.entries(site.redirects || {})) {
+  const target = site.url + to;
+  write(from.replace(/^\//, '') + 'index.html', `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="${esc(target)}"><meta http-equiv="refresh" content="0; url=${esc(to)}"><meta name="robots" content="noindex"></head><body><p>This page moved to <a href="${esc(to)}">${esc(target)}</a>.</p></body></html>`);
+}
+
 // 404
 write('404.html', layout({
   title: 'Not found', canonical: '/404.html', noindex: true,
