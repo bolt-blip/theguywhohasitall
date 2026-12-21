@@ -2632,5 +2632,31 @@
     "whoFor": "The guy with a workshop who's watched one too many metal casting videos.",
     "buyingTip": "VEVOR listed it as 'expected to be in stock soon' on Dec 14, so check stock before ordering. He'll need a propane tank, a full face shield and a safe outdoor spot.",
     "added": "2026-12-14"
+  },
+  {
+    "slug": "ice-barrel-cold-plunge",
+    "name": "Ice Barrel cold plunge",
+    "brand": "Ice Barrel",
+    "category": "outdoor",
+    "price": 1449,
+    "priceLabel": "From $1,449",
+    "why": "A stand-up cold plunge barrel for the guy who already has the sauna, and wants the other half of the ritual at home.",
+    "description": "Ice Barrel is an insulated, upright tub that you sit in up to your neck. Fill it with a hose, add ice (or the optional chiller), and you have a daily cold plunge on the patio without a pricey built-in tub.\n\nThe upright shape keeps the footprint small and the water cold, and the lid keeps out leaves and sun.",
+    "specs": [
+      "Ice Barrel 300 fits people up to 6'0\"; the 500 fits up to 6'9\" and has built-in steps and a seat",
+      "R16-rated insulation",
+      "61 lb empty (300), about 700 lb filled",
+      "Made in the USA, limited lifetime warranty"
+    ],
+    "links": [
+      {
+        "retailer": "Ice Barrel",
+        "url": "https://icebarrel.com/products/ice-barrel-400",
+        "affiliate": false
+      }
+    ],
+    "whoFor": "The sauna, early-workout, cold-shower guy who talks about recovery, and anyone pairing it with a backyard sauna.",
+    "buyingTip": "Pick the 300 for most people and the 500 if he's over 6 feet tall. Filled, it weighs 700 to 900 lb, so set it on a deck or patio that can take that. It ships in about 7 to 13 days.",
+    "added": "2026-12-21"
   }
 ]
