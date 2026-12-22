@@ -2643,5 +2643,736 @@
     "whoFor": "The sauna, early-workout, cold-shower guy who talks about recovery, and anyone pairing it with a backyard sauna.",
     "buyingTip": "Pick the 300 for most people and the 500 if he's over 6 feet tall. Filled, it weighs 700 to 900 lb, so set it on a deck or patio that can take that. It ships in about 7 to 13 days.",
     "added": "2026-12-21"
+  },
+  {
+    "slug": "unitree-go2-robot-dog",
+    "name": "Unitree Go2 robot dog",
+    "brand": "Unitree",
+    "category": "nerd",
+    "price": 1600,
+    "priceLabel": "From $1,600",
+    "why": "A real four-legged robot that walks, trots, climbs stairs and follows him around the yard.",
+    "description": "The Go2 is the consumer version of the robot dogs you've seen in labs and on the news. It balances on four legs, gets up when it's knocked over, and uses a 4D lidar to see where it's going.\n\nIt's the closest thing to owning a piece of science fiction.",
+    "specs": [
+      "4D lidar for 360-degree sensing",
+      "Air, Pro and X versions",
+      "Controlled from a phone app or remote",
+      "Ships from Unitree in about 7 to 15 days"
+    ],
+    "links": [
+      {
+        "retailer": "Unitree",
+        "url": "https://shop.unitree.com/products/unitree-go2",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The tech guy who wants the gadget nobody else on the street has, and anyone with kids who'd lose their minds over it.",
+    "buyingTip": "The Air is the starting model. The Pro adds more sensing, compute and app features. The buyer pays any import duties and taxes, and customs needs a phone number and email."
+  },
+  {
+    "slug": "hypershell-x-pro-exoskeleton",
+    "name": "Hypershell X Pro exoskeleton",
+    "brand": "Hypershell",
+    "category": "outdoor",
+    "price": 899,
+    "priceLabel": "$899",
+    "why": "A powered exoskeleton he wears on his hips that takes the load off his legs on hikes and climbs.",
+    "description": "Hypershell straps around the waist and thighs, and a motor at the hip adds power with every step. It reads his stride and helps on climbs, long hikes and stairs, so he goes farther with less effort.\n\nIt looks like gear from a sci-fi movie, and it's a real product you can wear on the trail today.",
+    "specs": [
+      "Motor at the hip assists each stride",
+      "AI reads his gait and adjusts",
+      "Folds up to carry",
+      "Sale price $899 (regularly $1,199)"
+    ],
+    "links": [
+      {
+        "retailer": "Hypershell",
+        "url": "https://hypershell.tech/products/hypershell-1-horsepower-everyday-adventure-exoskeleton",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The hiker, hunter or outdoorsman who wants to go farther, and the gadget guy who likes being first.",
+    "buyingTip": "The page lists several models: the X Go is cheaper, and the Carbon and Ultra versions add power and lighter frames. Sale prices change often, so check before buying."
+  },
+  {
+    "slug": "sionyx-aurora-pro-night-vision",
+    "name": "SiOnyx Aurora Pro color night vision camera",
+    "brand": "SiOnyx",
+    "category": "outdoor",
+    "price": 700,
+    "priceLabel": "$700",
+    "why": "A handheld camera that sees and records in full color in near-total darkness.",
+    "description": "Most night vision is green and grainy. The Aurora Pro uses a special low-light sensor that shows the night in color, and it records video and photos of what he sees.\n\nIt's great for wildlife at night, boating, camping and checking on the property after dark.",
+    "specs": [
+      "Color night vision, day and night modes",
+      "Records video and stills",
+      "Compact monocular you hold to your eye",
+      "Water resistant"
+    ],
+    "links": [
+      {
+        "retailer": "B&H Photo",
+        "url": "https://www.bhphotovideo.com/c/product/1542828-REG/sionyx_c011300_aurora_pro_night_vision.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The hunter, boater, camper or rural landowner who's out after dark.",
+    "buyingTip": "It works best with a little starlight or moonlight. In total darkness, add an infrared illuminator."
+  },
+  {
+    "slug": "looking-glass-go-hologram",
+    "name": "Looking Glass Go holographic display",
+    "brand": "Looking Glass",
+    "category": "nerd",
+    "price": 229,
+    "priceLabel": "$229",
+    "why": "A pocket-size screen that turns his photos into 3D holograms, with no headset or glasses.",
+    "description": "Looking Glass Go is a 6-inch display that shows images in real depth. He uploads photos from his phone, the app adds the 3D effect, and they float inside the frame.\n\nIt also shows 3D models and animations when it's plugged into a computer.",
+    "specs": [
+      "6-inch holographic display, no glasses needed",
+      "AI converts normal photos to 3D",
+      "Works with iPhone and Android",
+      "Connects to Mac or PC for 3D models"
+    ],
+    "links": [
+      {
+        "retailer": "Looking Glass",
+        "url": "https://lookingglassfactory.com/looking-glass-go",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The tech guy, the 3D printing or CAD guy, and anyone who wants a family photo that pops on the desk.",
+    "buyingTip": "It's on sale at $229 (regularly $299). Photos with a clear subject and background look best in 3D."
+  },
+  {
+    "slug": "grid-studio-framed-teardown",
+    "name": "GRID Studio framed gadget teardown",
+    "brand": "GRID Studio",
+    "category": "oddities",
+    "price": 99,
+    "priceLabel": "From $99",
+    "why": "An original iPhone, Game Boy or iPod, taken apart piece by piece and framed like museum art.",
+    "description": "GRID Studio takes classic devices apart and mounts every component in a frame, labeled with what each part does. There's a frame for the first iPhone, the original iPod, the Game Boy, the PSP and more.\n\nIt's nostalgia and engineering in one piece for the wall.",
+    "specs": [
+      "Real disassembled devices, mounted and labeled",
+      "iPhone, iPod, Game Boy, Nintendo and Nokia frames",
+      "Sale prices from $99",
+      "Ready to hang"
+    ],
+    "links": [
+      {
+        "retailer": "GRID Studio",
+        "url": "https://gridstudio.cc",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The tech guy, the gamer who grew up on a Game Boy, and anyone who's ever taken something apart to see how it works.",
+    "buyingTip": "Pick the device that meant the most to him. The first-generation iPhone and iPod frames are the most collectible."
+  },
+  {
+    "slug": "van-de-graaff-generator",
+    "name": "400,000-volt Van de Graaff generator",
+    "brand": "Eisco",
+    "category": "nerd",
+    "price": 693,
+    "priceLabel": "$693",
+    "why": "The classic mad-scientist machine that throws real sparks and makes your hair stand on end.",
+    "description": "A Van de Graaff generator builds up a huge static charge on a metal dome. Touch it and your hair stands straight up; bring the discharge wand close and it throws a crackling spark.\n\nIt's the science-class showpiece, at home.",
+    "specs": [
+      "Up to 400,000 volts of static charge",
+      "Includes discharge wand and attachments",
+      "Variable-speed motor",
+      "Holiday sale price $693"
+    ],
+    "links": [
+      {
+        "retailer": "GTSimulators",
+        "url": "https://www.gtsimulators.com/products/van-de-graaff-generator-400-000-volt-eduvdg",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The science nerd, the engineer, and the dad who wants to be the coolest house on the block.",
+    "buyingTip": "It works best in dry air, so winter is perfect. Keep it away from electronics, and anyone with a pacemaker shouldn't touch it."
+  },
+  {
+    "slug": "moog-mavis-synth-kit",
+    "name": "Moog Mavis build-it-yourself synthesizer",
+    "brand": "Moog",
+    "category": "nerd",
+    "price": 299,
+    "priceLabel": "$299",
+    "why": "He builds his own real Moog analog synthesizer in an afternoon, then patches and plays it.",
+    "description": "Mavis comes as a kit from Moog, the company that invented the modern synthesizer. He screws it together, then patches cables to shape sounds the way the classic Moogs did.\n\nNo soldering needed, and it makes real analog sound.",
+    "specs": [
+      "Real analog Moog synth voice",
+      "Build it yourself, no soldering",
+      "Patch bay for hands-on sound design",
+      "Small keyboard built in"
+    ],
+    "links": [
+      {
+        "retailer": "Perfect Circuit",
+        "url": "https://www.perfectcircuit.com/moog-mavis.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The musician, the tinkerer, and anyone who likes building things with their hands.",
+    "buyingTip": "It needs a pair of headphones or a speaker. Some shops show it backordered, so check stock before you order."
+  },
+  {
+    "slug": "honeycomb-alpha-flight-yoke",
+    "name": "Honeycomb Alpha flight yoke",
+    "brand": "Honeycomb Aeronautical",
+    "category": "nerd",
+    "price": 349.99,
+    "priceLabel": "$349.99",
+    "why": "A real airplane-style yoke with a metal shaft that makes Flight Simulator feel like a cockpit.",
+    "description": "The Alpha clamps to the desk and works like the control wheel in a small plane, with a smooth steel shaft and real-feeling switches for the magnetos, lights and starter.\n\nPilots use it to practice at home. Everyone else uses it to fly the world from the couch.",
+    "specs": [
+      "Steel-shaft yoke with 180-degree roll",
+      "Magneto key switch and light switches",
+      "Works with PC and Xbox (XPC version)",
+      "Desk clamp included"
+    ],
+    "links": [
+      {
+        "retailer": "Honeycomb",
+        "url": "https://flyhoneycomb.com/collections/all/products/alpha-flight-controls-xpc",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The pilot, the would-be pilot, and the Flight Simulator gamer.",
+    "buyingTip": "Pair it with Microsoft Flight Simulator. Rudder pedals and a throttle quadrant are sold separately."
+  },
+  {
+    "slug": "titanic-coal-display",
+    "name": "Authentic Titanic coal in a display box",
+    "brand": "RMS Titanic, Inc.",
+    "category": "oddities",
+    "price": 89.99,
+    "priceLabel": "$89.99",
+    "why": "A piece of coal recovered from the wreck of the Titanic, from the company that holds the salvage rights.",
+    "description": "RMS Titanic, Inc. is the company that has recovered artifacts from the wreck. This set holds a piece of Titanic coal and a commemorative coin in an engravable case, with a certificate of authenticity.\n\nIt's a small piece of the most famous shipwreck in history.",
+    "specs": [
+      "Coal recovered from the Titanic wreck site",
+      "Commemorative coin included",
+      "Certificate of authenticity",
+      "Engravable display case"
+    ],
+    "links": [
+      {
+        "retailer": "RMS Titanic, Inc.",
+        "url": "https://shop.rmstitanicinc.com/products/limitededitionauthenticcoal",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The history buff, the grandpa who loves a good story, and anyone who's seen the movie too many times.",
+    "buyingTip": "It's a limited edition. Engrave the case with a name or date to make it personal."
+  },
+  {
+    "slug": "wearable-full-suit-of-armor",
+    "name": "Wearable full suit of steel armor",
+    "brand": "Knight's Edge",
+    "category": "oddities",
+    "price": 3998,
+    "priceLabel": "$3,998",
+    "why": "A full suit of steel plate armor that fits a man, and stands guard in the corner of his office.",
+    "description": "This is a complete, articulated suit of plate armor, made in steel and wearable. Put it on for a costume party, or set it on its stand as the best conversation piece in the house.\n\nNobody he knows has one.",
+    "specs": [
+      "Full steel plate suit, helmet to boots",
+      "Articulated and wearable",
+      "Display-ready",
+      "Ships from a US armor dealer"
+    ],
+    "links": [
+      {
+        "retailer": "Knight's Edge",
+        "url": "https://knightsedge.com/c-70-italian-steel-wearable-full-suits-of-armor.aspx",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The history guy, the man cave builder, and the one who's always the life of the costume party.",
+    "buyingTip": "Check the sizing before ordering. A full suit is heavy, so plan a sturdy stand or corner for display."
+  },
+  {
+    "slug": "drive-a-tank-experience",
+    "name": "Drive A Tank experience",
+    "brand": "Drive A Tank",
+    "category": "garage-and-ride",
+    "price": 470,
+    "priceLabel": "From $470",
+    "why": "He drives real armored military vehicles, fires machine guns, and can crush a car under the tracks.",
+    "description": "Drive A Tank in Kasota, Minnesota, lets civilians drive real tracked military vehicles. Packages start with driving an Abbot and firing guns. Bigger packages add an APC, a Sherman or a Russian T-55, and driving over a car.\n\nIt's the gift he'll talk about for the rest of his life.",
+    "specs": [
+      "Packages from $470 to $6,075",
+      "Car-crush packages from $1,185",
+      "Near Minneapolis, about 90 minutes",
+      "Individual programs run April to October"
+    ],
+    "links": [
+      {
+        "retailer": "Drive A Tank",
+        "url": "https://incredible-adventures.com/tank-adventures.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The guy who has everything, the veteran, the gearhead and the bucket-list guy.",
+    "buyingTip": "Programs run on set dates from spring to fall, so it makes a great gift certificate to hand over at Christmas. The car-crush packages are the ones people remember."
+  },
+  {
+    "slug": "dig-this-heavy-equipment",
+    "name": "Dig This heavy equipment playground",
+    "brand": "Dig This",
+    "category": "garage-and-ride",
+    "price": 359,
+    "priceLabel": "From $359",
+    "why": "90 minutes running a real bulldozer or excavator in a giant sandbox in Las Vegas.",
+    "description": "At Dig This, he climbs into a real Caterpillar bulldozer or excavator and digs, pushes and stacks in a dirt playground. An instructor talks him through it over a headset.\n\nIt's the sandbox he always wanted, at full size.",
+    "specs": [
+      "Bulldozer or excavator sessions from $359",
+      "90-minute Big Dig sessions",
+      "Instructor guidance by headset",
+      "Las Vegas, open year-round"
+    ],
+    "links": [
+      {
+        "retailer": "Dig This",
+        "url": "https://digthisvegas.com/",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The guy heading to Vegas, the contractor, the dad and the kid at heart.",
+    "buyingTip": "Pair it with a Vegas trip. Gratuity isn't included, and there's a breathalyzer check before you climb in."
+  },
+  {
+    "slug": "zero-g-weightless-flight",
+    "name": "Zero-G weightless flight",
+    "brand": "Zero Gravity Corporation",
+    "category": "oddities",
+    "price": 8900,
+    "priceLabel": "$8,900",
+    "why": "He floats like an astronaut in true weightlessness, 15 times, on a specially modified Boeing 727.",
+    "description": "Zero-G flies parabolic arcs that give about 30 seconds of real weightlessness at a time, the same training NASA astronauts use. He flips, floats and catches drops of water in mid-air.\n\nIt's the nearest thing to space you can buy.",
+    "specs": [
+      "15 parabolas of weightlessness",
+      "Flight suit to keep, photos and video",
+      "Flights from cities like Houston, Miami, Long Beach and New York",
+      "$8,900 plus tax per seat"
+    ],
+    "links": [
+      {
+        "retailer": "Zero-G",
+        "url": "https://gozerog.com/public-flights",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The space nerd, the thrill-seeker, and the guy who truly has everything.",
+    "buyingTip": "Book more than 60 days ahead for the listed price. Check the flight schedule for a city near him."
+  },
+  {
+    "slug": "sherline-4400-lathe",
+    "name": "Sherline 4400 benchtop metal lathe",
+    "brand": "Sherline",
+    "category": "workshop",
+    "price": 1249.42,
+    "priceLabel": "$1,249",
+    "why": "A precision metal lathe that fits on a workbench, made in the USA.",
+    "description": "Sherline makes tabletop machine tools that machinists, model engineers and clockmakers swear by. The 4400 turns metal, plastic and wood with real precision, in a fraction of the space of a full lathe.\n\nIt's the gateway to making his own parts.",
+    "specs": [
+      "3.5\" swing, 17\" between centers",
+      "Package with tooling included",
+      "Made in the USA",
+      "Turns aluminum, brass, steel, plastic and wood"
+    ],
+    "links": [
+      {
+        "retailer": "RobotShop",
+        "url": "https://robotshop.com/products/sherline-4000-series-manual-lathe-complete-in",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The tinkerer, the model engineer, the gunsmith and the guy with a full garage.",
+    "buyingTip": "RobotShop orders it on demand, so allow extra time. Get safety glasses and some aluminum bar stock to start with."
+  },
+  {
+    "slug": "v8-engine-block-coffee-table",
+    "name": "V8 engine block coffee table",
+    "brand": "Car Guy Garage",
+    "category": "garage-and-ride",
+    "price": 4591.99,
+    "priceLabel": "$4,592",
+    "why": "A real Mopar big-block V8 with a glass top resting on the pistons.",
+    "description": "Car Guy Garage takes a real big-block engine, sandblasts and powder coats it, and tops it with glass that sits on the pistons.\n\nIt's the centerpiece for a garage, game room or office, and every car guy who walks in will stop.",
+    "specs": [
+      "Real Mopar big-block V8 block",
+      "Sandblasted and powder coated",
+      "Glass top on the pistons",
+      "Made in the USA, ships free by freight"
+    ],
+    "links": [
+      {
+        "retailer": "Car Guy Garage",
+        "url": "https://www.carguygarage.com/decor/automobile-furniture/mopar-big-block-coffee-table",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The car guy, the Mopar fan and the man cave builder.",
+    "buyingTip": "It's built to order, so allow several weeks. It ships by freight with a signature required, and it's heavy."
+  },
+  {
+    "slug": "hornblasters-train-horn-kit",
+    "name": "HornBlasters train horn kit",
+    "brand": "HornBlasters",
+    "category": "garage-and-ride",
+    "price": 549.99,
+    "priceLabel": "$549.99",
+    "why": "A real train horn for his truck, with its own air compressor and tank.",
+    "description": "HornBlasters makes the train horns you hear on trucks at car meets. This kit has the Shocker XL horn, its loudest, plus a compressor and air tank, with what's needed to install it.\n\nIt's ridiculous, and he'll love it.",
+    "specs": [
+      "Shocker XL horn, HornBlasters' loudest",
+      "1.5-gallon tank with compressor",
+      "All-in-one install kit",
+      "Sale price (regularly $785.99)"
+    ],
+    "links": [
+      {
+        "retailer": "HornBlasters",
+        "url": "https://hornblasters.com/a/s/products/conductors-special-127h-train-horn-kit",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The truck guy, the prankster brother, and anyone who's ever wanted to clear a parking lot.",
+    "buyingTip": "Check local rules: many places only allow train horns off-road or as a second horn. A shop can install it in a few hours.",
+    "restricted": true
+  },
+  {
+    "slug": "traxxas-x-maxx-8s",
+    "name": "Traxxas X-Maxx 8S monster truck",
+    "brand": "Traxxas",
+    "category": "garage-and-ride",
+    "price": 1199.95,
+    "priceLabel": "$1,199.95",
+    "why": "A huge electric RC monster truck that's fast and tough enough for big jumps and backflips.",
+    "description": "The X-Maxx is a 1/5-scale RC monster truck that runs on two big batteries. It's fast, rugged, and big enough to drive through grass, gravel and snow.\n\nIt's the RC truck every grown man wanted as a kid, at a much bigger size.",
+    "specs": [
+      "1/5-scale, 4WD brushless",
+      "8S power (two 4S batteries)",
+      "Self-righting feature",
+      "Waterproof electronics"
+    ],
+    "links": [
+      {
+        "retailer": "Adrenaline RC",
+        "url": "https://adrenalinercracing.com/products/traxxas-x-maxx-8s-1-5th-scale-monster-truck-rtr",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The RC fan, the dad with a big yard, and the gadget brother.",
+    "buyingTip": "Batteries and a charger are sold separately. Stock is tight right now, so check before ordering."
+  },
+  {
+    "slug": "stern-fallout-pro-pinball",
+    "name": "Stern Fallout Pro pinball machine",
+    "brand": "Stern Pinball",
+    "category": "nerd",
+    "price": 7299,
+    "priceLabel": "$7,299",
+    "why": "A brand-new, full-size pinball machine for the game room, themed on the Fallout games and TV show.",
+    "description": "Stern is the last big pinball maker, and its new machines have modern lights, sound and code updates. Fallout Pro is one of its newest tables.\n\nA real pinball machine is the gift that turns a basement into the place everyone hangs out.",
+    "specs": [
+      "Full-size Stern Pro model",
+      "Fallout theme",
+      "Free shipping from Abt",
+      "Financing available"
+    ],
+    "links": [
+      {
+        "retailer": "Abt",
+        "url": "https://www.abt.com/Stern-Pinball-Fallout-Pro-Pinball-Machine-50055AD11/p/248649.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The gamer, the arcade kid, and the guy with a game room or man cave.",
+    "buyingTip": "It weighs about 250 lb, so plan the room and delivery. Stern also makes other themes at similar prices."
+  },
+  {
+    "slug": "bonzini-b90-foosball",
+    "name": "Bonzini B90 foosball table",
+    "brand": "Bonzini",
+    "category": "bar-and-smoke",
+    "price": 3295,
+    "priceLabel": "From $3,295",
+    "why": "The French cafe foosball table used in tournaments since 1927, built like a piece of furniture.",
+    "description": "Bonzini tables are made in France from solid wood with chrome rods and hand-painted players. They're the tables in Paris bars, and the B90 is an official tournament model.\n\nIt's the game table that looks great even when nobody's playing.",
+    "specs": [
+      "Solid wood cabinet, made in France",
+      "Hand-painted players",
+      "Official ITSF tournament version available",
+      "Classic, black lacquer and rustic finishes"
+    ],
+    "links": [
+      {
+        "retailer": "Bonzini USA",
+        "url": "https://bonziniusa.com/collections/foosball-tables-b90-models",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The game room guy, the competitive brother and the host.",
+    "buyingTip": "The Classic Blonde is the starting model. The black lacquer and rustic finishes cost more."
+  },
+  {
+    "slug": "ikamper-skycamp-3-rooftop-tent",
+    "name": "iKamper Skycamp 3.0 rooftop tent",
+    "brand": "iKamper",
+    "category": "outdoor",
+    "price": 3516,
+    "priceLabel": "$3,516",
+    "why": "A hard-shell tent on the truck roof that sleeps four and opens in about a minute.",
+    "description": "Skycamp mounts on the roof rack. At camp he unlatches it, and it unfolds into a tent with a real mattress, up off the ground and away from the mud.\n\nIt turns any truck or SUV into a camper.",
+    "specs": [
+      "Sleeps 3 to 4",
+      "Sets up in about 60 seconds",
+      "Hard shell, built-in mattress",
+      "Mounts on most roof racks"
+    ],
+    "links": [
+      {
+        "retailer": "Scheels",
+        "url": "https://www.scheels.com/p/ikamper-skycamp-3.0-roof-top-tent/20805-MB008-012",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The overlander, the camper and the road-trip dad.",
+    "buyingTip": "Check his roof rack's weight rating first. Stock is low in some colors."
+  },
+  {
+    "slug": "riffe-euro-speargun",
+    "name": "Riffe Euro speargun",
+    "brand": "Riffe",
+    "category": "outdoor",
+    "price": 621.99,
+    "priceLabel": "From $621.99",
+    "why": "The classic teak spearfishing gun for hunting fish on a single breath.",
+    "description": "Riffe has made spearguns in California for decades. The Euro series is a handsome teak gun for freedivers who hunt reef fish and pelagics.\n\nIt's a serious piece of gear, and it looks great on the wall between trips.",
+    "specs": [
+      "Teak stock",
+      "Several lengths",
+      "Bands included",
+      "Made by Riffe in California"
+    ],
+    "links": [
+      {
+        "retailer": "Neptonics",
+        "url": "https://neptonics.com/products/riffe-euro-spearguns",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The diver, the spearfisherman and the guy who lives near the water.",
+    "buyingTip": "Pick the length for where he dives: shorter guns for reefs and murky water, longer for open water. Check local fishing rules and licenses.",
+    "restricted": true
+  },
+  {
+    "slug": "ams-water-moc-bowfishing-kit",
+    "name": "AMS Water Moc bowfishing kit",
+    "brand": "AMS Bowfishing",
+    "category": "weapons",
+    "price": 349.99,
+    "priceLabel": "$349.99",
+    "why": "A recurve bow with a reel and line, for shooting carp from a boat at night.",
+    "description": "Bowfishing is a fast-growing sport: a bow with a reel, a heavy line on the arrow, and a night on the water shooting invasive carp under lights.\n\nThis kit has everything he needs to start.",
+    "specs": [
+      "Water Moc recurve bow",
+      "TNT retriever reel with 350-lb line",
+      "Fiberglass arrow with Chaos FX point",
+      "Tidal Wave arrow rest"
+    ],
+    "links": [
+      {
+        "retailer": "Scheels",
+        "url": "https://www.scheels.com/p/ams-bowfishing-water-moc-recurve-bow-kit/64575670510.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The archer, the fisherman and the guy who'd love a new reason to be out on the water.",
+    "buyingTip": "Check his state's bowfishing rules and get a fishing license. Night trips need lights on the boat."
+  },
+  {
+    "slug": "cold-steel-big-bore-blowgun",
+    "name": "Cold Steel Big Bore .625 blowgun",
+    "brand": "Cold Steel",
+    "category": "weapons",
+    "price": 74.99,
+    "priceLabel": "$74.99",
+    "why": "A 5-foot competition blowgun that's surprisingly accurate and seriously addictive.",
+    "description": "The Big Bore is a heavy-duty .625 blowgun that breaks into two pieces. It comes with darts for target shooting in the backyard.\n\nIt's cheap, quiet and fun, and everybody wants a turn.",
+    "specs": [
+      "5 feet, two-piece",
+      "Big Bore .625 caliber",
+      "Darts included",
+      "Mouthpiece and quiver"
+    ],
+    "links": [
+      {
+        "retailer": "Sportsman's Warehouse",
+        "url": "https://www.sportsmans.com/shooting-gear-gun-supplies/shooting-specialty/air-guns-blowguns/slingshots-blowguns/cold-steel-big-bore-625-blowgun-5ft/p/1912001",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The backyard competitor and the guy who already has every other kind of target game.",
+    "buyingTip": "Blowguns are restricted in a few states and cities, so check local laws first. Use a foam or cardboard target."
+  },
+  {
+    "slug": "black-powder-signal-cannon",
+    "name": "Black powder signal cannon",
+    "brand": "McLennan Cannon Co.",
+    "category": "weapons",
+    "price": 550,
+    "priceLabel": "$550",
+    "why": "A working cannon on an oak carriage that fires a golf ball.",
+    "description": "Signal cannons were fired on ships and at yacht clubs to mark sunset and the start of races. This one has a 6-inch barrel and a golf-ball bore, mounted on a hand-built oak carriage.\n\nIt makes the Fourth of July his.",
+    "specs": [
+      "6-inch barrel, 12 lb",
+      "Golf-ball bore (1.695\")",
+      "Custom oak carriage",
+      "Max charge 1 oz FFG black powder"
+    ],
+    "links": [
+      {
+        "retailer": "McLennan Cannon Co.",
+        "url": "https://mclennan-cannon-co.squarespace.com/shop/p/black-powder-5-inch-signal-cannon-golf-ball-with-oak-carriage",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The history buff, the boat guy and the guy who runs the Fourth of July.",
+    "buyingTip": "Black powder is sold separately, often only locally. Check your state and local laws before firing.",
+    "restricted": true
+  },
+  {
+    "slug": "davis-mark-25-sextant",
+    "name": "Davis Mark 25 sextant",
+    "brand": "Davis Instruments",
+    "category": "desk-and-edc",
+    "price": 599,
+    "priceLabel": "$599",
+    "why": "A real working sextant for navigating by the sun and stars like the old sea captains.",
+    "description": "The Mark 25 is a full-size sextant used for celestial navigation, with a micrometer drum and a sight to measure the angle of the sun or a star above the horizon.\n\nIt's a skill and a piece of history, and it looks right on a desk or a boat.",
+    "specs": [
+      "Full-size marine sextant",
+      "Micrometer drum for precise readings",
+      "LED-lit arc for night sights",
+      "Fitted case"
+    ],
+    "links": [
+      {
+        "retailer": "Landfall Navigation",
+        "url": "https://www.landfallnavigation.com/davis-master-sextant-mark-25.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The sailor, the pilot, the history guy and the man who likes old-school skills.",
+    "buyingTip": "Add a celestial navigation book. He can practice from any beach with a clear horizon."
+  },
+  {
+    "slug": "marathon-gsar-dive-watch",
+    "name": "Marathon GSAR dive watch",
+    "brand": "Marathon",
+    "category": "desk-and-edc",
+    "price": 1800,
+    "priceLabel": "$1,800",
+    "why": "The Swiss automatic built for search-and-rescue divers, with tritium tubes that glow for years.",
+    "description": "Marathon has made watches for the US and Canadian militaries for decades. The GSAR (Government Search and Rescue) was designed for rescue divers and built to ISO 6425.\n\nIt's a real tool watch with a story, not a fashion piece.",
+    "specs": [
+      "Swiss automatic movement",
+      "Tritium tubes on hands and markers",
+      "300 m water resistance, sapphire crystal",
+      "41 mm steel case"
+    ],
+    "links": [
+      {
+        "retailer": "Long Island Watch",
+        "url": "https://longislandwatch.com/products/marathon-gsar-dive-watch-ww194006",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The watch guy, the veteran, the diver and the man who hates fragile things.",
+    "buyingTip": "The 41 mm case wears big. Check stock first: the page shows both sold-out and ready-to-ship notices."
+  },
+  {
+    "slug": "cockpit-usa-a2-flight-jacket",
+    "name": "Cockpit USA A-2 flight jacket",
+    "brand": "Cockpit USA",
+    "category": "desk-and-edc",
+    "price": 625,
+    "priceLabel": "$625",
+    "why": "The goatskin leather bomber jacket, made in the USA by a longtime military jacket maker.",
+    "description": "The A-2 is the jacket WWII bomber crews wore. This one is made in the USA from goatskin, with knit cuffs, a snap-down collar and a brass zipper.\n\nIt gets better every year he wears it.",
+    "specs": [
+      "2.75 oz goatskin leather",
+      "Made in the USA",
+      "Knit cuffs and waistband, brass zipper",
+      "Sizes 36 to 54"
+    ],
+    "links": [
+      {
+        "retailer": "Legendary USA",
+        "url": "https://legendaryusa.com/collections/mens-aviation-military-jackets/products/cockpit-usa-mens-usaf-goatskin-a-2-flight-jacket-brown",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The aviation fan, the history guy and the man who wears the same jacket for 20 years.",
+    "buyingTip": "It runs true to size with a bit of extra room in the chest. Custom sizes are final sale."
+  },
+  {
+    "slug": "target-darts-omni-scoring",
+    "name": "Target Darts Omni auto-scoring dartboard",
+    "brand": "Target Darts",
+    "category": "bar-and-smoke",
+    "price": 649.99,
+    "priceLabel": "$649.99",
+    "why": "Cameras around the board score every dart automatically, like the pro tour on TV.",
+    "description": "Omni wraps a ring of cameras and lights around a regular bristle board. It sees where each dart lands and keeps score in the app, with games, stats and online play.\n\nNo more chalk and arguments.",
+    "specs": [
+      "Camera-based auto scoring",
+      "LED light ring",
+      "App with games and stats",
+      "Works with steel-tip darts and a bristle board"
+    ],
+    "links": [
+      {
+        "retailer": "Abt",
+        "url": "https://www.abt.com/Target-Darts-OMNI-Auto-Scoring-System-in-Black-460022/p/253629.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The darts player, the game room host and the competitive brother.",
+    "buyingTip": "It needs a phone or tablet for the app and a wall-mount space. A good bristle board and darts finish the setup."
   }
 ]
