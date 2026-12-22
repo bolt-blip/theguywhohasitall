@@ -94,6 +94,10 @@
           {
             "slug": "restored-vintage-typewriter",
             "note": "A serviced 1950s typewriter. No Wi-Fi, no notifications, great sound."
+          },
+          {
+            "slug": "marathon-gsar-dive-watch",
+            "note": "The Swiss automatic built for search-and-rescue divers, with tritium tubes that glow for years."
           }
         ]
       },
@@ -304,6 +308,10 @@
           {
             "slug": "lego-barad-dur-10333",
             "note": "Sauron's tower in 5,471 pieces, with a glowing Eye. The build will fill his holidays."
+          },
+          {
+            "slug": "zero-g-weightless-flight",
+            "note": "He floats like an astronaut in true weightlessness, 15 times, on a specially modified Boeing 727."
           }
         ]
       },
@@ -384,6 +392,14 @@
           {
             "slug": "norbauer-seneca",
             "note": "A small-batch keyboard with a waitlist. The card that says it's coming is half the fun."
+          },
+          {
+            "slug": "drive-a-tank-experience",
+            "note": "He drives real armored military vehicles, fires machine guns, and can crush a car under the tracks."
+          },
+          {
+            "slug": "dig-this-heavy-equipment",
+            "note": "90 minutes running a real bulldozer or excavator in a giant sandbox in Las Vegas."
           }
         ]
       },
@@ -505,6 +521,10 @@
           {
             "slug": "analogue-3d",
             "note": "If he grew up on the N64 (or played it with you), this brings those cartridges back in 4K."
+          },
+          {
+            "slug": "black-powder-signal-cannon",
+            "note": "A working cannon on an oak carriage that fires a golf ball."
           }
         ]
       },
@@ -547,6 +567,14 @@
           {
             "slug": "buck-110-custom",
             "note": "Design a one-of-one Buck 110 with his initials on the blade."
+          },
+          {
+            "slug": "v8-engine-block-coffee-table",
+            "note": "A real Mopar big-block V8 with a glass top resting on the pistons."
+          },
+          {
+            "slug": "hornblasters-train-horn-kit",
+            "note": "A real train horn for his truck, with its own air compressor and tank."
           }
         ]
       },
@@ -572,6 +600,10 @@
           {
             "slug": "mysterious-package-company",
             "note": "A mystery that unfolds in his mailbox over days or weeks."
+          },
+          {
+            "slug": "dig-this-heavy-equipment",
+            "note": "90 minutes running a real bulldozer or excavator in a giant sandbox in Las Vegas."
           }
         ]
       }
@@ -623,6 +655,10 @@
           {
             "slug": "igulu-f1-pro-beer-brewer",
             "note": "Fresh home-brewed beer with none of the mess."
+          },
+          {
+            "slug": "bonzini-b90-foosball",
+            "note": "The French cafe foosball table used in tournaments since 1927, built like a piece of furniture."
           }
         ]
       },
@@ -661,6 +697,14 @@
           {
             "slug": "st-dupont-ligne-2",
             "note": "The Paris lighter with the famous 'cling'. Engrave it."
+          },
+          {
+            "slug": "marathon-gsar-dive-watch",
+            "note": "The Swiss automatic built for search-and-rescue divers, with tritium tubes that glow for years."
+          },
+          {
+            "slug": "cockpit-usa-a2-flight-jacket",
+            "note": "The goatskin leather bomber jacket, made in the USA by a longtime military jacket maker."
           }
         ]
       },
@@ -1029,6 +1073,18 @@
           {
             "slug": "teenage-engineering-ep-133",
             "note": "A pocket beat-maker for the guy who's always got music on."
+          },
+          {
+            "slug": "looking-glass-go-hologram",
+            "note": "A pocket-size screen that turns his photos into 3D holograms, with no headset or glasses."
+          },
+          {
+            "slug": "honeycomb-alpha-flight-yoke",
+            "note": "A real airplane-style yoke with a metal shaft that makes Flight Simulator feel like a cockpit."
+          },
+          {
+            "slug": "traxxas-x-maxx-8s",
+            "note": "A huge electric RC monster truck that's fast and tough enough for big jumps and backflips."
           }
         ]
       },
@@ -1084,6 +1140,10 @@
           {
             "slug": "sublue-navbow-plus",
             "note": "Turns snorkeling into a ride."
+          },
+          {
+            "slug": "ikamper-skycamp-3-rooftop-tent",
+            "note": "A hard-shell tent on the truck roof that sleeps four and opens in about a minute."
           }
         ]
       }
@@ -1127,6 +1187,14 @@
           {
             "slug": "fossil-specimen",
             "note": "A real dinosaur tooth or trilobite for his shelf, with notes on where it was found."
+          },
+          {
+            "slug": "titanic-coal-display",
+            "note": "A piece of coal recovered from the wreck of the Titanic, from the company that holds the salvage rights."
+          },
+          {
+            "slug": "cockpit-usa-a2-flight-jacket",
+            "note": "The goatskin leather bomber jacket, made in the USA by a longtime military jacket maker."
           }
         ]
       },
@@ -1169,6 +1237,10 @@
           {
             "slug": "buck-110-custom",
             "note": "He may have carried a Buck 110 since the '60s. Give him a custom, engraved one."
+          },
+          {
+            "slug": "davis-mark-25-sextant",
+            "note": "A real working sextant for navigating by the sun and stars like the old sea captains."
           }
         ]
       },
@@ -1229,6 +1301,10 @@
           {
             "slug": "tinytv-2",
             "note": "A working TV with a 1-inch screen. Load it with your family's inside jokes."
+          },
+          {
+            "slug": "hornblasters-train-horn-kit",
+            "note": "A real train horn for his truck, with its own air compressor and tank."
           }
         ]
       },
@@ -1250,6 +1326,10 @@
           {
             "slug": "jazzminton-sport",
             "note": "A new paddle sport that fits in the garage. Instant rivalry."
+          },
+          {
+            "slug": "target-darts-omni-scoring",
+            "note": "Cameras around the board score every dart automatically, like the pro tour on TV."
           }
         ]
       },
@@ -1271,6 +1351,10 @@
           {
             "slug": "segway-gokart-pro-2",
             "note": "An electric go-kart. Settle who drives better."
+          },
+          {
+            "slug": "drive-a-tank-experience",
+            "note": "He drives real armored military vehicles, fires machine guns, and can crush a car under the tracks."
           }
         ]
       },
@@ -1288,6 +1372,14 @@
           {
             "slug": "clockworkpi-uconsole",
             "note": "A build-it-yourself Linux handheld with a real keyboard."
+          },
+          {
+            "slug": "unitree-go2-robot-dog",
+            "note": "A real four-legged robot that walks, trots, climbs stairs and follows him around the yard."
+          },
+          {
+            "slug": "traxxas-x-maxx-8s",
+            "note": "A huge electric RC monster truck that's fast and tough enough for big jumps and backflips."
           }
         ]
       }
@@ -1363,6 +1455,18 @@
           {
             "slug": "travel-dice-poker-double-fives",
             "note": "Handmade maple board for dice poker and double fives."
+          },
+          {
+            "slug": "grid-studio-framed-teardown",
+            "note": "An original iPhone, Game Boy or iPod, taken apart piece by piece and framed like museum art."
+          },
+          {
+            "slug": "titanic-coal-display",
+            "note": "A piece of coal recovered from the wreck of the Titanic, from the company that holds the salvage rights."
+          },
+          {
+            "slug": "cold-steel-big-bore-blowgun",
+            "note": "A 5-foot competition blowgun that's surprisingly accurate and seriously addictive."
           }
         ]
       },
@@ -1516,6 +1620,10 @@
           {
             "slug": "segway-gokart-pro-2",
             "note": "A 26.7 mph electric go-kart for grown-ups."
+          },
+          {
+            "slug": "zero-g-weightless-flight",
+            "note": "He floats like an astronaut in true weightlessness, 15 times, on a specially modified Boeing 727."
           }
         ]
       },
@@ -1573,6 +1681,14 @@
           {
             "slug": "vestaboard-note",
             "note": "Train-station split-flap, sized for his office wall."
+          },
+          {
+            "slug": "wearable-full-suit-of-armor",
+            "note": "A full suit of steel plate armor that fits a man, and stands guard in the corner of his office."
+          },
+          {
+            "slug": "v8-engine-block-coffee-table",
+            "note": "A real Mopar big-block V8 with a glass top resting on the pistons."
           }
         ]
       }
@@ -1630,6 +1746,18 @@
           {
             "slug": "vestaboard-note",
             "note": "A real split-flap board that clacks out messages from his phone."
+          },
+          {
+            "slug": "unitree-go2-robot-dog",
+            "note": "A real four-legged robot that walks, trots, climbs stairs and follows him around the yard."
+          },
+          {
+            "slug": "hypershell-x-pro-exoskeleton",
+            "note": "A powered exoskeleton he wears on his hips that takes the load off his legs on hikes and climbs."
+          },
+          {
+            "slug": "looking-glass-go-hologram",
+            "note": "A pocket-size screen that turns his photos into 3D holograms, with no headset or glasses."
           }
         ]
       },
@@ -1651,6 +1779,10 @@
           {
             "slug": "modretro-chromatic",
             "note": "A modern, backlit Game Boy that plays his original cartridges."
+          },
+          {
+            "slug": "grid-studio-framed-teardown",
+            "note": "An original iPhone, Game Boy or iPod, taken apart piece by piece and framed like museum art."
           }
         ]
       },
@@ -1684,6 +1816,10 @@
           {
             "slug": "gramovox-floating-record",
             "note": "A vertical record player with a carbon-fiber tonearm and built-in speakers."
+          },
+          {
+            "slug": "moog-mavis-synth-kit",
+            "note": "He builds his own real Moog analog synthesizer in an afternoon, then patches and plays it."
           }
         ]
       }
@@ -1824,6 +1960,10 @@
           {
             "slug": "vevor-propane-melting-furnace",
             "note": "A backyard foundry for casting aluminum and brass."
+          },
+          {
+            "slug": "sherline-4400-lathe",
+            "note": "A precision metal lathe that fits on a workbench, made in the USA."
           }
         ]
       }
@@ -1945,6 +2085,26 @@
           {
             "slug": "ice-barrel-cold-plunge",
             "note": "A real cold plunge for the patio. Pair it with the SweatTent for the full hot-cold routine."
+          },
+          {
+            "slug": "hypershell-x-pro-exoskeleton",
+            "note": "A powered exoskeleton he wears on his hips that takes the load off his legs on hikes and climbs."
+          },
+          {
+            "slug": "sionyx-aurora-pro-night-vision",
+            "note": "A handheld camera that sees and records in full color in near-total darkness."
+          },
+          {
+            "slug": "ikamper-skycamp-3-rooftop-tent",
+            "note": "A hard-shell tent on the truck roof that sleeps four and opens in about a minute."
+          },
+          {
+            "slug": "riffe-euro-speargun",
+            "note": "The classic teak spearfishing gun for hunting fish on a single breath."
+          },
+          {
+            "slug": "ams-water-moc-bowfishing-kit",
+            "note": "A recurve bow with a reel and line, for shooting carp from a boat at night."
           }
         ]
       }
@@ -2054,6 +2214,18 @@
           {
             "slug": "big-sky-golf-pong",
             "note": "Beer pong on a putting green. Sink a putt to close a cup."
+          },
+          {
+            "slug": "stern-fallout-pro-pinball",
+            "note": "A brand-new, full-size pinball machine for the game room, themed on the Fallout games and TV show."
+          },
+          {
+            "slug": "bonzini-b90-foosball",
+            "note": "The French cafe foosball table used in tournaments since 1927, built like a piece of furniture."
+          },
+          {
+            "slug": "target-darts-omni-scoring",
+            "note": "Cameras around the board score every dart automatically, like the pro tour on TV."
           }
         ]
       }
@@ -2232,6 +2404,10 @@
           {
             "slug": "modretro-chromatic",
             "note": "A modern, backlit Game Boy that plays original Game Boy and Game Boy Color cartridges."
+          },
+          {
+            "slug": "stern-fallout-pro-pinball",
+            "note": "A brand-new, full-size pinball machine for the game room, themed on the Fallout games and TV show."
           }
         ]
       },
@@ -2270,6 +2446,10 @@
           {
             "slug": "lego-barad-dur-10333",
             "note": "A giant LEGO Barad-dûr to tower over his setup."
+          },
+          {
+            "slug": "honeycomb-alpha-flight-yoke",
+            "note": "A real airplane-style yoke with a metal shaft that makes Flight Simulator feel like a cockpit."
           }
         ]
       }
@@ -2362,6 +2542,10 @@
           {
             "slug": "tungsten-cube",
             "note": "A tiny cube of tungsten so dense it feels fake."
+          },
+          {
+            "slug": "van-de-graaff-generator",
+            "note": "The classic mad-scientist machine that throws real sparks and makes your hair stand on end."
           }
         ]
       },
@@ -2413,6 +2597,14 @@
           {
             "slug": "mysterious-package-company",
             "note": "A mystery that arrives in his mailbox as letters and strange artifacts. He won't know it's a gift at first."
+          },
+          {
+            "slug": "wearable-full-suit-of-armor",
+            "note": "A full suit of steel plate armor that fits a man, and stands guard in the corner of his office."
+          },
+          {
+            "slug": "black-powder-signal-cannon",
+            "note": "A working cannon on an oak carriage that fires a golf ball."
           }
         ]
       }
@@ -2458,6 +2650,14 @@
           {
             "slug": "metmo-brass-gear-train",
             "note": "A 16,384:1 brass gear train you can hold in one hand."
+          },
+          {
+            "slug": "van-de-graaff-generator",
+            "note": "The classic mad-scientist machine that throws real sparks and makes your hair stand on end."
+          },
+          {
+            "slug": "davis-mark-25-sextant",
+            "note": "A real working sextant for navigating by the sun and stars like the old sea captains."
           }
         ]
       },
@@ -2479,6 +2679,14 @@
           {
             "slug": "prusa-core-one",
             "note": "An open-source 3D printer he can build from a kit and fully understand."
+          },
+          {
+            "slug": "moog-mavis-synth-kit",
+            "note": "He builds his own real Moog analog synthesizer in an afternoon, then patches and plays it."
+          },
+          {
+            "slug": "sherline-4400-lathe",
+            "note": "A precision metal lathe that fits on a workbench, made in the USA."
           }
         ]
       },
@@ -2533,6 +2741,10 @@
           {
             "slug": "perimeter-trip-alarm-6-pack",
             "note": "A tripwire perimeter alarm for hunting camp. Loud enough to scare off a bear."
+          },
+          {
+            "slug": "ams-water-moc-bowfishing-kit",
+            "note": "A recurve bow with a reel and line, for shooting carp from a boat at night."
           }
         ]
       },
@@ -2546,6 +2758,10 @@
           {
             "slug": "pcp-air-rifle",
             "note": "Quiet, accurate precharged air rifles for target shooting and pest control."
+          },
+          {
+            "slug": "cold-steel-big-bore-blowgun",
+            "note": "A 5-foot competition blowgun that's surprisingly accurate and seriously addictive."
           }
         ]
       },
@@ -2571,6 +2787,14 @@
           {
             "slug": "autel-evo-ii-dual-640t",
             "note": "A thermal drone for scouting land and finding game in the dark. Check local hunting rules on drone use."
+          },
+          {
+            "slug": "sionyx-aurora-pro-night-vision",
+            "note": "A handheld camera that sees and records in full color in near-total darkness."
+          },
+          {
+            "slug": "riffe-euro-speargun",
+            "note": "The classic teak spearfishing gun for hunting fish on a single breath."
           }
         ]
       }
