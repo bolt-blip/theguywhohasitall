@@ -623,6 +623,10 @@
           {
             "slug": "igulu-f1-pro-beer-brewer",
             "note": "Fresh home-brewed beer with none of the mess."
+          },
+          {
+            "slug": "bonzini-b90-foosball",
+            "note": "The French cafe foosball table used in tournaments since 1927, built like a piece of furniture."
           }
         ]
       },
@@ -1387,6 +1391,10 @@
           {
             "slug": "titanic-coal-display",
             "note": "A piece of coal recovered from the wreck of the Titanic, from the company that holds the salvage rights."
+          },
+          {
+            "slug": "cold-steel-big-bore-blowgun",
+            "note": "A 5-foot competition blowgun that's surprisingly accurate and seriously addictive."
           }
         ]
       },
@@ -2110,6 +2118,14 @@
           {
             "slug": "big-sky-golf-pong",
             "note": "Beer pong on a putting green. Sink a putt to close a cup."
+          },
+          {
+            "slug": "stern-fallout-pro-pinball",
+            "note": "A brand-new, full-size pinball machine for the game room, themed on the Fallout games and TV show."
+          },
+          {
+            "slug": "bonzini-b90-foosball",
+            "note": "The French cafe foosball table used in tournaments since 1927, built like a piece of furniture."
           }
         ]
       }
@@ -2288,6 +2304,10 @@
           {
             "slug": "modretro-chromatic",
             "note": "A modern, backlit Game Boy that plays original Game Boy and Game Boy Color cartridges."
+          },
+          {
+            "slug": "stern-fallout-pro-pinball",
+            "note": "A brand-new, full-size pinball machine for the game room, themed on the Fallout games and TV show."
           }
         ]
       },
@@ -2622,6 +2642,10 @@
           {
             "slug": "pcp-air-rifle",
             "note": "Quiet, accurate precharged air rifles for target shooting and pest control."
+          },
+          {
+            "slug": "cold-steel-big-bore-blowgun",
+            "note": "A 5-foot competition blowgun that's surprisingly accurate and seriously addictive."
           }
         ]
       },

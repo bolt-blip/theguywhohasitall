@@ -2903,5 +2903,83 @@
     "added": "2026-12-22",
     "whoFor": "The history guy, the man cave builder, and the one who's always the life of the costume party.",
     "buyingTip": "Check the sizing before ordering. A full suit is heavy, so plan a sturdy stand or corner for display."
+  },
+  {
+    "slug": "stern-fallout-pro-pinball",
+    "name": "Stern Fallout Pro pinball machine",
+    "brand": "Stern Pinball",
+    "category": "nerd",
+    "price": 7299,
+    "priceLabel": "$7,299",
+    "why": "A brand-new, full-size pinball machine for the game room, themed on the Fallout games and TV show.",
+    "description": "Stern is the last big pinball maker, and its new machines have modern lights, sound and code updates. Fallout Pro is one of its newest tables.\n\nA real pinball machine is the gift that turns a basement into the place everyone hangs out.",
+    "specs": [
+      "Full-size Stern Pro model",
+      "Fallout theme",
+      "Free shipping from Abt",
+      "Financing available"
+    ],
+    "links": [
+      {
+        "retailer": "Abt",
+        "url": "https://www.abt.com/Stern-Pinball-Fallout-Pro-Pinball-Machine-50055AD11/p/248649.html",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The gamer, the arcade kid, and the guy with a game room or man cave.",
+    "buyingTip": "It weighs about 250 lb, so plan the room and delivery. Stern also makes other themes at similar prices."
+  },
+  {
+    "slug": "bonzini-b90-foosball",
+    "name": "Bonzini B90 foosball table",
+    "brand": "Bonzini",
+    "category": "bar-and-smoke",
+    "price": 3295,
+    "priceLabel": "From $3,295",
+    "why": "The French cafe foosball table used in tournaments since 1927, built like a piece of furniture.",
+    "description": "Bonzini tables are made in France from solid wood with chrome rods and hand-painted players. They're the tables in Paris bars, and the B90 is an official tournament model.\n\nIt's the game table that looks great even when nobody's playing.",
+    "specs": [
+      "Solid wood cabinet, made in France",
+      "Hand-painted players",
+      "Official ITSF tournament version available",
+      "Classic, black lacquer and rustic finishes"
+    ],
+    "links": [
+      {
+        "retailer": "Bonzini USA",
+        "url": "https://bonziniusa.com/collections/foosball-tables-b90-models",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The game room guy, the competitive brother and the host.",
+    "buyingTip": "The Classic Blonde is the starting model. The black lacquer and rustic finishes cost more."
+  },
+  {
+    "slug": "cold-steel-big-bore-blowgun",
+    "name": "Cold Steel Big Bore .625 blowgun",
+    "brand": "Cold Steel",
+    "category": "weapons",
+    "price": 74.99,
+    "priceLabel": "$74.99",
+    "why": "A 5-foot competition blowgun that's surprisingly accurate and seriously addictive.",
+    "description": "The Big Bore is a heavy-duty .625 blowgun that breaks into two pieces. It comes with darts for target shooting in the backyard.\n\nIt's cheap, quiet and fun, and everybody wants a turn.",
+    "specs": [
+      "5 feet, two-piece",
+      "Big Bore .625 caliber",
+      "Darts included",
+      "Mouthpiece and quiver"
+    ],
+    "links": [
+      {
+        "retailer": "Sportsman's Warehouse",
+        "url": "https://www.sportsmans.com/shooting-gear-gun-supplies/shooting-specialty/air-guns-blowguns/slingshots-blowguns/cold-steel-big-bore-625-blowgun-5ft/p/1912001",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-22",
+    "whoFor": "The backyard competitor and the guy who already has every other kind of target game.",
+    "buyingTip": "Blowguns are restricted in a few states and cities, so check local laws first. Use a foam or cardboard target."
   }
 ]
