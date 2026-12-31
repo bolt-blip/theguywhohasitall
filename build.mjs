@@ -14,6 +14,7 @@ const regLive = !!(site.registry?.projectId && site.registry?.apiKey);
 const categories = read('categories.json');
 const products = read('products.json');
 const guides = fs.existsSync(path.join(root, 'data', 'guides.json')) ? read('guides.json') : [];
+const suggestions = read('suggestions.json'); // moderation for /wanted/: see data/README.md
 const year = new Date().getUTCFullYear();
 
 // ---------- validation ----------
@@ -28,6 +29,7 @@ for (const p of products) {
   for (const l of p.links || []) if (!/^https:\/\//.test(l.url || '')) throw new Error(`Link must be https on ${p.slug}`);
 }
 const prodBySlug = Object.fromEntries(products.map((p) => [p.slug, p]));
+for (const [id, slug] of Object.entries(suggestions.added)) if (!prodBySlug[slug]) throw new Error(`suggestions.json: "${id}" points to unknown product "${slug}"`);
 const guideSeen = new Set();
 for (const g of guides) {
   for (const k of ['slug', 'title', 'description', 'intro', 'sections', 'published']) if (!g[k]) throw new Error(`Guide missing "${k}": ${g.slug || g.title}`);
@@ -62,6 +64,8 @@ const prodUrl = (p) => `/p/${p.slug}/`;
 const inBudget = (p, b) => p.price != null && p.price >= b.min && (b.max == null || p.price < b.max);
 const paras = (t = '') => t.split(/\n\s*\n/).map((x) => `<p>${esc(x.trim())}</p>`).join('\n');
 const buyRel = (l) => (l.affiliate === false ? 'noopener' : 'sponsored nofollow noopener');
+
+const wantedStrip = () => (regLive ? `<section class="wrap section-tight"><div class="wanted-strip"><div><h2>Want something we don't have?</h2><p class="muted">Suggest it, and see what other people are hoping we'll add.</p></div><a class="btn" href="/wanted/">Suggest an item</a></div></section>` : '');
 
 function write(rel, html) {
   const f = path.join(out, rel);
@@ -135,6 +139,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
       <a href="/gifts/">All gifts</a>
       <a href="/guides/">Gift guides</a>
       ${regLive ? '<a href="/list/">His list</a>' : ''}
+      ${regLive ? '<a href="/wanted/">Most wanted</a>' : ''}
       <a href="/#categories">Categories</a>
       <a href="/#finds">This week's finds</a>
       <a href="/gift-finder/">Gift finder</a>
@@ -354,6 +359,7 @@ ${guides.length ? `<section id="guides" class="wrap section">
   <p class="muted big">Every pick is something he probably doesn't already own. Or <a href="/gift-finder/">answer 4 quick questions</a> and we'll pick for you.</p>
   ${budgetChips()}
 </div></section>
+${wantedStrip()}
 ${newsletter()}`;
   write('index.html', layout({
     canonical: '/', body,
@@ -476,6 +482,7 @@ ${regLive ? regScripts(false) : ''}`;
   <p class="lede">All ${products.length} finds in one place. Filter by his obsession and your budget.</p>
 </section>
 <section class="wrap section-tight">${filterBar(products)}${grid(products)}</section>
+${wantedStrip()}
 ${newsletter()}`;
   write('gifts/index.html', layout({
     title: 'All gifts for the man who has everything',
@@ -673,7 +680,7 @@ const simple = (slug, title, html, description) => {
 simple('about', 'About', `
 <p>The Guy Who Has It All is a hand-picked list of rare, niche and genuinely cool things for the man who already owns everything. Most of it you won't find in the usual places.</p>
 <p>We look for things with a story: small makers, cult-favorite gear, clever tools and objects he'll actually use or proudly show off.</p>
-<p>Got a find we should know about? Tell us at <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`, 'Who we are and how we pick rare, niche gifts for the man who has everything.');
+<p>Got a find we should know about? ${regLive ? 'Add it to the <a href="/wanted/">Most wanted</a> list, or tell' : 'Tell'} us at <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`, 'Who we are and how we pick rare, niche gifts for the man who has everything.');
 simple('disclosure', 'Affiliate disclosure', `
 <p>We pick every product on this site ourselves. Some links are affiliate links: if you buy through them, the seller may pay us a small commission. It never changes the price you pay.</p>
 <p>Affiliate links are marked as sponsored for search engines. Brands can't pay to be included in our picks. If we ever run a paid placement, it will be clearly labeled as sponsored.</p>
@@ -681,6 +688,7 @@ simple('disclosure', 'Affiliate disclosure', `
 simple('privacy', 'Privacy', `
 <p>We don't sell your data. If you sign up for the newsletter, we use your email address only to send it, and you can unsubscribe at any time.</p>
 ${regLive ? `<p><strong>Gift lists.</strong> If you make a list on our <a href="/list/">His list</a> page, we store your first name (if you give one) and the products you mark. We don't store your phone number itself, only a scrambled code made from it, so we can find your list when someone types the number. Anyone who knows your number can see and change your list. We never text or call you and never sell this data. To delete a list, unmark everything, or email us.</p>` : ''}
+${regLive ? `<p><strong>Suggestions.</strong> When you suggest an item on our <a href="/wanted/">Most wanted</a> page, we store the item name and how many people want it, and everyone can see both. We don't store who suggested it, so please don't put personal details in the box. Your browser remembers what you tapped so you aren't counted twice.</p>` : ''}
 <p>When you click a link to a seller, that seller and any affiliate network may set cookies to track the referral. Their own privacy policies apply on their sites.</p>
 ${site.ga4Id ? `<p>We use Google Analytics to count visitors and see which pages and links are popular. It sets cookies and collects things like the pages you view, your approximate location, device and browser. We don't use it to identify you, and we don't sell this data. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out add-on</a> or by blocking cookies. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses this data</a>.</p>` : ''}
 <p>Questions: <a href="mailto:hello@theguywhohasitall.com">hello@theguywhohasitall.com</a>.</p>`, 'Privacy policy for The Guy Who Has It All.');
@@ -725,6 +733,28 @@ write('list/index.html', layout({
 ${regScripts(true)}`,
 }));
 if (regLive) urls.push(['/list/']);
+
+// "Most wanted" page (public/assets/wanted.js). Visitor text stays out of search results: the page is noindex.
+if (regLive) write('wanted/index.html', layout({
+  title: 'Most wanted: suggest a gift we should add', canonical: '/wanted/', noindex: true,
+  description: "Want something we don't have yet? Suggest it, and see what other people are hoping we'll add.",
+  body: `<section class="wrap page-head" data-wanted>
+  <p class="kicker">Most wanted</p>
+  <h1>What should we add next?</h1>
+  <p class="lede">Suggest something you want to see here. If someone beat you to it, tap to say you want it too. We look at the most wanted items first.</p>
+  <form class="wanted-form">
+    <label for="want-item">What do you want?</label>
+    <div class="reg-row"><input id="want-item" name="item" minlength="3" maxlength="60" placeholder="Brand and model work best" autocomplete="off" required><button class="btn">Suggest it</button></div>
+    <p class="muted small">Everyone can see what you type here. Product names only, please.</p>
+    <p class="wanted-msg" data-msg role="status" hidden></p>
+  </form>
+  <div class="chips" data-sorts><button class="chip on" data-sort-by="wants" aria-pressed="true">Most wanted</button><button class="chip" data-sort-by="created" aria-pressed="false">Newest</button></div>
+  <ul class="wants" data-list><li class="muted want-empty">Loading…</li></ul>
+  <noscript><p class="note">This page needs JavaScript to show the list.</p></noscript>
+</section>
+<script>window.REG_CFG=${JSON.stringify({ projectId: site.registry.projectId, apiKey: site.registry.apiKey })};window.WANTED_MOD=${JSON.stringify(suggestions).replace(/</g, '\\u003c')};window.REG_ITEMS=${JSON.stringify(regItems.map(({ s, n }) => ({ s, n }))).replace(/</g, '\\u003c')};</script>
+<script src="/assets/wanted.js?v=${ver('assets/wanted.js')}" defer></script>`,
+}));
 
 // Old URLs (removed or renamed products): instant meta-refresh + canonical, which Google treats as a redirect.
 for (const [from, to] of Object.entries(site.redirects || {})) {
