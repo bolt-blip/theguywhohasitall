@@ -53,6 +53,12 @@ Everything on the site is generated from these files. Add a product by adding an
 ## site.json: registry ("His list" at /list/)
 `"registry": { "projectId": "<firebase project id>", "apiKey": "<firebase web API key>" }` turns on the /list/ page (indexed, in nav) and the "I have this / I want this" buttons on product pages. Without it, /list/ is a noindex demo that saves only in the visitor's browser. Lists live in Firestore collection `lists`, keyed by SHA-256 of the phone number; access rules are in `/firestore.rules` (paste into Firebase console > Firestore > Rules when they change). The web API key is public by design; the rules are what protect the data.
 
+## suggestions.json ("Most wanted" at /wanted/)
+Visitors' suggestions live in Firestore collection `suggestions` (id = the name in lowercase with dashes) and appear right away. Rules block links, phone numbers and rude words. A suggestion with 3 reports disappears for everyone until it's reviewed. This file is how we moderate without the Firebase console:
+- `hide`: ids to remove from the page.
+- `keep`: ids to show no matter how many reports they get.
+- `added`: `{ "<id>": "<product slug>" }` once we add the item; the suggestion then links to the product.
+
 - `imageZipEntry` (optional): when `imageSrc` is a press-kit .zip, a regex picking the image file inside it. Leave it unmatched once and the CI log lists the zip contents.
 
 ## More product fields (SEO)
