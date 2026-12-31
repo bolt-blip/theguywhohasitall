@@ -2981,5 +2981,61 @@
     "added": "2026-12-22",
     "whoFor": "The backyard competitor and the guy who already has every other kind of target game.",
     "buyingTip": "Blowguns are restricted in a few states and cities, so check local laws first. Use a foam or cardboard target."
+  },
+  {
+    "slug": "unistellar-envision-smart-binoculars",
+    "name": "Unistellar Envision smart binoculars",
+    "brand": "Unistellar",
+    "category": "outdoor",
+    "price": 1499,
+    "priceLabel": "$1,499",
+    "why": "Binoculars with a built-in display that labels the stars, planets and mountains he's looking at.",
+    "description": "From the makers of the eVscope smart telescope. Envision are proper 10x50 binoculars with an augmented-reality display in the right eyepiece. Point them at the night sky and they name the constellations and guide him to galaxies and planets. Point them at a ridge line and they name the peaks.\n\nThe battery only powers the overlay, so when it runs out they still work as regular binoculars.",
+    "specs": [
+      "10x50 binoculars",
+      "AR display (960 x 960 OLED) over 85% of the view",
+      "Names stars, planets, deep-sky objects and mountain peaks",
+      "About 5 hours per charge, USB-C",
+      "Works as normal binoculars without power",
+      "1.1 kg"
+    ],
+    "links": [
+      {
+        "retailer": "Unistellar",
+        "url": "https://shop.unistellar.com/products/envision",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-31",
+    "whoFor": "The stargazer, hiker or ranch owner who loves big skies and wants to know what he's looking at.",
+    "buyingTip": "They're heavy (about 2.4 lb), so a tripod adapter helps on long stargazing nights."
+  },
+  {
+    "slug": "even-realities-g2-smart-glasses",
+    "name": "Even Realities G2 smart glasses",
+    "brand": "Even Realities",
+    "category": "nerd",
+    "price": 599,
+    "priceLabel": "$599",
+    "why": "Normal-looking glasses with a hidden heads-up display, and no camera.",
+    "description": "The G2 put a small green display in the lenses that only he can see: turn-by-turn directions, notifications, live translation and an AI assistant. From the outside they look like ordinary glasses.\n\nThey have no camera, so nobody around him feels recorded. Prescription lenses are available, and the charging case keeps them going for days.",
+    "specs": [
+      "Micro LED heads-up display, 1,200 nits",
+      "No camera",
+      "Navigation, notifications, translation and AI assistant (through his phone)",
+      "About 2 days per charge, plus a charging case",
+      "Non-prescription or prescription lenses (from $159 extra)",
+      "Optional Even R1 control ring ($249)"
+    ],
+    "links": [
+      {
+        "retailer": "Even Realities",
+        "url": "https://www.evenrealities.com/products/g2-a",
+        "affiliate": false
+      }
+    ],
+    "added": "2026-12-31",
+    "whoFor": "The tech guy who wants a heads-up display without wearing a gadget on his face.",
+    "buyingTip": "If he wears glasses, you'll need his prescription. Progressive lenses go through partner opticians, and prescription orders can't be cancelled after 24 hours."
   }
 ]
