@@ -1519,6 +1519,10 @@
           {
             "slug": "wazer-desktop-waterjet",
             "note": "A benchtop waterjet that cuts steel, glass and stone."
+          },
+          {
+            "slug": "even-realities-g2-smart-glasses",
+            "note": "A private heads-up display built into a pair of good-looking glasses."
           }
         ]
       },
@@ -1678,6 +1682,14 @@
           {
             "slug": "looking-glass-go-hologram",
             "note": "A pocket-size screen that turns his photos into 3D holograms, with no headset or glasses."
+          },
+          {
+            "slug": "unistellar-envision-smart-binoculars",
+            "note": "10x50 binoculars with an AR display that guides him around the night sky."
+          },
+          {
+            "slug": "even-realities-g2-smart-glasses",
+            "note": "Normal-looking glasses with a hidden heads-up display and no camera."
           }
         ]
       },
@@ -1915,6 +1927,10 @@
           {
             "slug": "snow-peak-takibi-fire-grill",
             "note": "A Japanese-designed fire stand that folds flat and keeps the fire off the ground."
+          },
+          {
+            "slug": "unistellar-envision-smart-binoculars",
+            "note": "Binoculars that name the stars and mountain peaks he points them at."
           }
         ]
       },
